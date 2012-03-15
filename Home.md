@@ -4,5 +4,5 @@ Imeji is an open source project of the [Max Planck Digital Library](https://gith
 
 [http://colab.mpdl.mpg.de/mediawiki/Imeji](http://colab.mpdl.mpg.de/mediawiki/Imeji)
 
-To Contact the Imeji Team, please use <mailto:imeji-supprt@mpdl.mpg.de>
+To Contact the Imeji Team, please use <mailto:imeji-support@mpdl.mpg.de>
 
