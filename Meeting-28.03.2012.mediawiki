@@ -10,6 +10,7 @@
 ** Issue Management
 ** Wiki
 * Versioning Concept
+** http://colab.mpdl.mpg.de/mediawiki/Imeji_Versioning
 * Code aufräumen
 * Einigung Twitter Account
 ** imeji_org 
