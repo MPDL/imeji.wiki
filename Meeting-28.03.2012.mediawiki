@@ -1,0 +1,21 @@
+'''Uhrzeit:''' 11Uhr
+
+'''Tool:''' http://www.google.com/tools/dlpage/res/talkvideo/hangouts/
+
+'''Teilnehmer:''' Friederike, Bastien
+
+== Topics ==
+* Erfahrungen GitHub
+** Code Repo
+** Issue Management
+** Wiki
+* Versioning Concept
+* Code aufräumen
+* Einigung Twitter Account
+** imeji_org 
+** ImejiOrg
+* Umbenennung Mailingliste
+* Sprache der Dokumentation
+* Stand Konferenz Paper
+
+
