@@ -8,10 +8,13 @@
 * Erfahrungen GitHub
 ** Code Repo
 ** Issue Management
+** Forks + Branches
+** Merging
 ** Wiki
 * Versioning Concept
 ** http://colab.mpdl.mpg.de/mediawiki/Imeji_Versioning
 * Code aufräumen
+** Code conventions
 * Einigung Twitter Account
 ** imeji_org 
 ** ImejiOrg
