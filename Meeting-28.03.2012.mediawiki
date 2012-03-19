@@ -2,7 +2,7 @@
 
 '''Tool:''' http://www.google.com/tools/dlpage/res/talkvideo/hangouts/
 
-'''Teilnehmer:''' Friederike, Bastien
+'''Teilnehmer:''' Friederike, Bastien, Julian
 
 == Topics ==
 * Erfahrungen GitHub
@@ -16,6 +16,6 @@
 ** ImejiOrg
 * Umbenennung Mailingliste
 * Sprache der Dokumentation
-* Stand Konferenz Paper
+* Stand Konferenzpaper
 
 
