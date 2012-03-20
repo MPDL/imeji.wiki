@@ -22,5 +22,8 @@
 * Sprache der Dokumentation
 * Stand Konferenzpaper
 * Festlegung der Lizenz (CDDL?) http://hub.opensolaris.org/bin/download/Main/licensing/cddllicense.txt
+* Durchgehen der Issues
+** Was kommt in 0.1.0.0
+** Wer übernimmt welche Issues
 
 
