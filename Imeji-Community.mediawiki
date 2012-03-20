@@ -1,5 +1,4 @@
 
-
 == What is Imeji? ==
 
 '''Imeji - An eSciDoc application to manage images together with their specific metadata'''
@@ -7,7 +6,7 @@
 With Imeji, researchers can create and share own image collections and albums. For each collection, a metadata profile can be defined to describe the characteristics of the images within by using texts, numbers, controlled vocabularies, dates, locations, or URIs, giving all metadata elements own labels. This enables complex queries and faceted display of search results. Imeji allows an easy and efficient upload of images through the web browser. Metadata can be edited comfortably for single or multiple images, allowing also efficient maintenance of larger image sets. Subsets of images can be created as albums for re-use in publications. Albums offer stable citations of the subset after released to public.
 
 ==== The Imeji Community ====
-[[http://www2.informatik.hu-berlin.de/~kroeger/photo.jpg|width=200px]] [[http://www.dini.de/uploads/pics/mpdl.jpg|width=250px]] [[http://www.physik.fu-berlin.de/einrichtungen/ag/ag-pascual/links/FU.jpg|width=250px]]
+[[http://www2.informatik.hu-berlin.de/~kroeger/photo.jpg|width=200px]] [[http://www.dini.de/uploads/pics/mpdl.jpg|width=250px]] [[http://www.physik.fu-berlin.de/einrichtungen/ag/ag-pascual/links/FU.jpg|width=250px]] [[http://www.nims.go.jp/project/amcp/spm2012/images/nims-logo.jpg|width=200px]]
 
 TODO: Describe 
 
