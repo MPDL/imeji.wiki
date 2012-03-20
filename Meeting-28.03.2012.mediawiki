@@ -1,4 +1,4 @@
-'''Uhrzeit:''' 11Uhr
+'''Uhrzeit:''' 11Uhr - ??Uhr
 
 '''Tool:''' http://www.google.com/tools/dlpage/res/talkvideo/hangouts/
 
@@ -13,6 +13,7 @@
 ** Wiki
 * Versioning Concept
 ** http://colab.mpdl.mpg.de/mediawiki/Imeji_Versioning
+** Erster Release 1.0.0.0 oder 0.1.0.0?
 * Code aufräumen
 ** Code conventions
 * Einigung Twitter Account
@@ -21,7 +22,7 @@
 * Umbenennung Mailingliste
 * Sprache der Dokumentation
 * Stand Konferenzpaper
-* Festlegung der Lizenz (CDDL?) http://hub.opensolaris.org/bin/download/Main/licensing/cddllicense.txt
+* Festlegung der Lizenz (CDDL?) http://hub.opensolaris.org/bin/download/Main/licensing/cddllicense.txt > next BOS (JR)
 * Durchgehen der Issues
 ** Was kommt in 0.1.0.0
 ** Wer übernimmt welche Issues
