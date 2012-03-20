@@ -21,5 +21,6 @@
 * Umbenennung Mailingliste
 * Sprache der Dokumentation
 * Stand Konferenzpaper
+* Festlegung der Lizenz (CDDL?) http://hub.opensolaris.org/bin/download/Main/licensing/cddllicense.txt
 
 
