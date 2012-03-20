@@ -5,7 +5,7 @@
 '''Teilnehmer:''' Friederike, Bastien, Julian, Marco
 
 == Topics ==
-* Erfahrungen GitHub
+* Erfahrungen GitHub (s.u.)
 ** Code Repo
 ** Issue Management
 ** Forks + Branches
@@ -16,6 +16,7 @@
 ** Erster Release 1.0.0.0 oder 0.1.0.0?
 * Code aufräumen
 ** Code conventions
+** FACES & DIAMONDS
 * Einigung Twitter Account
 ** imeji_org 
 ** ImejiOrg
@@ -24,7 +25,7 @@
 * Stand Konferenzpaper
 * Festlegung der Lizenz (CDDL?) http://hub.opensolaris.org/bin/download/Main/licensing/cddllicense.txt > next BOS (JR)
 * Durchgehen der Issues
-** Was kommt in 0.1.0.0
+** Was kommt in 0.1.0.0  > next BOS (JR)
 ** Wer übernimmt welche Issues
 
 ----
@@ -34,10 +35,34 @@
 '''Downsides'''
 * Issues
 ** es können nicht mehreren Personen einem Issue zugeordnet werden
-** es können keine Abhängigkeiten untereinander bestimmt werden
+** es können keine Abhängigkeiten (Dependencies) untereinander bestimmt werden
 ** es kann keine Verschachtelung der Issues vorgenommen werden
 * Pages
 ** Pages können nicht angeordnet werden (immer alphabetisch)
 ** Pages können nicht angepinnt werden
 ** Pages können nicht ausgezeichnet werden (fett, Farben)
 ** es kann keine Verschachtelung der Pages vorgenommen werden
+* Code
+** es gibt anscheinend keine Möglichkeit Commits zu reverten
+*** Reverting geht nur mit externen Programmen
+** Seite wird nicht automatisch nachgeladen, muss refresht werden um Veränderungen zu sehen
+
+'''Functionalities'''
+* Fork
+** wenn geforkt wird, wird das gesamte Repo inkl. aller Branches kopiert
+** Forks ergeben eine Parent-Child-Verbindung, diese wird auch auf Kindeskinder durchgereicht
+* Pull Request
+** heißt den Besitzer des übergeordneten Forks (Parent) zu fragen Veränderungen aus dem eigenen Fork zu übernehmen
+** man kann keinen Pull Request zu einem untergeordnetem Fork (Child) machen
+* Push per Pull Request
+** wenn man Schreibrechte in einem Repo besitzt, welches einem nicht gehört, kann man Code durch ein Pull Request pushen
+* Integration von externer Software in Git
+** JIRA
+** trac
+** Redmine
+
+'''External/Local Code Repo'''
+* GitGUI
+** http://git-scm.com
+* eGit
+** http://www.eclipse.org/egit
