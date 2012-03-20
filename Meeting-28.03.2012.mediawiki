@@ -27,4 +27,17 @@
 ** Was kommt in 0.1.0.0
 ** Wer übernimmt welche Issues
 
+----
 
+==GitHUB Notizen==
+
+'''Downsides'''
+* Issues
+** es können nicht mehreren Personen einem Issue zugeordnet werden
+** es können keine Abhängigkeiten untereinander bestimmt werden
+** es kann keine Verschachtelung der Issues vorgenommen werden
+* Pages
+** Pages können nicht angeordnet werden (immer alphabetisch)
+** Pages können nicht angepinnt werden
+** Pages können nicht ausgezeichnet werden (fett, Farben)
+** es kann keine Verschachtelung der Pages vorgenommen werden
