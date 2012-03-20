@@ -1,0 +1,15 @@
+==Topics for next meetings==
+
+===Next Meeting===
+''(priorized topics for following session)''
+
+* Festlegung der Lizenz
+** CDDL? (http://hub.opensolaris.org/bin/download/Main/licensing/cddllicense.txt)
+
+----
+
+===Topic Collection===
+''(add new topic suggestions here)''
+
+* N.N
+** N.N
