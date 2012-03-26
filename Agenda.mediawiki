@@ -12,5 +12,12 @@
 ''(add new topic suggestions here)''
 
 * Releases
-** Features 0.9.0.0
-** Features 1.0.0.0
+** Features 0.9.0.0 (Clean beta release with basic core functions, No new feature additions!)
+*** Clean up code
+**** generic naming
+**** remove hardcoded stuff
+**** remove faces & diamonds stuff
+** Features 1.0.0.0 (Public stable release with key features)
+*** Redesign of Imeji Homepage
+** Features 1.1.0.0 (Additional features)
+*** Jena Refactoring
