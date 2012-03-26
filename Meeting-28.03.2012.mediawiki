@@ -1,4 +1,4 @@
-'''Uhrzeit:''' 11Uhr - ??Uhr
+'''Uhrzeit:''' 11Uhr - 12.30Uhr
 
 '''Tool:''' http://www.google.com/tools/dlpage/res/talkvideo/hangouts/
 
@@ -17,6 +17,8 @@
 * Code aufräumen
 ** Code conventions
 ** FACES & DIAMONDS
+* Meetings
+** Zeiten
 * Einigung Twitter Account
 ** imeji_org 
 ** ImejiOrg
