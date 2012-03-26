@@ -2,7 +2,7 @@
 
 '''Tool:''' http://www.google.com/tools/dlpage/res/talkvideo/hangouts/
 
-'''Teilnehmer:''' Friederike, Bastien, Julian, Marco, Karsten, Jörg
+'''Teilnehmer:''' Friederike, Bastien, Julian, Marco, Karsten, Jörg, Hai
 
 == Topics ==
 * Erfahrungen GitHub (s.u.)
