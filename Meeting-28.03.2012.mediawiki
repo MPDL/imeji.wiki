@@ -9,7 +9,7 @@
 ** Feedbacks positive about overall product (easy to use)
 ** Wiki won't be used later on (due to limited priviliges management), mpdl Colab will be used.
 ** Issue management: Features are sufficient for community usage
-** Repository (Mergig, Fork, Branches): One problem (blocker) to resolve: How to update a fork from another fork, without pull request in between?
+** Repository (Merging, Fork, Branches): One problem (blocker) to resolve: How to update a fork from another fork, without pull request in between?
 *** If the problem is not solved, it might be a reason not to use Github and search then for an alternative.
 
 * Versioning Concept
