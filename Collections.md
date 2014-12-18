@@ -93,9 +93,9 @@ JSON Formatted list
         {  
             "position":0,
             "id":"bV9XLcmWw4D6tfMH",
-            "familyName":"Franke",
-            "givenName":"Michael",
-            "completeName":"Franke, Michael",
+            "familyName":"Smith",
+            "givenName":"John",
+            "completeName":"Smith, John",
             "alternativeName":"",
             "role":"author",
             "identifiers":[  
