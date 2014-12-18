@@ -1,8 +1,14 @@
 This is the Imeji API Draft - purpose - to discuss it with the community and get feedback. Also, all contributors who would like to put their hands-on implementation are welcome!
 
 # Collections
+Create, retrieve, update, delete, release imeji collections.
 # Items
+Create, retrieve, update, delete, release imeji items.
 # Profiles
+Create, retrieve, update, delete, release imeji metadata profiles.
 # Search
+Search imeji resources
 # Administrative
+For the time being, log-in, log-out only
 # Albums
+Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
