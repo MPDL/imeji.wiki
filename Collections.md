@@ -29,7 +29,7 @@ JSON Formatted list
       {  
     "id":"FKMxUpYdV9N2J4XG",
     "createdBy":{  
-        "fullname":"Saquet, Bastien",
+        "fullname":"Smith, John",
         "userId":"zhcQKsMR0A9SiC6x"
     },
     "modifiedBy":{  
@@ -48,9 +48,9 @@ JSON Formatted list
         {  
             "position":0,
             "id":"Od6MTBSdXYPWYSU1",
-            "familyName":"Saquet",
-            "givenName":"Bastien",
-            "completeName":"Saquet, Bastien",
+            "familyName":"Smith",
+            "givenName":"John",
+            "completeName":"Smith, John",
             "alternativeName":"",
             "role":"author",
             "identifiers":[  
@@ -124,9 +124,9 @@ JSON Formatted list
         {  
             "position":0,
             "id":"4S34HiEj6qvvgTV1",
-            "familyName":"Bulatovic",
-            "givenName":"Natasa",
-            "completeName":"Bulatovic, Natasa",
+            "familyName":"White",
+            "givenName":"Snow",
+            "completeName":"Snow, White",
             "alternativeName":"",
             "role":"author",
             "identifiers":[  
