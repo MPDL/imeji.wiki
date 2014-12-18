@@ -159,8 +159,8 @@ JSON Formatted list
         }
     }
 ####Response status codes
-- **200** Successful GET and a list of collections contains at least one collection
-- **204** Successful GET and an empty list of collections is returned
+- **200** Successful retrieval of the collection with provided ID
+- **404** The collection with provided ID is not found (does not exist)
 
 
 
