@@ -25,7 +25,7 @@ JSON Formatted list
 `curl http://localhost:8080/collections/FKMxUpYdV9N2J4XG`
 
 ####Response
-`{
+    {
   "id": "FKMxUpYdV9N2J4XG",
   "createdBy": {
     "fullname": "Saquet, Bastien",
@@ -156,8 +156,7 @@ JSON Formatted list
     "profileId": "dhV6XK39_UPrItK5",
     "method": ""
   }
-}`
-
+}
 
 ####Response status codes
 - **200** Successful GET and a list of collections contains at least one collection
