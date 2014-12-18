@@ -29,7 +29,7 @@ JSON Formatted list
       {  
     "id":"FKMxUpYdV9N2J4XG",
     "createdBy":{  
-        "fullname":"Smith, John",
+        "fullname":"White, John",
         "userId":"zhcQKsMR0A9SiC6x"
     },
     "modifiedBy":{  
@@ -48,9 +48,9 @@ JSON Formatted list
         {  
             "position":0,
             "id":"Od6MTBSdXYPWYSU1",
-            "familyName":"Smith",
+            "familyName":"White",
             "givenName":"John",
-            "completeName":"Smith, John",
+            "completeName":"White, John",
             "alternativeName":"",
             "role":"author",
             "identifiers":[  
