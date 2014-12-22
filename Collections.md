@@ -27,7 +27,7 @@ Response are in **JSON** format.
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-collection)
 * Status: Implemented in v1
 
-##POST /collections/share
+##POST /collections/:id/shares
 * Creates a new collection share
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-share)
 
