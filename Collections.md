@@ -26,3 +26,12 @@ Response are in **JSON** format.
 * Creates a new collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-collection)
 * Status: Implemented in v1
+
+##PUT /collections/:id
+* Updates an existing collection
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Update-a-collection)
+
+##PUT /collections/:id/release
+* Releases an existing collection
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-a-collection)
+* Status: Implemented in v1
