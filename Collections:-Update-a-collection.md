@@ -1,4 +1,4 @@
-* Full collection update
+* [Full collection update](https://github.com/imeji-community/imeji/wiki/Collections:-Update-a-collection#put-collectionsid)
 * Partial collection update
 
 ##PUT /collections/:id
