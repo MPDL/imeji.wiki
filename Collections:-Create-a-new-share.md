@@ -41,7 +41,7 @@ The body of the request is syntactically correct, but data are not semantically 
 #####Example response body
 * for successful share creation with response code 201 Created
 
-  {  
+    {  
         "id":"FKMxUpYdV9N2J4XG11",
         "action":"READ",
         "createdDate":"2014-10-09T13:01:49 +0200",
@@ -54,4 +54,4 @@ The body of the request is syntactically correct, but data are not semantically 
            "fullname":"Black, John",
            "userId":"zhcQKsMR0A9SiC6x"
         }
-    }
+     }
