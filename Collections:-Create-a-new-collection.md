@@ -108,5 +108,6 @@ The body of the request is syntactically correct, but data are not semantically 
      ]
    }
 
+#####Response
+* See Get a collection for example response
 
-####Example response
