@@ -1,5 +1,15 @@
 ##GET /collections/:id/shares
-*Retrieves information about the shares of the collection with provided _:id_
+
+* Retrieves information about the shares of the collection with provided _:id_
+* A user can provide a share for a collection for following actions:
+
+    * READ- retrieve the collection and its items no matter the status of the collection
+    * UPLOAD_ITEMS - upload new media in the collection (thus create new items in the collection)
+    * EDIT_ITEMS - edit the metadata or replace the media of an existing item in the collection 
+    * DELETE_ITEMS - remove media (items) from the collection
+    * EDIT_COLLECTION - edit the descriptive metadata (title, description, contributors etc.) of the collection
+    * EDIT_PROFILE - modify the metadata profile of the collection (the metadata profile applied to the items in the collection in order to describe them)
+    * ADMINISTER - administer the collection (create new shares, release/discard the collection)
 
 ####Response status codes
 #####200 OK
