@@ -24,7 +24,7 @@ Wrong credentials provided to retrieve this collection shares (e.g. pending coll
        "description":"Test for research data",
        "shares":[  
         {  
-            "share":"FKMxUpYdV9N2J4XG11",
+            "id":"FKMxUpYdV9N2J4XG11",
             "action":"READ",
             "createdBy":{  
                "fullname":"White, John",
@@ -36,7 +36,7 @@ Wrong credentials provided to retrieve this collection shares (e.g. pending coll
             }
         },
         {  
-            "share":"FKMxUpYdV9N2J4XG12",
+            "id":"FKMxUpYdV9N2J4XG12",
             "action":"READ",
             "createdBy":{  
                "fullname":"White, John",
