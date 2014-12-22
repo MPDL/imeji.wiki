@@ -2,17 +2,17 @@
 * Retrieves a collection with this collection id
 
 ####Response status codes
-**200 OK**
-Successful retrieval of the collection with provided ID
+    **200 OK**
+    Successful retrieval of the collection with provided ID
 
-**404 Not found**
-The collection with provided ID is not found (does not exist)
+    **404 Not found**
+    The collection with provided ID is not found (does not exist)
 
-**401 Unauthorized**
-Authentication is necessary to retrieve this collection
+    **401 Unauthorized**
+    Authentication is necessary to retrieve this collection
 
-**403 Forbidden**
-Wrong authentication and wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
+    **403 Forbidden**
+    Wrong authentication and wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
 
 ####Example request
 `curl http://localhost:8080/collections/FKMxUpYdV9N2J4XG`
