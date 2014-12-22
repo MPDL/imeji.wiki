@@ -16,8 +16,44 @@ Wrong credentials provided to update this collection (e.g. pending collection, b
 
 ####Example request
 
+#####Example request body
+       {  
+         "id":"FKMxUpYdV9N2J4XG",
+         "title":"Research Data",
+         "description":"Test for research data",
+         "contributors":[  
+             {  
+                 "position":0,
+                 "id":"Od6MTBSdXYPWYSU1",
+                 "familyName":"White",
+                 "givenName":"John",
+                 "completeName":"White, John",
+                 "alternativeName":"",
+                 "role":"author",
+                 "identifiers":[  
+                     {  
+                         "type":"imeji",
+                         "value":"http://pubman.mpdl.mpg.de/cone/persons/resource/persons96343"
+                     }
+                 ],
+                 "organizations":[  
+                     {  
+                         "position":0,
+                         "id":"94zMk2OtjJAWtXIH",
+                         "name":"Innovations, Max Planck Digital Library, Max Planck Society",
+                         "description":"",
+                         "identifiers":[  
+                             {  
+                                 "type":"imeji",
+                                 "value":"escidoc:persistent1"
+                             }
+                 ]
+             }
+            }
 
-####Example response
+
+
+####Example response body
 
       {  
     "id":"FKMxUpYdV9N2J4XG",
