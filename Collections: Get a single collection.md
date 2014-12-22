@@ -17,8 +17,7 @@ Wrong credentials provided to retrieve this collection (e.g. pending collection,
 ####Example request
 `curl http://localhost:8080/collections/FKMxUpYdV9N2J4XG`
 
-####Example response
-
+#####Example response body
       {  
     "id":"FKMxUpYdV9N2J4XG",
     "createdBy":{  
