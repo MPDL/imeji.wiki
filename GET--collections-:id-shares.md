@@ -36,6 +36,7 @@ Wrong credentials provided to retrieve this collection shares (e.g. pending coll
         {  
             "id":"FKMxUpYdV9N2J4XG11",
             "action":"READ",
+            "createdDate":"2014-10-09T13:01:49 +0200",
             "createdBy":{  
                "fullname":"White, John",
                "userId":"zhcQKsMR0A9SiC6x"
@@ -48,6 +49,7 @@ Wrong credentials provided to retrieve this collection shares (e.g. pending coll
         {  
             "id":"FKMxUpYdV9N2J4XG12",
             "action":"READ",
+            "createdDate":"2014-10-10T13:01:49 +0200",
             "createdBy":{  
                "fullname":"White, John",
                "userId":"zhcQKsMR0A9SiC6x"
