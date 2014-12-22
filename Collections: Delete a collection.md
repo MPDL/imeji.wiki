@@ -18,3 +18,9 @@ Wrong credentials provided to delete this collection
 #####422 Unprocessable Entity
 Collection can not be deleted e.g. because it is in a released status
 
+###Response
+By successfull deletion 
+
+       204 No Content
+
+is delivered as response
