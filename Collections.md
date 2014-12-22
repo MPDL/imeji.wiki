@@ -44,5 +44,7 @@ Response are in **JSON** format.
 * Discards an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Discard-a-collection)
 
-
+##DELETE /collections/:id
+* Deletes an existing collection
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection)
 
