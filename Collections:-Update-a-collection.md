@@ -1,11 +1,6 @@
 * [Full collection update](https://github.com/imeji-community/imeji/wiki/Collections:-Update-a-collection#put-collectionsid)
 * [Partial collection update](https://github.com/imeji-community/imeji/wiki/Collections:-Update-a-collection#patch-collectionsid)
 
-##PUT /collections/:id
-* Updates a collection with this collection id
-* If user does not provide any value for some metadata of the collection, the system will remove these collection metadata (e.g. description).
-* If user provides any value for some system generated metadata (see request body example below), the system will ignore these values
-
 ####Response status codes
 #####200 OK
 Successful update of the collection with provided _:id_
@@ -24,6 +19,12 @@ The body of the request is not syntactically correct, user provided false json b
 
 #####422 Unprocessable Entity
 Wrong data provided for the collection e.g. user did not provide a title for the collection (title is mandatory attribute) 
+
+
+##PUT /collections/:id
+* Updates a collection with this collection id
+* If user does not provide any value for some metadata of the collection, the system will remove these collection metadata (e.g. description).
+* If user provides any value for some system generated metadata (see request body example below), the system will ignore these values
 
 ####Example request
 
