@@ -88,12 +88,14 @@ Wrong data provided for the collection e.g. user did not provide a title for the
 Partially updates the collection (subset of any of the collection information) will only update this information.
 
 #####Example request body (updating only title and description)
-{
-      "title":"Test Title Updated",
-      "description":"Test Description Updated",
-}
+
+     {
+       "title":"Test Title Updated",
+       "description":"Test Description Updated",
+     }
 
 #####Example request body (updating only the name and the description of the first author organization)
+
        {
          "contributors":[  
              {  
