@@ -109,5 +109,5 @@ The body of the request is syntactically correct, but data are not semantically 
    }
 
 #####Response
-* See Get a collection for example response
+* See [Get a single collection](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection) for example response
 
