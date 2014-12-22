@@ -37,7 +37,7 @@ Wrong credentials provided to retrieve this collection history (e.g. pending col
             "version":2,
             "date":"2014-10-10T13:01:52 +0200",
             "comment":"Some second comment",
-            "status":"PENDING"
+            "status":"PENDING",
             "createdBy":{  
                "fullname":"Black, John",
                "userId":"zhcQKsMR0A9SiC7x"
