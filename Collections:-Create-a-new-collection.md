@@ -105,8 +105,8 @@ The body of the request is syntactically correct, but data are not semantically 
                 }
             ]
         }
-    ]
-  }
+     ]
+   }
 
 
 ####Example response
