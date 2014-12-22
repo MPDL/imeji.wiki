@@ -15,7 +15,7 @@ Authentication is necessary to retrieve this collection
 Wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
 
 ####Example request
-`curl http://localhost:8080/collections/FKMxUpYdV9N2J4XG`
+`curl http://<base-url>/collections/FKMxUpYdV9N2J4XG`
 
 #####Example response body
       {  
