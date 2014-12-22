@@ -1,3 +1,6 @@
+* Full collection update
+* Partial collection update
+
 ##PUT /collections/:id
 * Updates a collection with this collection id
 * If user does not provide any value for some metadata of the collection, the system will remove these collection metadata (e.g. description).
