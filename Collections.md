@@ -48,3 +48,6 @@ Response are in **JSON** format.
 * Deletes an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection)
 
+##DELETE /collections/:id/shares/:shareid
+* Deletes an existing share assigned to a collection or user
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection-share)
