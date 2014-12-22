@@ -16,6 +16,9 @@ Authentication is necessary to update this collection
 #####403 Forbidden
 Wrong credentials provided to update this collection (e.g. pending collection, but a user who is not creator of this collection or does not have a share for this collection tries to update it)
 
+#####400 Bad request
+The body of the request is not syntactically correct, user provided false json body for the update request
+
 #####422 Unprocessable Entity
 Wrong data provided for the collection e.g. user did not provide a title for the collection (title is mandatory attribute) 
 
