@@ -22,3 +22,8 @@ Collection can not be released due to validation errors such as: collection has 
  curl --user admin:admin \
  --request PUT \
   https://<baseurl>/collections/FKMxUpYdV9N2J4XG/release
+
+####Example response
+   This method should return the JSON representation of the released collection as response (for successful releases only), see [Collections: Get a single collection example](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
+
+
