@@ -12,7 +12,7 @@ The collection with provided _:id_ is not found (does not exist)
 Authentication is necessary to retrieve this collection
 
 #####403 Forbidden
-Wrong authentication and wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
+Wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
 
 ####Example request
 `curl http://localhost:8080/collections/FKMxUpYdV9N2J4XG`
