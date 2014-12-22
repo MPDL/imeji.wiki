@@ -35,3 +35,10 @@ Response are in **JSON** format.
 * Releases an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-a-collection)
 * Status: Implemented in v1
+
+##PUT /collections/:id/discard
+* Discards an existing collection
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Discard-a-collection)
+
+
+
