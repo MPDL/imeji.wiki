@@ -113,3 +113,46 @@ Partially updates the collection (subset of any of the collection information) w
               }
             ]
          }
+
+####Example response body
+* Returns back the updated information snippet e.g. 
+
+    
+     {
+       "title":"Test Title Updated",
+       "description":"Test Description Updated",
+     }
+
+*or 
+    {
+    "contributors":[  
+             {  
+                 "position":0,
+                 "id":"Od6MTBSdXYPWYSU1",
+                 "familyName":"White",
+                 "givenName":"John",
+                 "completeName":"White, John",
+                 "alternativeName":"",
+                 "role":"author",
+                 "identifiers":[  
+                     {  
+                         "type":"imeji",
+                         "value":"http://pubman.mpdl.mpg.de/cone/persons/resource/persons96343"
+                     }
+                   ],
+                 "organizations":[  
+                     {  
+                         "position":0,
+                         "id":"94zMk2OtjJAWtXIH",
+                         "name":"The updated name of the organization",
+                         "description":"The updated description of the organization",
+                         "identifiers":[  
+                             {  
+                                 "type":"imeji",
+                                 "value":"escidoc:persistent1"
+                             }
+                          ]
+                      }
+                   ]
+                 }
+              }
