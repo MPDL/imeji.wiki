@@ -28,6 +28,13 @@ Wrong data provided for the collection e.g. user did not provide a title for the
 
 ####Example request
 
+     curl --user admin:admin \
+           --header "Content-Type:application/json" \
+           --header "Accept: application/json" \
+           --request PUT \
+           --data '{<see_example_request_body_below>}' \
+            http://<baseurl>/collections/FKMxUpYdV9N2J4XG
+
 #####Example request body
        {  
          "id":"FKMxUpYdV9N2J4XG",
@@ -90,6 +97,18 @@ Wrong data provided for the collection e.g. user did not provide a title for the
 
 ##PATCH /collections/:id
 Partially updates the collection (subset of any of the collection information) will only update this information.
+
+#####Example request
+
+     
+####Example request
+
+     curl --user admin:admin \
+           --header "Content-Type:application/json" \
+           --header "Accept: application/json" \
+           --request PATCH \
+           --data '{<see_example_request_body_below>}' \
+            http://<baseurl>/collections/FKMxUpYdV9N2J4XG
 
 #####Example request body (updating only title and description)
 
