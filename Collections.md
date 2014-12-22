@@ -19,4 +19,4 @@ Response are in **JSON** format.
 
 ##GET /collections/:id/shares
 * Retrieves list of shares of the collection with this collection _:id_
-*[Method description](https://github.com/imeji-community/imeji/wiki/GET--collections-:collectionid-versions)
+*[Method description](https://github.com/imeji-community/imeji/wiki/GET--collections-:id-shares)
