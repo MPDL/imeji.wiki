@@ -19,9 +19,9 @@ Collection can not be released due to validation errors such as: collection has 
 
 ####Example request
 
- curl --user admin:admin \
- --request PUT \
-  https://<baseurl>/collections/FKMxUpYdV9N2J4XG/release
+   curl --user admin:admin \
+      --request PUT \
+       https://<baseurl>/collections/FKMxUpYdV9N2J4XG/release
 
 ####Example response
    By successful release, this method should return 200 OK as response code + JSON representation of the released collection  (for successful releases only).
