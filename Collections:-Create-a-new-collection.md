@@ -31,31 +31,19 @@ The body of the request is syntactically correct, but data are not semantically 
     ####Example response
 
       {  
-    "id":"FKMxUpYdV9N2J4XG",
-    "createdBy":{  
-        "fullname":"White, John",
-        "userId":"zhcQKsMR0A9SiC6x"
-    },
-    "modifiedBy":{  
-        "fullname":"admin, admin",
-        "userId":"w7ZfmmC5LQR8KJIN"
-    },
-    "createdDate":"2014-10-09T13:01:49 +0200",
-    "modifiedDate":"2014-12-02T15:43:31 +0100",
-    "versionDate":"2014-10-16T11:15:53 +0200",
-    "status":"RELEASED",
-    "version":1,
-    "discardComment":"",
-    "title":"Research Data",
-    "description":"Test for research data",
+        "title":"Research Data",
+        "description":"Test for research data",
+        "versionOf":"",
+        "profile":{
+            "id":"",
+            "method":""
+        },
     "contributors":[  
         {  
-            "position":0,
-            "id":"Od6MTBSdXYPWYSU1",
             "familyName":"White",
             "givenName":"John",
             "completeName":"White, John",
-            "alternativeName":"",
+            "alternativeName":"Lucky Tester",
             "role":"author",
             "identifiers":[  
                 {  
@@ -65,38 +53,33 @@ The body of the request is syntactically correct, but data are not semantically 
             ],
             "organizations":[  
                 {  
-                    "position":0,
                     "id":"94zMk2OtjJAWtXIH",
                     "name":"Innovations, Max Planck Digital Library, Max Planck Society",
                     "description":"",
                     "identifiers":[  
                         {  
                             "type":"imeji",
-                            "value":"escidoc:persistent1"
+                            "value":"someveryspecificIdentifier"
                         }
                     ],
-                    "city":"",
-                    "country":""
+                    "city":"München",
+                    "country":"Deutschland"
                 },
                 {  
-                    "position":0,
-                    "id":"U7Gclp2tILtS43tN",
-                    "name":"MaibornWollf",
-                    "description":"",
+                    "name":"Testing organization",
+                    "description":"There is no description for the Testing organization",
                     "identifiers":[  
                         {  
                             "type":"imeji",
-                            "value":"MaibornWollf"
+                            "value":"veryspecific"
                         }
                     ],
-                    "city":"",
-                    "country":""
+                    "city":"Some great city",
+                    "country":"Some nice country"
                 }
             ]
         },
         {  
-            "position":0,
-            "id":"bV9XLcmWw4D6tfMH",
             "familyName":"Smith",
             "givenName":"John",
             "completeName":"Smith, John",
@@ -110,45 +93,13 @@ The body of the request is syntactically correct, but data are not semantically 
             ],
             "organizations":[  
                 {  
-                    "position":0,
-                    "id":"6wsiRwDxeuMX1wy",
+                    "id": "yoKdu0PjrJKWLXRN",                   
                     "name":"Max Planck Digital Library, Max Planck Society",
                     "description":"",
                     "identifiers":[  
                         {  
                             "type":"imeji",
-                            "value":"escidoc:persistent25"
-                        }
-                    ],
-                    "city":"",
-                    "country":""
-                }
-            ]
-        },
-        {  
-            "position":0,
-            "id":"4S34HiEj6qvvgTV1",
-            "familyName":"White",
-            "givenName":"Snow",
-            "completeName":"Snow, White",
-            "alternativeName":"",
-            "role":"author",
-            "identifiers":[  
-                {  
-                    "type":"imeji",
-                    "value":"http://pubman.mpdl.mpg.de/cone/persons/resource/persons96308"
-                }
-            ],
-            "organizations":[  
-                {  
-                    "position":0,
-                    "id":"OSCfm3llkE3Foa4",
-                    "name":"Innovations, Max Planck Digital Library, Max Planck Society",
-                    "description":"",
-                    "identifiers":[  
-                        {  
-                            "type":"imeji",
-                            "value":"escidoc:persistent1"
+                            "value":"nicePersistentId"
                         }
                     ],
                     "city":"",
@@ -156,12 +107,8 @@ The body of the request is syntactically correct, but data are not semantically 
                 }
             ]
         }
-    ],
-    "profile":{  
-        "profileId":"dhV6XK39_UPrItK5",
-        "method":""
-        }
-    }
+    ]
+  }
 
 
 ####Example response
