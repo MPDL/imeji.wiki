@@ -10,6 +10,13 @@ Response are in **JSON** format.
 * [Method description](https://github.com/imeji-community/imeji/wiki/GET--collections)
 
 ##GET /collections/:id
-* Retrieves a collection with this collection id
+* Retrieves a collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/GET--collections-:id)
 
+##GET /collections/:id/versions
+* Retrieves collection history of the collection with this collection _:id_
+*[Method description](https://github.com/imeji-community/imeji/wiki/GET--collections-:collectionid-versions)
+
+##GET /collections/:id/shares
+* Retrieves list of shares of the collection with this collection _:id_
+*[Method description](https://github.com/imeji-community/imeji/wiki/GET--collections-:collectionid-versions)
