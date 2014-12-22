@@ -12,6 +12,7 @@ Response are in **JSON** format.
 ##GET /collections/:id
 * Retrieves a collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/GET--collections-:id)
+* Status: Implemented in v1
 
 ##GET /collections/:id/versions
 * Retrieves collection history of the collection with this collection _:id_
