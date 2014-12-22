@@ -24,6 +24,7 @@ Collection can not be released due to validation errors such as: collection has 
   https://<baseurl>/collections/FKMxUpYdV9N2J4XG/release
 
 ####Example response
-   This method should return the JSON representation of the released collection as response (for successful releases only), see [Collections: Get a single collection example](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
+   By successful release, this method should return 200 OK as response code + JSON representation of the released collection  (for successful releases only).
+   See [Collections: Get a single collection example](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
 
 
