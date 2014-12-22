@@ -83,3 +83,27 @@ Wrong data provided for the collection e.g. user did not provide a title for the
 
 ####Example response body
 * See [Collections: Get a single collection](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection) for an example response body 
+
+##PATCH /collections/:id
+Partially updates the collection (subset of any of the collection information) will only update this information.
+
+#####Example request body (updating only title and description)
+{
+      "title":"Test Title Updated",
+      "description":"Test Description Updated",
+}
+
+#####Example request body (updating only the name and the description of the first author organization)
+       {
+         "contributors":[  
+             {  
+                 "position":0,
+                 "organizations":[  
+                     {  
+                         "name":"The updated name of the organization",
+                         "description":"The updated description of the organization"
+                      }
+                   ]
+              }
+            ]
+         }
