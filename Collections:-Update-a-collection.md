@@ -115,7 +115,7 @@ Partially updates the collection (subset of any of the collection information) w
          }
 
 ####Example response body
-* Returns back the updated information snippet e.g. 
+Returns back the updated information snippet e.g. 
 
     
      {
@@ -123,9 +123,11 @@ Partially updates the collection (subset of any of the collection information) w
        "description":"Test Description Updated",
      }
 
-*or 
-    {
-    "contributors":[  
+
+or 
+
+     {
+      "contributors":[  
              {  
                  "position":0,
                  "id":"Od6MTBSdXYPWYSU1",
