@@ -2,7 +2,7 @@ This is the Imeji API Draft - purpose - to discuss it with the community and get
 
 # [Collections](https://github.com/imeji-community/imeji/wiki/B_Collections)
 Create, retrieve, update, delete, release imeji collections.
-# Items
+# [Items](https://github.com/imeji-community/imeji/wiki/C_Items)
 Create, retrieve, update, delete, release imeji items.
 # Profiles
 Create, retrieve, update, delete, release imeji metadata profiles.
