@@ -27,7 +27,7 @@ Responses are in **JSON** format.
 ##POST /items
 * Creates a new item
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Create-new-item)
-* Status: Implemented in v1
+* Status: Implemented in v1 (metadata not supported)
 
 ##POST /items/:id/shares
 * Creates a new item share
