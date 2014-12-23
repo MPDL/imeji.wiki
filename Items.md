@@ -7,6 +7,7 @@ Responses are in **JSON** format.
 
 ##GET /items/
 * Retrieves a list of items created by the user or shared explicitly with the user. 
+* [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Get-accessible-items)
 * Note: TBD if needed
 
 
