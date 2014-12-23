@@ -1,4 +1,4 @@
-* [Full item update](https://github.com/imeji-community/imeji/wiki/Items)
+* [Full item update](https://github.com/imeji-community/imeji/wiki/Items:-Update-an-item#put-items)
 * [Partial item update](https://github.com/imeji-community/imeji/wiki/Items)
 
 ####Response status codes
