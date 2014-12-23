@@ -25,7 +25,7 @@ Authentication is necessary to retrieve the collection shares
 Wrong credentials provided to retrieve this collection shares (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
 
 ####Example request
-    curl http://localhost:8080/collections/FKMxUpYdV9N2J4XG/shares
+    curl http://<base-url-rest-api>/collections/FKMxUpYdV9N2J4XG/shares
 
 ####Example response
       {  
