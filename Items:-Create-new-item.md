@@ -1,5 +1,7 @@
 ##POST /items
-Creates a new imeji item in a collection
+Creates a new imeji item in a collection.
+
+Implementation note v1:  No metadata can be created through the provided method. Only file can be uploaded or fetched from external storage.
 
 ####Response status codes
 #####201 Created
@@ -20,7 +22,8 @@ The body of the request is syntactically correct, but data are not semantically 
 ####Example request
 
     curl --user admin:admin \
-           -v include --form json='{<see_example_request_body_below>}' --form=upload=<yourfilename-to-upload> \
+           -v include --form json='{<see_example_request_body_below>}' \
+           --form=upload=<yourfilename-to-upload> \
            http://<base-url-rest-api>/items
 
 #####Example request body
