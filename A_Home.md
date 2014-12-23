@@ -1,6 +1,6 @@
 ###Imeji REST API
 Take a look at the upcoming design of the Imeji Data API, contribute to the design and implementation. 
-* [API Design] (https://github.com/imeji-community/imeji/wiki/Imeji-API-Draft) 
+* [API Design] (https://github.com/imeji-community/imeji/wiki/A_Home-Draft-API) 
 * [Implementation](https://github.com/imeji-community/imeji/tree/develop/src/main/java/de/mpg/imeji/rest) 
      * [Swagger](https://helloreverb.com/developers/swagger) is used to document the API as its implementation progresses. You can access the documentation at your local imeji instance (once you rebuild it from sources) at 
 
