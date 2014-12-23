@@ -3,7 +3,7 @@
 /items
 
 ##Format
-Response are in **JSON** format.
+Responses are in **JSON** format.
 
 ##GET /items/
 * Retrieves a list of items created by the user or shared explicitly with the user. 
