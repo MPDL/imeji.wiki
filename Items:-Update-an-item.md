@@ -1,5 +1,5 @@
 * [Full item update](https://github.com/imeji-community/imeji/wiki/Items:-Update-an-item#put-items)
-* [Partial item update](https://github.com/imeji-community/imeji/wiki/Items)
+* [Partial item update](https://github.com/imeji-community/imeji/wiki/Items:-Update-an-item#patch-itemsid)
 
 ####Response status codes
 #####200 OK
