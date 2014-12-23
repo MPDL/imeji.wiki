@@ -1,6 +1,6 @@
 ##POST /collections/:id/shares
 Creates a new share for an imeji collection for any of supported operations.
-For supported operations see [Supported collection shares actions](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-shares#supported-actions) .
+For supported operations see [Supported collection shares](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-shares#supported-actions) .
 
 ####Response status codes
 #####201 Created
