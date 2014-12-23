@@ -1,7 +1,7 @@
 ##POST /items
 Creates a new imeji item in a collection.
 
-Implementation note v1:  No metadata can be created through the provided method. Only file can be uploaded or fetched from external storage.
+_**Implementation note v1:**_  No metadata can be created through the provided method. Only file can be uploaded or fetched from external storage.
 
 ####Response status codes
 #####201 Created
