@@ -1,9 +1,11 @@
 ##GET /items/:id/shares
 
-* Retrieves information about the shares of the item with provided _:id_
-* A user can provide a share for an item for following actions:
+Retrieves information about the shares of the item with provided _:id_
 
-    * READ- retrieve the items no matter the status and the visibility of the item
+###Supported actions 
+A user can provide a share for an item for following actions:
+
+* READ- retrieve the items no matter the status and the visibility of the item
 
 ####Response status codes
 #####200 OK
