@@ -2,11 +2,11 @@
 * Retrieves a list of collections accessible to the user (authorization optional).
 
 ####Example request
-`curl http://localhost:8080/collections`
+`curl http://<base-url-rest-api>/collections`
 
 ####Response
 JSON Formatted list
 
 ####Response status codes
-- **200** Successful GET and a list of collections contains at least one collection
-- **204** Successful GET and an empty list of collections is returned
+- **200 OK** Successful GET and a list of collections contains at least one collection
+- **204 No Content** Successful GET and an empty list of collections is returned
