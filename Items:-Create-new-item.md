@@ -61,4 +61,30 @@ In the example above, the file fetched will be renamed to the provided new _**fi
 An item will be created in Imeji, but the file content will not be uploaded to internal imeji storage, rather will be referenced. This method can be used to reference already existing file storage and describe the files through imeji. 
 
 #####Response
-* See [Get single item](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item) for example response
+* See also [Get single item](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item) for example response
+
+        {
+          "id": "DPVkdrApVu11zFeT",
+          "createdBy": {
+            "fullname": "admin, admin",
+            "userId": "w7ZfmmC5LQR8KJIN"
+          },
+          "modifiedBy": {
+            "fullname": "admin, admin",
+            "userId": "w7ZfmmC5LQR8KJIN"
+          },
+          "createdDate": "2014-12-23T13:25:58 +0100",
+          "modifiedDate": "2014-12-23T13:25:58 +0100",
+          "versionDate": "",
+          "status": "PENDING",
+          "version": 0,
+          "visibility": "PRIVATE",
+          "collectionId": "WI2WwImATeSje4VG",
+          "filename": "imeji_resource_history_resttest.png.png",
+          "mimetype": "image/png",
+          "checksumMd5": "a9e50be677d117e2354bed272ab2197f",
+          "webResolutionUrlUrl": "http://dev-faces.mpdl.mpg.de/imeji/file/WI2WwImATeSje4VG/5a/49/ae/3b-6a36-4383-8172-021dc28f6304/0/web/5243bb04ff3e4bc1ec7aa861f7f26ed7.jpg",
+          "thumbnailUrl": "http://dev-faces.mpdl.mpg.de/imeji/file/WI2WwImATeSje4VG/5a/49/ae/3b-6a36-4383-8172-021dc28f6304/0/thumbnail/5243bb04ff3e4bc1ec7aa861f7f26ed7.jpg",
+          "fileUrl": "http://dev-faces.mpdl.mpg.de/imeji/file/WI2WwImATeSje4VG/5a/49/ae/3b-6a36-4383-8172-021dc28f6304/0/original/5243bb04ff3e4bc1ec7aa861f7f26ed7.png",
+          "metadata": []
+        }
