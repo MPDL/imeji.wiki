@@ -1,5 +1,5 @@
 ##POST /collections
-*Creates a new imeji collection
+Creates a new imeji collection
 
 ####Response status codes
 #####201 Created
