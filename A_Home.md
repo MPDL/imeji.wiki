@@ -7,7 +7,7 @@ Take a look at the upcoming design of the Imeji Data API, contribute to the desi
        `http://<localhost-imeji-instance-url>/imeji/rest-doc/index.html`
 
 * [Python Client] (https://github.com/imeji-community/pyimeji)
-* Features design and specifications
+* [Features design and specifications](https://github.com/imeji-community/imeji/wiki/Features-design-and-specifications)
 
 ##[Imeji Community Blog ](http://imeji.org)
 
