@@ -20,7 +20,7 @@ The body of the request is not syntactically correct, user provided false json b
 #####422 Unprocessable Entity
 Wrong data provided for the item e.g. badly formatted file name
 
-##PUT /items
+##PUT /items/:id
 Updates an existing item
 
 _**Implementation note v1:**_  No metadata can be updated through the provided method. Only file can be updated.
@@ -95,3 +95,8 @@ An item will be updated in Imeji, but the file content will not be uploaded to i
           "fileUrl": "http://dev-faces.mpdl.mpg.de/imeji/file/WI2WwImATeSje4VG/5a/49/ae/3b-6a36-4383-8172-021dc28f6304/0/original/5243bb04ff3e4bc1ec7aa861f7f26ed7.png",
           "metadata": []
         }
+
+
+##PATCH /items/:id
+Updates an existing item partially
+Note: Method TBD
