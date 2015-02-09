@@ -14,7 +14,8 @@ Responses are in **JSON** format.
 ##GET /items/:id
 * Retrieves an item with this _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item)
-* Status: Implemented in v1
+* Status: Implemented 
+
 
 ##GET /items/:id/versions
 * Retrieves history of the item with this item _:id_
@@ -27,7 +28,7 @@ Responses are in **JSON** format.
 ##POST /items
 * Creates a new item
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Create-new-item)
-* Status: Implemented in v1 (metadata not supported)
+* Status: Implemented (metadata supported, file upload, fetch or reference from external URL supported)
 
 ##POST /items/:id/shares
 * Creates a new item share
@@ -36,10 +37,12 @@ Responses are in **JSON** format.
 ##PUT /items/:id
 * Updates an existing item
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Update-an-item)
+* Status: Implemented  (metadata supported, file upload, fetch or reference from external URL supported)
 
 ##DELETE /items/:id
 * Deletes an existing item
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Delete-an-item)
+* Status: Implemented 
 
 ##DELETE /items/:id/shares/:shareid
 * Deletes an existing item share
