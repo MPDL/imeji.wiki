@@ -44,10 +44,12 @@ Response are in **JSON** format.
 ##PUT /collections/:id/discard
 * Discards an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Discard-a-collection)
+* Status: Implemented in v1
 
 ##DELETE /collections/:id
 * Deletes an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection)
+* Status: Implemented in v1
 
 ##DELETE /collections/:id/shares/:shareid
 * Deletes an existing share assigned to a collection or user
