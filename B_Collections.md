@@ -13,7 +13,7 @@ Response are in **JSON** format.
 ##GET /collections/:id
 * Retrieves a collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
-* Status: Implemented in v1
+* Status: Implemented
 
 ##GET /collections/:id/versions
 * Retrieves collection history of the collection with this collection _:id_
@@ -26,7 +26,7 @@ Response are in **JSON** format.
 ##POST /collections
 * Creates a new collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-collection)
-* Status: Implemented in v1
+* Status: Implemented
 
 ##POST /collections/:id/shares
 * Creates a new collection share
@@ -39,18 +39,19 @@ Response are in **JSON** format.
 ##PUT /collections/:id/release
 * Releases an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-a-collection)
-* Status: Implemented in v1
+* Status: Implemented 
 
 ##PUT /collections/:id/discard
 * Discards an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Discard-a-collection)
-* Status: Implemented in v1
+* Status: Implemented
 
 ##DELETE /collections/:id
 * Deletes an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection)
-* Status: Implemented in v1
+* Status: Implemented
 
 ##DELETE /collections/:id/shares/:shareid
 * Deletes an existing share assigned to a collection or user
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection-share)
+* Status: implemented
