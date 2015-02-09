@@ -1,6 +1,6 @@
 ##DELETE /collections/:id
 
-Deletes the collection with identifier _:id_
+Deletes the collection with identifier _:id_, if the collection is not with status "RELEASED". It deletes as well all items in the collection and the metadata profile of the collection.
 
 ####Response status codes
 #####204 No Content
