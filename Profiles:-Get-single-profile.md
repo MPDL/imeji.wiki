@@ -1,6 +1,9 @@
 ##GET /profiles/:id
 *Retrieves a profile with this id
 
+##GET /profiles/default
+*Retrieves default metadata profile for the imeji instance. The Id of this profile can be used when creating a collection.
+
 ####Response status codes
 #####200 OK
 Successful retrieval of the profilewith provided _:id_
