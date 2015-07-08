@@ -9,7 +9,7 @@
 
   `curl http://<base-url-rest-api>/albums/YgzeK4cLp5LTpA_9/members`
 
-*Members filtered by a Query
+*Members filtered by a query
 
   `curl http://<base-url-rest-api>/albums/YgzeK4cLp5LTpA_9/members?q=test`
 
