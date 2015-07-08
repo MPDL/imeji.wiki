@@ -16,25 +16,10 @@ Response are in **JSON** format.
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
 * Status: Implemented
 
-##GET /collections/:id/versions
-* Retrieves collection history of the collection with this collection _:id_
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-versions)
-* Status: Not implemented
-
-##GET /collections/:id/shares
-* Retrieves list of shares of the collection with this collection _:id_
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-shares)
-* Status: Not implemented
-
 ##POST /collections
 * Creates a new collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-collection)
 * Status: Implemented
-
-##POST /collections/:id/shares
-* Creates a new collection share
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-share)
-* Status: Not implemented
 
 ##PUT /collections/:id
 * Updates an existing collection
@@ -55,13 +40,8 @@ Response are in **JSON** format.
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection)
 * Status: Implemented
 
-##DELETE /collections/:id/shares/:shareid
-* Deletes an existing share assigned to a collection or user
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection-share)
-* Status: implemented
 
 #Future versions (optional, not implemented)
-
 ##GET /collections/:id/versions
 * Retrieves collection history of the collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-versions)
