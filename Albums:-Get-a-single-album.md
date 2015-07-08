@@ -1,41 +1,21 @@
-##GET /collections/:id
-*Retrieves a collection with this collection id
+##GET /albums/:id
+*Retrieves an album with this album _:id
 
 ####Response status codes
 #####200 OK
-Successful retrieval of the collection with provided _:id_
+Successful retrieval of the album
 
 #####404 Not found
-The collection with provided _:id_ is not found (does not exist)
+The album with provided _:id_ is not found (does not exist)
 
 #####401 Unauthorized
-Authentication is necessary to retrieve this collection
+Authentication is necessary to retrieve this album
 
 #####403 Forbidden
-Wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
+Wrong credentials provided to retrieve this album (e.g. pending album, but a user who is not creator of this album and does not have a share for this album tries to retrieve it)
 
 ####Example request
-`curl http://<base-url>/collections/FKMxUpYdV9N2J4XG`
-
-#####Example response body
-    ##GET /collections/:id
-*Retrieves a collection with this collection id
-
-####Response status codes
-#####200 OK
-Successful retrieval of the collection with provided _:id_
-
-#####404 Not found
-The collection with provided _:id_ is not found (does not exist)
-
-#####401 Unauthorized
-Authentication is necessary to retrieve this collection
-
-#####403 Forbidden
-Wrong credentials provided to retrieve this collection (e.g. pending collection, but a user who is not creator of this collection and does not have a share for this collection tries to retrieve it)
-
-####Example request
-`curl http://<base-url>/collections/FKMxUpYdV9N2J4XG`
+`curl http://<base-url>/albums/FKMxUpYdV9N2J4XG`
 
 #####Example response body
 
