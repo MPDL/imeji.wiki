@@ -5,10 +5,11 @@
 ##Format
 Response are in **JSON** format.
 
+#V1
 ##GET /collections/
 * Retrieves a list of collections accessible to the user (authorization optional).
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-accessible-collections)
-* Note: TBD further
+* Status: Implemented
 
 ##GET /collections/:id
 * Retrieves a collection with this collection _:id_
@@ -18,10 +19,12 @@ Response are in **JSON** format.
 ##GET /collections/:id/versions
 * Retrieves collection history of the collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-versions)
+* Status: Not implemented
 
 ##GET /collections/:id/shares
 * Retrieves list of shares of the collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-shares)
+* Status: Not implemented
 
 ##POST /collections
 * Creates a new collection
@@ -31,6 +34,7 @@ Response are in **JSON** format.
 ##POST /collections/:id/shares
 * Creates a new collection share
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-share)
+* Status: Not implemented
 
 ##PUT /collections/:id
 * Updates an existing collection
@@ -55,3 +59,25 @@ Response are in **JSON** format.
 * Deletes an existing share assigned to a collection or user
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection-share)
 * Status: implemented
+
+#Future versions (optional, not implemented)
+
+##GET /collections/:id/versions
+* Retrieves collection history of the collection with this collection _:id_
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-versions)
+* Status: Not implemented
+
+##GET /collections/:id/shares
+* Retrieves list of shares of the collection with this collection _:id_
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-shares)
+* Status: Not implemented
+
+##POST /collections/:id/shares
+* Creates a new collection share
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-share)
+* Status: Not implemented
+
+##DELETE /collections/:id/shares/:shareid
+* Deletes an existing share assigned to a collection or user
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection-share)
+* Status: Not implemented
