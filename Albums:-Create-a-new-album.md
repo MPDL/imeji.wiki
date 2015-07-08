@@ -101,7 +101,7 @@ The body of the request is syntactically correct, but data are not semantically 
             ]
         }
      ]
-   }
+    }
 
 #####Response
 * See [Albums: Get a single album](https://github.com/imeji-community/imeji/wiki/Albums:-Get-a-single-album) for example response
