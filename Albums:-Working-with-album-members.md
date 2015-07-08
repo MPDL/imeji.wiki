@@ -1,4 +1,4 @@
-##GET /albums/_:id/members
+##GET /albums/:id/members
 * Retrieves a list of album members (items) accessible to the user (authorization optional).
 
 ####Example request
