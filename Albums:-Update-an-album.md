@@ -33,13 +33,14 @@ Wrong data provided for the album e.g. user did not provide a title for the albu
             http://<baseurl>/albums/FKMxUpYdV9N2J4XG
 
 #####Example request body
+
       {  
-    "id":"YgzeK4cLp5LTpA_9",
-  /* 
+     "id":"YgzeK4cLp5LTpA_9",
+     /* 
       Following album data in the comment are not editable, they are automatically provided by 
       the system.
-  */
-  /*
+     */
+     /*
     "createdBy":{  
         "fullname":"imeji, admin",
         "userId":"WuExL7x5lGcyZpU"
@@ -93,87 +94,5 @@ Wrong data provided for the album e.g. user did not provide a title for the albu
 
 
 ####Example response body
-* See [Collections: Get a single collection](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection) for an example response body 
+* See [Albums: Get a single album](https://github.com/imeji-community/imeji/wiki/Albums:-Get-a-single-album) for an example response body 
 
-##PATCH /collections/:id
-Partially updates the collection (subset of any of the collection information) will only update this information.
-
-#####Example request
-
-     
-####Example request
-
-     curl --user admin:admin \
-           --header "Content-Type:application/json" \
-           --header "Accept: application/json" \
-           --request PATCH \
-           --data '{<see_example_request_body_below>}' \
-            http://<baseurl>/collections/FKMxUpYdV9N2J4XG
-
-#####Example request body (updating only title and description)
-
-     {
-       "title":"Test Title Updated",
-       "description":"Test Description Updated",
-     }
-
-#####Example request body (updating only the name and the description of the first author organization)
-
-       {
-         "contributors":[  
-             {  
-                 "position":0,
-                 "organizations":[  
-                     {  
-                         "name":"The updated name of the organization",
-                         "description":"The updated description of the organization"
-                      }
-                   ]
-              }
-            ]
-         }
-
-####Example response body
-Returns back the updated information snippet e.g. 
-
-    
-     {
-       "title":"Test Title Updated",
-       "description":"Test Description Updated",
-     }
-
-
-or 
-
-     {
-      "contributors":[  
-             {  
-                 "position":0,
-                 "id":"Od6MTBSdXYPWYSU1",
-                 "familyName":"White",
-                 "givenName":"John",
-                 "completeName":"White, John",
-                 "alternativeName":"",
-                 "role":"author",
-                 "identifiers":[  
-                     {  
-                         "type":"imeji",
-                         "value":"http://pubman.mpdl.mpg.de/cone/persons/resource/persons96343"
-                     }
-                   ],
-                 "organizations":[  
-                     {  
-                         "position":0,
-                         "id":"94zMk2OtjJAWtXIH",
-                         "name":"The updated name of the organization",
-                         "description":"The updated description of the organization",
-                         "identifiers":[  
-                             {  
-                                 "type":"imeji",
-                                 "value":"escidoc:persistent1"
-                             }
-                          ]
-                      }
-                   ]
-                 }
-              }
