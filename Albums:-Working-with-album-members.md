@@ -3,6 +3,7 @@
 
 ####Response status codes
 - **200 OK** Successful GET and a list of items contains at least one item
+- **404 Not Found** Album with provided id does not exist
 
 ####Example request
 *All members
