@@ -16,11 +16,6 @@ Response are in **JSON** format.
 * [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Get-a-single-album)
 * Status: Implemented
 
-##GET /albums/:id/items
-* Retrieves all items within the album with this album  _:id_ 
-* [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Get-a-single-album)
-* Status: Implemented
-
 ##POST /albums
 * Creates a new album
 * [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Create-a-new-album)
