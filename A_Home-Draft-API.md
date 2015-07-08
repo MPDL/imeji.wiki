@@ -10,5 +10,5 @@ Create, retrieve, update, delete, release imeji metadata profiles.
 Search imeji resources
 # Administrative
 For the time being, log-in, log-out only
-# Albums
+# [Albums](https://github.com/imeji-community/imeji/wiki/D_Albums)
 Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
