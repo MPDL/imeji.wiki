@@ -55,7 +55,7 @@ Wrong data provided for the album e.g. user did not provide a title for the albu
     "status":"PENDING",
     "version":0,
     "discardComment":"",
-   */
+     */
     "title":"Research Data Album",
     "description":"Test for research data album",
     "contributors":[  
