@@ -27,12 +27,12 @@ Response are in **JSON** format.
 
 ##PUT /albums/:id/release
 * Releases an existing album 
-* [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Release-Discard-an-album)
+* [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Release-or-Discard-an-album)
 * Status: Implemented 
 
 ##PUT /albums/:id/discard
 * Discards an existing album
-* [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Release-Discard-an-album)
+* [Method description](https://github.com/imeji-community/imeji/wiki/Albums:-Release-or-Discard-an-album)
 * Status: Implemented
 
 ##DELETE /albums/:id
