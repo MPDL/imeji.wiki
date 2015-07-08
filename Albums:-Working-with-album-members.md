@@ -17,3 +17,16 @@
 ####Example Response
 JSON Formatted list of items, see [Retrieve list of items example](https://github.com/imeji-community/imeji/wiki/Items:-Get-accessible-items)
 
+##DELETE /albums/:id/members
+* Removes all album members from an Album
+
+####Response status codes
+- **204 No Content** Successful Delete no content is returned
+- **404 Not Found** Album with provided id does not exist
+- **422 Unprocessable Entity** Album must not be empty when it is released
+
+####Example request
+
+  `curl -X "DELETE" http://<base-url-rest-api>/albums/YgzeK4cLp5LTpA_9/members`
+####Example response
+- no content is return in the response (204)
