@@ -4,7 +4,7 @@
 ##PUT /albums/:id/discard
 * Discard an album with this album _:id 
 
-##Response status codes
+####Response status codes
 #####200 OK
 Successful release/discard of the album with provided _:id_
 
