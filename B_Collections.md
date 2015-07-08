@@ -16,6 +16,11 @@ Response are in **JSON** format.
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
 * Status: Implemented
 
+##GET /collections/:id/items
+* Retrieves all items within the collection with this collection _:id_ 
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
+* Status: Implemented
+
 ##POST /collections
 * Creates a new collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-collection)
