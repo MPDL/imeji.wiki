@@ -1,3 +1,4 @@
+#V1
 ##GET /storage
 Retrieves storage properties of an imeji instance
 
