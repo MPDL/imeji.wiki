@@ -55,7 +55,7 @@ Collection can not be discarded due to validation errors such as: collection has
 
 ####Example request
 
-`       curl --user admin:admin \
+     ` curl --user admin:admin \
            --header "Content-Type:application/json" \
            --header "Accept: application/json" 
            --data '{"discardComment":"Test with CURL Discarding "}'  PUT \
