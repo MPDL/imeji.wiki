@@ -17,3 +17,12 @@ Responses are in **JSON** format.
 ##DELETE /profiles/:id
 * Deletes a metadata profile with this _:id_ 
 * [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-delete-a-Metadata-Profile)
+
+##PUT /profiles/:id/release
+* Releases a metadata profile with this _:id_ 
+* [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-Release-or-discard-a-Metadata-Profile)
+
+##PUT /profiles/:id/discard
+* Discards a metadata profile with this _:id_ 
+* [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-Release-or-discard-a-Metadata-Profile)
+
