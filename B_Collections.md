@@ -9,22 +9,19 @@ Response are in **JSON** format.
 ##GET /collections/
 * Retrieves a list of collections accessible to the user (authorization optional).
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-accessible-collections)
-* Status: Implemented
 
 ##GET /collections/:id
 * Retrieves a collection with this collection _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
-* Status: Implemented
 
 ##GET /collections/:id/items
 * Retrieves all items within the collection with this collection _:id_ 
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
-* Status: Implemented
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-Items)
+
 
 ##POST /collections
 * Creates a new collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Create-a-new-collection)
-* Status: Implemented
 
 ##PUT /collections/:id
 * Updates an existing collection
@@ -33,18 +30,14 @@ Response are in **JSON** format.
 ##PUT /collections/:id/release
 * Releases an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-a-collection)
-* Status: Implemented 
 
 ##PUT /collections/:id/discard
 * Discards an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Discard-a-collection)
-* Status: Implemented
 
 ##DELETE /collections/:id
 * Deletes an existing collection
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Delete-a-collection)
-* Status: Implemented
-
 
 #Future versions (optional, not implemented)
 ##GET /collections/:id/versions
