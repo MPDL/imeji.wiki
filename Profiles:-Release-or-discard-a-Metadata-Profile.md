@@ -27,14 +27,14 @@ Wrong credentials provided to release/discard this profile
 
 ####Example request: _release _
 
-`       curl --user admin:admin \`
-           `--request PUT \`
-           `https://<baseurl>/profiles/YgzeK4cLp5LTpA_9/release`
+        curl --user admin:admin 
+           --request PUT 
+           https://<baseurl>/profiles/YgzeK4cLp5LTpA_9/release
       
 
 ####Example request: _discard_
 
-`       curl --user admin:admin \`
+       `curl --user admin:admin \`
            `--request PUT \`
            `--data '{"This is a discard comment"}' \`
            `https://<baseurl>/profiles/YgzeK4cLp5LTpA_9/discard`
