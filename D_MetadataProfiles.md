@@ -11,6 +11,6 @@ Responses are in **JSON** format.
 
 
 ##GET /profiles/:id
-* Retrieves a metadata profile with this _:id_
+* Retrieves a metadata profile with this _:id_ (optionally, if for id value "default" is specified, default profile is retrieved)
 * [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-Get-single-profile)
 
