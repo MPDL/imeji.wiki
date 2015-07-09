@@ -43,4 +43,4 @@ Wrong credentials provided to release/discard this profile
 ####Example response
    By successful release/discard, this method should return 200 OK as response code + JSON representation of the  updated profile.
 
-   See [Profiles: Get a single profile example](https://github.com/imeji-community/imeji/wiki/Profiles:-Get-a-single-profile)
+   See [Profiles: Get a single profile example](https://github.com/imeji-community/imeji/wiki/Profiles:-Get-single-profile)
