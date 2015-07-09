@@ -1,6 +1,10 @@
 ##PUT /collections/:id/discard
 * Discards a collection with this collection id
 
+###Parameters (discard only)
+* discardComment - text representing the discard comment
+
+
 ####Response status codes
 #####200 OK
 Successful discard of the collection with provided _:id_
@@ -27,7 +31,7 @@ Collection can not be discarded due to validation errors such as: collection has
       
 
 ####Example response
-   By successful release, this method should return 200 OK as response code + JSON representation of the discarded collection  (for successful discards only).
+   By successful discard, this method should return 200 OK as response code + JSON representation of the discarded collection  (for successful discards only).
 
    See [Collections: Get a single collection example](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection)
 
