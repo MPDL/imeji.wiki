@@ -1,6 +1,9 @@
 ##GET /items/:id
 *Retrieves an item this item _:id_
 
+###Parameters
+* **syntax**- (raw|default) - Desired format of the result (if anything different than "raw" is specified, default syntax will be used)
+
 ####Response status codes
 #####200 OK
 Successful retrieval of the item with provided _:id_
@@ -14,10 +17,54 @@ Authentication is necessary to retrieve this item
 #####403 Forbidden
 Wrong credentials provided to retrieve this item (e.g. pending item, but a user who is not a creator and does not have a share tries to retrieve it)
 
-####Example request
+####Example request (default syntax)
 `curl http://<base-url-rest-api>/e23kOHO8GwHogh1v`
 
-#####Example response body
+######Example response body 
+    
+    {  
+    "id":"MzNF1E5iJogKnG99",
+    "createdBy":{  
+        "fullname":"Shi, Allen",
+        "userId":"VVP5wGtYQMzvQUQ3"
+    },
+    "modifiedBy":{  
+        "fullname":"Shi, Allen",
+        "userId":"VVP5wGtYQMzvQUQ3"
+    },
+    "createdDate":"2015-06-23T11:16:04 +0200",
+    "modifiedDate":"2015-06-23T11:16:04 +0200",
+    "versionDate":"",
+    "status":"RELEASED",
+    "version":0,
+    "discardComment":"",
+    "visibility":"PUBLIC",
+    "collectionId":"DCQVKA8esikfRTWi",
+    "filename":"20150623_111553.wav",
+    "mimetype":"audio/x-wav",
+    "checksumMd5":"0d67ea9c14806b2b0dc0fadd0ec831f3",
+    "webResolutionUrlUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/web/eb35833b12507d068708b71d4ec66b40.jpg",
+    "thumbnailUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/thumbnail/eb35833b12507d068708b71d4ec66b40.jpg",
+    "fileUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/original/eb35833b12507d068708b71d4ec66b40.wav",
+    "fileSize":132652,
+    "metadata":{  
+        "tags":"test",
+        "author":"Allen",
+        "title":"Amalienstraße 33-37, 80799 München, Germany",
+        "location":{  
+            "name":"Amalienstraße 33-37, 80799 München, Germany",
+            "longitude":11.5768219,
+            "latitude":48.1480312
+        },
+        "deviceID":"1",
+        "accuracy":21.21299934387207
+    }
+    }
+
+####Example request (raw syntax)
+`curl http://<base-url-rest-api>/e23kOHO8GwHogh1v?syntax=raw`
+
+#####Example response body (raw syntax)
        {
         "id": "PiX9p5cB16aPiLkY",
         "createdBy": {
