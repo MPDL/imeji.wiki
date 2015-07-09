@@ -30,3 +30,30 @@ JSON Formatted list of items, see [Retrieve list of items example](https://githu
   `curl -X "DELETE" http://<base-url-rest-api>/albums/YgzeK4cLp5LTpA_9/members`
 ####Example response
 - no content is return in the response (204)
+
+##PUT /albums/:id/members/link
+* links items provided in the message body to an Album
+
+####Response status codes
+- **404 Not Found** Album with provided id does not exist or item referenced in the message body does not exist
+- **422 Unprocessable Entity** e.g. Album is discarded, members can not be added
+- **200 OK** Successful addition of new album members
+
+####Example request
+
+  `curl --user admin:admin \
+       --header "Content-Type:application/json" \
+       --header "Accept: application/json" \
+       --request PUT\
+       --data '["Item-id1", "Item-id2", "Item-id3"]' \
+       http://<baseurl>/albums/<albumid>/members/link`
+
+
+####Example response
+In case of successfull linking (response code 200), list of identifiers of Album items is returned
+
+    [
+     "FJW4Cev83SWBZeW",
+     "LcWVufyR7sGNPTVe",
+     "inGiwtAC9jKUuilJ"
+     ]
