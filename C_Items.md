@@ -3,12 +3,12 @@
 /items
 
 #v1
-##Format
+##Formats
 All responses are in **JSON** format. From version V1 of the REST API, two JSON formats for items are supported:
 *default (simple)format
 *raw format
 
-Except for **PATCH **operation, all operations on Items resource are enabled for both formats. Default and raw format differ in the representation of the metadata. While raw format represents the Item metadata with full metadata information (metadata URI, label, etc.), raw format represents and accepts the item metadata as a "key:value" pairs. See examples below.
+Except for the **PATCH** operation, all operations on Items resource are enabled for both formats. Default and raw format differ in the representation of the metadata. While raw format represents the Item metadata with full metadata information (metadata type URI, metadata statement URI, labels, etc.), raw format represents and accepts the item metadata as a "key:value" pairs. See examples below.
 
 ###Default format (simple)
 
