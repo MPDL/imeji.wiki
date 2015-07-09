@@ -29,11 +29,11 @@ Response are in **JSON** format.
 
 ##PUT /collections/:id/release
 * Releases an existing collection
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-a-collection)
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-or-discard-a-collection)
 
 ##PUT /collections/:id/discard
 * Discards an existing collection
-* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Discard-a-collection)
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Release-or-discard-a-collection)
 
 ##DELETE /collections/:id
 * Deletes an existing collection
