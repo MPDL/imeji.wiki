@@ -41,12 +41,12 @@ JSON Formatted list of items, see [Retrieve list of items example](https://githu
 
 ####Example request
 
-  `curl --user admin:admin \
+    curl --user admin:admin \
        --header "Content-Type:application/json" \
        --header "Accept: application/json" \
        --request PUT\
        --data '["Item-id1", "Item-id2", "Item-id3"]' \
-       http://<baseurl>/albums/<albumid>/members/link`
+       http://<baseurl>/albums/<albumid>/members/link
 
 
 ####Example response
