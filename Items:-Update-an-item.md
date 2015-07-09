@@ -23,6 +23,9 @@ Wrong data provided for the item e.g. badly formatted file name
 ##PUT /items/:id
 Updates an existing item
 
+###Parameters
+
+
 _**Implementation note v1:**_  No metadata can be updated through the provided method. Only file can be updated.
 
 
