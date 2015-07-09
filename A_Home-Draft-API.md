@@ -4,11 +4,9 @@ This is the Imeji API Draft - purpose - to discuss it with the community and get
 Create, retrieve, update, delete, release imeji collections.
 # [Items](https://github.com/imeji-community/imeji/wiki/C_Items)
 Create, retrieve, update, delete, release imeji items.
-# Profiles
-Create, retrieve, update, delete, release imeji metadata profiles.
-# Search
-Search imeji resources
-# Administrative
-For the time being, log-in, log-out only
+# [Profiles](https://github.com/imeji-community/imeji/wiki/D_MetadataProfiles)
+Create, retrieve, update, delete, release descriptive metadata profiles.
 # [Albums](https://github.com/imeji-community/imeji/wiki/D_Albums)
 Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
+# [Storage](https://github.com/imeji-community/imeji/wiki/E_Storage)
+Retrieve imeji instance storage properties
