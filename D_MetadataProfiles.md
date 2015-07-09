@@ -14,6 +14,3 @@ Responses are in **JSON** format.
 * Retrieves a metadata profile with this _:id_
 * [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-Get-single-profile)
 
-##GET /profiles/default
-* Retrieves the default metadata profile within this imeji instance
-* [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-Get-default-profile)
