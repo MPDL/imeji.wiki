@@ -1,3 +1,15 @@
+# [Collections](https://github.com/imeji-community/imeji/wiki/B_Collections)
+Create, retrieve, update, delete, release imeji collections.
+# [Items](https://github.com/imeji-community/imeji/wiki/C_Items)
+Create, retrieve, update, delete, release imeji items.
+# [Profiles](https://github.com/imeji-community/imeji/wiki/D_MetadataProfiles)
+Create, retrieve, update, delete, release descriptive metadata profiles.
+# [Albums](https://github.com/imeji-community/imeji/wiki/D_Albums)
+Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
+# [Storage](https://github.com/imeji-community/imeji/wiki/E_Storage)
+Retrieve imeji instance storage properties
+
+
 ##V1 REST API Basepath
 
      <base-url>/rest/v1/ 
@@ -8,10 +20,12 @@
 
 
 
-###Versioning
+###Versioning Strategy
 
 Present imeji API versioning strategy is as follows:
 * only one version of imeji API will be supported at a time
+* non compatible version releases will have to increase the version number (e.g. to v2, v3 etc.) 
+* smaller modifications of the REST API which will not break client codes will not increase the version number
 * if users provide a request with e.g. /v1 whereas REST API is already serving version /v2 , system will provide response HTTP 410 Gone
 
     From  https://en.wikipedia.org/wiki/List_of_HTTP_status_codes#4xx_Client_Error
@@ -24,14 +38,4 @@ Present imeji API versioning strategy is as follows:
     to  purge the resource, and a "404 Not Found" may be used instead.
 
 * if users provide a request without explicit version number, latest available version of the requested operation will be invoked. There will be no guarantee that the operation will work for each client at any times.
-
-# [Collections](https://github.com/imeji-community/imeji/wiki/B_Collections)
-Create, retrieve, update, delete, release imeji collections.
-# [Items](https://github.com/imeji-community/imeji/wiki/C_Items)
-Create, retrieve, update, delete, release imeji items.
-# [Profiles](https://github.com/imeji-community/imeji/wiki/D_MetadataProfiles)
-Create, retrieve, update, delete, release descriptive metadata profiles.
-# [Albums](https://github.com/imeji-community/imeji/wiki/D_Albums)
-Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
-# [Storage](https://github.com/imeji-community/imeji/wiki/E_Storage)
-Retrieve imeji instance storage properties
+* Community and users shall be timely informed about any compatible/non-compatible API versions
