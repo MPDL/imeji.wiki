@@ -23,7 +23,7 @@ JSON Formatted list of items
 
 ####Response example 
 
-    {  
+    [{  
     "id":"MzNF1E5iJogKnG99",
     "createdBy":{  
         "fullname":"Shi, Allen",
@@ -60,7 +60,7 @@ JSON Formatted list of items
         "deviceID":"1",
         "accuracy":21.21299934387207
     }
-    }
+    }]
   
 
 ####Response example in raw syntax
