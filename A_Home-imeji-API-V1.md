@@ -10,7 +10,7 @@ Create, retrieve, update, delete imeji albums (optionally, possible revision of 
 Retrieve imeji instance storage properties
 
 
-##V1 REST API Basepath
+#V1 REST API Basepath
 
      <base-url>/rest/v1/ 
 
@@ -20,7 +20,7 @@ Retrieve imeji instance storage properties
 
 
 
-###Versioning Strategy
+#Versioning Strategy
 
 Present imeji API versioning strategy is as follows:
 * only one version of imeji API will be supported at a time
