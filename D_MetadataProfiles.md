@@ -5,6 +5,8 @@
 ##Format
 Responses are in **JSON** format.
 
+#V1
+
 ##GET /profiles/
 * Retrieves a list of metadata profiles to which user has access. 
 * [Method description](https://github.com/imeji-community/imeji/wiki/Profiles:-Retrieve-accessible-profiles)
