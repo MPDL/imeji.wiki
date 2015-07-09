@@ -39,3 +39,13 @@ Present imeji API versioning strategy is as follows:
 
 * if users provide a request without explicit version number, latest available version of the requested operation will be invoked. There will be no guarantee that the operation will work for each client at any times.
 * Community and users shall be timely informed about any compatible/non-compatible API versions
+
+# Useful Links
+
+* [Implementation](https://github.com/imeji-community/imeji/tree/develop/src/main/java/de/mpg/imeji/rest) 
+* [Documentation (Swagger)](https://helloreverb.com/developers/swagger) is used to document the API as its implementation progresses. You can access the documentation at your local imeji instance (once you rebuild it from sources) at 
+
+       `http://<localhost-imeji-instance-url>/rest-doc/index.html`
+
+* [Python Client] (https://github.com/imeji-community/pyimeji)
+
