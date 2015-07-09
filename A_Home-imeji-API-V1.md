@@ -1,3 +1,6 @@
+#V1 REST API Basepath
+
+<base-url>/rest/v1/
 
 # [Collections](https://github.com/imeji-community/imeji/wiki/B_Collections)
 Create, retrieve, update, delete, release imeji collections.
