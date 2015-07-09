@@ -57,3 +57,22 @@ In case of successfull linking (response code 200), list of identifiers of Album
      "LcWVufyR7sGNPTVe",
      "inGiwtAC9jKUuilJ"
      ]
+
+
+##PUT /albums/:id/members/unlink
+* removes items provided in the message body from Album with provided :id 
+
+####Response status codes
+- **404 Not Found** Album with provided id does not exist or item referenced in the message body does not exist
+- **204 No Content** Successful removal of album members, no content is returned
+
+####Example request
+
+    curl --user admin:admin \
+       --header "Content-Type:application/json" \
+       --header "Accept: application/json" \
+       --request PUT\
+       --data '["Item-id1", "Item-id2"]' \
+       http://<baseurl>/albums/<albumid>/members/unlink
+
+
