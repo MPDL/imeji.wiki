@@ -68,26 +68,26 @@ An item will be created in Imeji, but the file content will not be uploaded to i
 * See also [Get single item](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item) for example response
 
         {  
-    "id":"MzNF1E5iJogKnG99",
-    "createdBy":{  
+       "id":"MzNF1E5iJogKnG99",
+      "createdBy":{  
         "fullname":"Shi, Allen",
         "userId":"VVP5wGtYQMzvQUQ3"
-    },
-    "modifiedBy":{  
+      },
+     "modifiedBy":{  
         "fullname":"Shi, Allen",
         "userId":"VVP5wGtYQMzvQUQ3"
-    },
-    "createdDate":"2015-06-23T11:16:04 +0200",
-    "modifiedDate":"2015-06-23T11:16:04 +0200",
-    "versionDate":"",
-    "status":"RELEASED",
-    "version":0,
-    "discardComment":"",
-    "visibility":"PUBLIC",
-    "collectionId":"DCQVKA8esikfRTWi",
-    "filename":"20150623_111553.wav",
-    "mimetype":"audio/x-wav",
-    "checksumMd5":"0d67ea9c14806b2b0dc0fadd0ec831f3",
+     },
+     "createdDate":"2015-06-23T11:16:04 +0200",
+     "modifiedDate":"2015-06-23T11:16:04 +0200",
+     "versionDate":"",
+     "status":"RELEASED",
+     "version":0,
+     "discardComment":"",
+     "visibility":"PUBLIC",
+     "collectionId":"DCQVKA8esikfRTWi",
+     "filename":"20150623_111553.wav",
+     "mimetype":"audio/x-wav",
+     "checksumMd5":"0d67ea9c14806b2b0dc0fadd0ec831f3",
     "webResolutionUrlUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/web/eb35833b12507d068708b71d4ec66b40.jpg",
     "thumbnailUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/thumbnail/eb35833b12507d068708b71d4ec66b40.jpg",
     "fileUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/original/eb35833b12507d068708b71d4ec66b40.wav",
@@ -95,5 +95,5 @@ An item will be created in Imeji, but the file content will not be uploaded to i
     "metadata":{  
         "tags":"mytags",
         "title":"some Title",
-    }
-    }
+     }
+     }
