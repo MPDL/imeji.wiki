@@ -1,8 +1,13 @@
 ##GET /albums
 * Retrieves a list of albums accessible to the user (authorization optional).
+###Parameters
+q- Search query for Albums (see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
 
-####Example request
+####Example request to retrieve all Albums
 `curl http://<base-url-rest-api>/albums`
+
+####Example request to retrieve Albums filtered by query
+`curl http://<base-url-rest-api>/albums?q=test`
 
 ####Response
 JSON Formatted list of Albums
