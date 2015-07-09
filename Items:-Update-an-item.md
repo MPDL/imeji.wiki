@@ -24,7 +24,7 @@ Wrong data provided for the item e.g. badly formatted file name
 **Full update** of an existing item completely. Metadata not provided in the json body will be removed from the item.
 Only metadata where values are specified will remain after the item update.
 
-This method supports both **raw** and **default** formats.
+This method supports both **raw** and **default** formats and supports update of the item file (via new upload, reference or fetch).
 
 ###Parameters
 
@@ -45,5 +45,28 @@ See examples for request body for [creation of new item](https://github.com/imej
 
 
 ##PATCH /items/:id
-Updates an existing item partially
-Note: Method TBD
+Updates the metadata of an existing item partially. 
+This method supports only the **default** format and does not support item file update (via new upload, reference or fetch).
+
+###Parameters
+* **json** - the JSON formatted item **in default format** (containing collection URI, metadata or optionally, fetch/reference URL in case when **file** parameter is not provided i.e. file is not explicitly uploaded). Note that **JSON body must contain element "collectionId"** with valid collection identifier.
+
+#####Example request
+      
+    curl --user admin:admin --request PATCH \
+           --data '{<see_example_request_body_below>}' \
+           http://<base-url-rest-api>/items/DPVkdrApVu11zFeT
+
+
+#####Example request body
+   
+      {  
+      "metadata":{  
+        "tags":"test patching tags",
+        "author":"Patcher"
+       }
+      }
+
+
+#####Example response
+*For example response see the output of GET single item in [default item format](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item#example-response-body)
