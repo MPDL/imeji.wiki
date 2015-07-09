@@ -4,6 +4,10 @@
 ##PUT /albums/:id/discard
 * Discard an album with this album _:id 
 
+###Parameters (discard only)
+* discardComment - text representing the discard comment
+
+
 ####Response status codes
 #####200 OK
 Successful release/discard of the album with provided _:id_
@@ -31,6 +35,7 @@ Wrong credentials provided to release/discard this album
 
 `       curl --user admin:admin \`
            `--request PUT \`
+           `--data '{"This is a discard comment"}' \`
            `https://<baseurl>/albums/YgzeK4cLp5LTpA_9/discard`
       
 
