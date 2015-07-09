@@ -20,6 +20,9 @@ Wrong credentials provided to retrieve this profile(e.g. pending profile, but a 
 ####Example request
 `curl http://<base-url>/profiles/FKMxUpYdV9N2J4XG`
 
+####Example request for default profile
+`curl http://<base-url>/profiles/default`
+
 #####Example response body
 
     {  
