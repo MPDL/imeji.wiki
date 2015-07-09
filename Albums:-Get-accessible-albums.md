@@ -1,5 +1,6 @@
 ##GET /albums
 * Retrieves a list of albums accessible to the user (authorization optional).
+
 ###Parameters 
 * q - Search query for Albums (see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
 
