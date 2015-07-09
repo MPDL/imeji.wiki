@@ -1,4 +1,3 @@
-Imeji API v1 documentation
 
 # [Collections](https://github.com/imeji-community/imeji/wiki/B_Collections)
 Create, retrieve, update, delete, release imeji collections.
