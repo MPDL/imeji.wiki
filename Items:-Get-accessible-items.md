@@ -1,8 +1,17 @@
 ##GET /items/
 * Retrieves a list of items accessible to the user (authorization optional).
 
+###Parameters 
+* q - Search query for Items (see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
+
 ####Example request
-`curl http://<base-url-rest-api>/items`
+*All items accessible to user
+
+    `curl http://<base-url-rest-api>/items`
+
+*Items with "test" in their metadata
+
+    `curl http://<base-url-rest-api>/items?q=test`
 
 ####Response
 JSON Formatted list of items
