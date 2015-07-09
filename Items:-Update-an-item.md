@@ -23,7 +23,8 @@ Wrong data provided for the item e.g. badly formatted file name
 ##PUT /items/:id
 **Full update** of an existing item completely. Metadata not provided in the json body will be removed from the item.
 Only metadata where values are specified will remain after the item update.
-This operation is supported for both raw and default formats.
+
+This method supports both **raw** and **default** formats.
 
 ###Parameters
 
