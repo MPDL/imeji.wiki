@@ -14,7 +14,7 @@ Retrieve imeji instance storage properties
 
      <base-url>/rest/v1/ 
 
-#REST API Basepath (any latest version)
+#REST API Basepath (latest version)
 
      <base-url>/rest/
 
