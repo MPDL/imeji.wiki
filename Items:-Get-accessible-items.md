@@ -11,9 +11,9 @@
 
     `curl http://<base-url-rest-api>/items`
 
-*Items with "test" in their metadata with raw syntax
+*Items with "test" in their metadata 
 
-    `curl http://<base-url-rest-api>/items?q=test&syntax=raw`
+    `curl http://<base-url-rest-api>/items?q=test`
 
 ####Response
 JSON Formatted list of items
@@ -22,49 +22,7 @@ JSON Formatted list of items
 - **200 OK** Successful GET and a list of items contains at least one item
 - **204 No content** Successful GET and an empty list of items is returned
 
-####Response example 
-
-    [{  
-    "id":"MzNF1E5iJogKnG99",
-    "createdBy":{  
-        "fullname":"Shi, Allen",
-        "userId":"VVP5wGtYQMzvQUQ3"
-    },
-    "modifiedBy":{  
-        "fullname":"Shi, Allen",
-        "userId":"VVP5wGtYQMzvQUQ3"
-    },
-    "createdDate":"2015-06-23T11:16:04 +0200",
-    "modifiedDate":"2015-06-23T11:16:04 +0200",
-    "versionDate":"",
-    "status":"RELEASED",
-    "version":0,
-    "discardComment":"",
-    "visibility":"PUBLIC",
-    "collectionId":"DCQVKA8esikfRTWi",
-    "filename":"20150623_111553.wav",
-    "mimetype":"audio/x-wav",
-    "checksumMd5":"0d67ea9c14806b2b0dc0fadd0ec831f3",
-    "webResolutionUrlUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/web/eb35833b12507d068708b71d4ec66b40.jpg",
-    "thumbnailUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/thumbnail/eb35833b12507d068708b71d4ec66b40.jpg",
-    "fileUrl":"https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/91/0e/f6/38-d071-42d9-a100-ee933c93393b/0/original/eb35833b12507d068708b71d4ec66b40.wav",
-    "fileSize":132652,
-    "metadata":{  
-        "tags":"test",
-        "author":"Allen",
-        "title":"Amalienstraße 33-37, 80799 München, Germany",
-        "location":{  
-            "name":"Amalienstraße 33-37, 80799 München, Germany",
-            "longitude":11.5768219,
-            "latitude":48.1480312
-        },
-        "deviceID":"1",
-        "accuracy":21.21299934387207
-    }
-    }]
-  
-
-####Response example in raw syntax
+####Response example
 
     [  
     {  
