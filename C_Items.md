@@ -193,7 +193,7 @@ Except for the **PATCH** operation, all operations on Items resource are enabled
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Delete-an-item)
 * Status: Implemented 
 
-
+<!--
 #Future versions 
 (optional, not implemented)
 ##GET /items/:id/versions
@@ -211,3 +211,4 @@ Except for the **PATCH** operation, all operations on Items resource are enabled
 ##DELETE /items/:id/shares/:shareid
 * Deletes an existing item share
 * [Method description](https://github.com/imeji-community/imeji/wiki/Items:-Delete-an-item-share)
+-->
