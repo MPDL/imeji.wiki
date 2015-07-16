@@ -4,7 +4,7 @@ Creates a new imeji item in a collection (multipart/form-data)
 ###Parameters 
 * **file** (multipart/form-data) - file to be uploaded when new item is created (optional)
 * **json** - the JSON formatted item (containing collection URI, metadata or optionally, fetch/reference URL in case when **file** parameter is not provided i.e. file is not explicitly uploaded). Note that **JSON body must contain element "collectionId"** with valid collection identifier.
-* **syntax** - syntax in which **json** has been formatted (raw|default) - if none or other than "raw" provided, input will be validated against default syntax
+<!-- * **syntax** - syntax in which **json** has been formatted (raw|default) - if none or other than "raw" provided, input will be validated against default syntax -->
 
 
 ####Response status codes
