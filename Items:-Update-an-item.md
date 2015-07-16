@@ -30,10 +30,13 @@ This method supports both **raw** and **default** formats and supports update of
 
 * **file** (multipart/form-data) - file to be uploaded when new item is updated (optional)
 * **json** - the JSON formatted item (containing collection URI, metadata or optionally, fetch/reference URL in case when **file** parameter is not provided i.e. file is not explicitly uploaded). Note that **JSON body must contain element "collectionId"** with valid collection identifier.
+
+<!--
 * **syntax** - syntax in which **json** has been formatted (raw|default) - if none or other than "raw" provided, input will be validated against default syntax
+-->
 
 
-####Example request (update item file - default format)
+####Example request (update item file)
 
     curl --user admin:admin -X PUT \
            -v include --form json='{<see_example_request_body_below>}' \
@@ -43,7 +46,7 @@ This method supports both **raw** and **default** formats and supports update of
 #####Example request body
 See examples for request body for [creation of new item](https://github.com/imeji-community/imeji/wiki/Items:-Create-new-item#example-request)
 
-
+<!--
 ##PATCH /items/:id
 Updates the metadata of an existing item partially. 
 This method supports only the **default** format and does not support item file update (via new upload, reference or fetch).
@@ -67,6 +70,6 @@ This method supports only the **default** format and does not support item file 
        }
       }
 
-
+-->
 #####Example response
-*For example response see the output of GET single item in [default item format](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item#example-response-body)
+*For example response see the output of [GET single item ](https://github.com/imeji-community/imeji/wiki/Items:-Get-single-item#example-response-body)
