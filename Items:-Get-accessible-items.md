@@ -3,7 +3,8 @@
 
 ###Parameters 
 * **q** - Search query for Items (see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
-* **syntax**- (raw|default) - Desired format of the result (if anything different than "raw" is specified, default syntax will be used)
+<!-- COMMENTED, not supported in V1-->
+<!-- * **syntax**- (raw|default) - Desired format of the result (if anything different than "raw" is specified, default syntax will be used) -->
 
 ####Example request
 *All items accessible to user
