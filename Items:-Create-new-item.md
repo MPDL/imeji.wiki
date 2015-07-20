@@ -38,7 +38,35 @@ The body of the request is syntactically correct, but data are not semantically 
 #######JSON body of request with directly uploaded file, file name is not provided explicitly
     {
           "collectionId": "WI2WwImATeSje4VG",
-          "metadata": {"tags":"mytags", "title":"some Title"}
+          "metadata": [ {
+          "position": 0,
+          "value": {
+            "text": "TEST DATA SET"
+          },
+          "statementUri": "http://imeji.org/terms/statement/YdQbalnDR2sqQQp",
+          "typeUri": "http://imeji.org/terms/metadata#text",
+          "labels": [
+            {
+              "language": "en",
+              "value": "DATA_SET_PARAMETER_NAME"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "value": {
+            "text": "This is a test data set"
+          },
+          "statementUri": "http://imeji.org/terms/statement/X4K2c_8ZSB9Hn2Fu",
+          "typeUri": "http://imeji.org/terms/metadata#text",
+          "labels": [
+            {
+              "language": "en",
+              "value": "Description"
+            }
+          ]
+        }
+       ]
       }
 
 #######JSON body of the request with directly uploaded file, but change the filename during item creation 
@@ -46,7 +74,35 @@ The body of the request is syntactically correct, but data are not semantically 
        {
           "collectionId": "WI2WwImATeSje4VG",
           "filename": "imeji_resource_history_resttest_changed_filename.png",
-          "metadata": {"tags":"mytags", "title":"some Title"}
+          "metadata": [ {
+          "position": 0,
+          "value": {
+            "text": "TEST DATA SET"
+          },
+          "statementUri": "http://imeji.org/terms/statement/YdQbalnDR2sqQQp",
+          "typeUri": "http://imeji.org/terms/metadata#text",
+          "labels": [
+            {
+              "language": "en",
+              "value": "DATA_SET_PARAMETER_NAME"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "value": {
+            "text": "This is a test data set"
+          },
+          "statementUri": "http://imeji.org/terms/statement/X4K2c_8ZSB9Hn2Fu",
+          "typeUri": "http://imeji.org/terms/metadata#text",
+          "labels": [
+            {
+              "language": "en",
+              "value": "Description"
+            }
+          ]
+        }
+        ]
         }
 
 #######JSON body of the request containing the URL from where the file should be fetched
@@ -54,7 +110,35 @@ The body of the request is syntactically correct, but data are not semantically 
           "collectionId": "WI2WwImATeSje4VG",
           "fetchUrl" : "http://somefetchurl/thisistheoriginalfilename.png"
           "filename": "imeji_resource_history_resttest_changed_filename.png",
-           "metadata": {"tags":"mytags", "title":"some Title"}
+           "metadata": [ {
+          "position": 0,
+          "value": {
+            "text": "TEST DATA SET"
+          },
+          "statementUri": "http://imeji.org/terms/statement/YdQbalnDR2sqQQp",
+          "typeUri": "http://imeji.org/terms/metadata#text",
+          "labels": [
+            {
+              "language": "en",
+              "value": "DATA_SET_PARAMETER_NAME"
+            }
+          ]
+        },
+        {
+          "position": 1,
+          "value": {
+            "text": "This is a test data set"
+          },
+          "statementUri": "http://imeji.org/terms/statement/X4K2c_8ZSB9Hn2Fu",
+          "typeUri": "http://imeji.org/terms/metadata#text",
+          "labels": [
+            {
+              "language": "en",
+              "value": "Description"
+            }
+          ]
+         }
+        ]
         }
 
 In the examples above, the file fetched will be renamed to the provided new _**filename**_. If the _**filename**_ parameter was ommitted, the _**original file name**_ is stored with the uploaded file (as fetched from the provided _**fetchUrl**_)
@@ -63,7 +147,6 @@ In the examples above, the file fetched will be renamed to the provided new _**f
        {
           "collectionId": "WI2WwImATeSje4VG",
           "referenceUrl" : "http://somefetchurl/thisistheoriginalfilename.png"
-           "metadata": {"tags":"mytags", "title":"some Title"}
         }
 
 An item will be created in Imeji, but the file content will not be uploaded to internal imeji storage, rather will be referenced. This method can be used to reference already existing file storage and describe the files through imeji. 
