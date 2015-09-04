@@ -10,11 +10,11 @@ For this purpose, JSON Body should contain a snippet referring to the desired me
 If the method is empty or different from "copy" or "reference" new metadata profile will be created. 
 
 ####Copy existing metadata profile
-When copying existing metadata profile, the collection creator actually reuses another existing profile as a template, and as soon as the collection is created (thus the profile is copied), collection creator may edit it according to own needs i.e. extend it with another metadata, change labels, remove some existing metadata, etc.
+When copying existing metadata profile, collection creator reuses another existing profile as a template, and as soon as the collection is created (thus the profile is copied), collection creator may edit it according to own needs i.e. extend it with another metadata, change labels, remove some existing metadata, etc.
 
 
 ####Reference existing metadata profile
-When referencing existing metadata profile, collection creator actually reuses another existing metadata profile by reference. This metadata profile can only be edited by the profile creator or administrator. 
+When referencing existing metadata profile, collection creator reuses another existing metadata profile by referencing it. Referenced metadata profile can only be edited by the profile creator or administrator (not necessary by collection creator). 
 
 
 ####Response status codes
