@@ -1,5 +1,14 @@
 ##POST /collections
-Creates a new imeji collection
+Creates a new imeji collection. During collection creation users may explicitly reference or copy an existing metadata profile used by any other collection, or the default imeji metadata profile.
+For this purpose, JSON Body should contain a snippet referring to the desired metadata profile.
+
+    "profile":{
+            "id":"id-of-existing-metadata-profile",
+            "method":"copy|reference"
+        }
+
+If the method is empty or different from "copy" or "reference" new metadata profile will be created.
+
 
 ####Response status codes
 #####201 Created
@@ -110,4 +119,3 @@ The body of the request is syntactically correct, but data are not semantically 
 
 #####Response
 * See [Get a single collection](https://github.com/imeji-community/imeji/wiki/Collections:-Get-a-single-collection) for example response
-
