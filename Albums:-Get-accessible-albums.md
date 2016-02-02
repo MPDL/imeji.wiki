@@ -3,6 +3,10 @@
 
 ###Parameters 
 * q - Search query for Albums (see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
+* **q** - Search query for Albums(see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
+* **offset** - display next "_value-of-offset-parameter_" albums in the search result
+* **size** - size of the list (20 is default)
+
 
 ####Example request to retrieve all Albums
 `curl http://<base-url-rest-api>/albums`
