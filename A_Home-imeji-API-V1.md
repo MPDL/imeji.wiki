@@ -9,10 +9,8 @@ Create, retrieve, update, delete, release descriptive metadata profiles.
 Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
 ## [Storage](https://github.com/imeji-community/imeji/wiki/E_Storage)
 Retrieve imeji instance storage properties
-## [Login](https://github.com/imeji-community/imeji/wiki/D_login)
-Login to imeji API
-## [Logout](https://github.com/imeji-community/imeji/wiki/D_logout)
-Logout from imeji API
+## [Authentication (login/logout)] (https://github.com/imeji-community/imeji/wiki/D_login_logout)
+Login or logout against your imeji instance
 
 #V1 REST API Basepath
 
