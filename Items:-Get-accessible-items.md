@@ -23,92 +23,92 @@ JSON Formatted list of items
 
 ####Response example
 
-    [  
-    {  
-        "id":"OSvNPKsx3ggOICCg",
-        "createdBy":{  
-            "fullname":"B",
-            "userId":"ru1IbM3wElWTHCil"
+    {
+  "query": "test",
+  "totalNumberOfResults": 47,
+  "numberOfResults": 20,
+  "offset": 0,
+  "size": 20,
+  "results": [
+    {
+      "id": "IN4hcv6c9ZnAW3pN",
+      "createdBy": {
+        "fullname": "Shi, Allen",
+        "userId": "VVP5wGtYQMzvQUQ3"
+      },
+      "modifiedBy": {
+        "fullname": "Shi, Allen",
+        "userId": "VVP5wGtYQMzvQUQ3"
+      },
+      "createdDate": "2015-05-08T10:29:27 +0200",
+      "modifiedDate": "2015-05-08T10:29:27 +0200",
+      "versionDate": "",
+      "status": "RELEASED",
+      "version": 0,
+      "discardComment": "",
+      "visibility": "PUBLIC",
+      "collectionId": "DCQVKA8esikfRTWi",
+      "filename": "DataCollector_20150508_102740.jpg",
+      "mimetype": "image/jpeg",
+      "checksumMd5": "e43aeff3e6a1fa3cad08f3db84453646",
+      "webResolutionUrlUrl": "https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/33/b8/1c/fa-1028-4245-a368-41d7c21ccaa6/0/web/12c6fb0afd8fb4278dafc0d66ad5f3ab.jpg",
+      "thumbnailUrl": "https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/33/b8/1c/fa-1028-4245-a368-41d7c21ccaa6/0/thumbnail/12c6fb0afd8fb4278dafc0d66ad5f3ab.jpg",
+      "fileUrl": "https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/33/b8/1c/fa-1028-4245-a368-41d7c21ccaa6/0/original/12c6fb0afd8fb4278dafc0d66ad5f3ab.jpg",
+      "fileSize": 2543925,
+      "metadata": {
+        "title": "line@Christoph-Probst-Straße 14, 80805 München, Germany",
+        "author": "Allen",
+        "location": {
+          "name": "Christoph-Probst-Straße 14, 80805 München, Germany",
+          "longitude": 11.6106342,
+          "latitude": 48.1840287
         },
-        "modifiedBy":{  
-            "fullname":"B",
-            "userId":"ru1IbM3wElWTHCil"
-        },
-        "createdDate":"2015-05-13T11:44:40 +0200",
-        "modifiedDate":"2015-05-13T11:44:40 +0200",
-        "versionDate":"",
-        "status":"PENDING",
-        "version":0,
-        "discardComment":"",
-        "visibility":"PRIVATE",
-        "collectionId":"Pa51e5odnh4hdRN",
-        "filename":"HashingForest.png",
-        "mimetype":"image/png",
-        "checksumMd5":"cc310a77518c0f08f6971f242816194c",
-        "webResolutionUrlUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/3b/59/af/7f-d19a-4e69-b091-7fb0e32e5230/0/web/ee2d7562eb40cd8d56f1e21e8f69ebfe.jpg",
-        "thumbnailUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/3b/59/af/7f-d19a-4e69-b091-7fb0e32e5230/0/thumbnail/ee2d7562eb40cd8d56f1e21e8f69ebfe.jpg",
-        "fileUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/3b/59/af/7f-d19a-4e69-b091-7fb0e32e5230/0/original/ee2d7562eb40cd8d56f1e21e8f69ebfe.png",
-        "metadata":[  
-
-        ],
-        "fileSize":24686
+        "accuracy": 49.417999267578125,
+        "deviceID": "1",
+        "tags": [
+          "test"
+        ]
+      }
     },
-    {  
-        "id":"ObS_rs8Sh2OuBjUy",
-        "createdBy":{  
-            "fullname":"B",
-            "userId":"ru1IbM3wElWTHCil"
+    {
+      "id": "QwD_51aCpQhlXQ46",
+      "createdBy": {
+        "fullname": "Shi, Allen",
+        "userId": "VVP5wGtYQMzvQUQ3"
+      },
+      "modifiedBy": {
+        "fullname": "Shi, Allen",
+        "userId": "VVP5wGtYQMzvQUQ3"
+      },
+      "createdDate": "2015-05-12T09:54:33 +0200",
+      "modifiedDate": "2015-05-12T09:54:33 +0200",
+      "versionDate": "",
+      "status": "RELEASED",
+      "version": 0,
+      "discardComment": "",
+      "visibility": "PUBLIC",
+      "collectionId": "DCQVKA8esikfRTWi",
+      "filename": "DataCollector_20150512_095312.jpg",
+      "mimetype": "image/jpeg",
+      "checksumMd5": "1437634c75f1160c5dc98e2b51cdc1b7",
+      "webResolutionUrlUrl": "https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/04/32/45/af-f831-4b5d-8adf-f6345272bf45/0/web/09e3211e7ce1523ea38e5565363e24dc.jpg",
+      "thumbnailUrl": "https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/04/32/45/af-f831-4b5d-8adf-f6345272bf45/0/thumbnail/09e3211e7ce1523ea38e5565363e24dc.jpg",
+      "fileUrl": "https://dev-faces.mpdl.mpg.de/file/DCQVKA8esikfRTWi/04/32/45/af-f831-4b5d-8adf-f6345272bf45/0/original/09e3211e7ce1523ea38e5565363e24dc.jpg",
+      "fileSize": 972281,
+      "metadata": {
+        "title": "heliostat@null",
+        "author": "Allen",
+        "location": {
+          "name": "",
+          "longitude": 11.6710348,
+          "latitude": 48.2639932
         },
-        "modifiedBy":{  
-            "fullname":"B",
-            "userId":"ru1IbM3wElWTHCil"
-        },
-        "createdDate":"2015-05-13T11:43:46 +0200",
-        "modifiedDate":"2015-05-13T11:43:46 +0200",
-        "versionDate":"",
-        "status":"PENDING",
-        "version":0,
-        "discardComment":"",
-        "visibility":"PRIVATE",
-        "collectionId":"Pa51e5odnh4hdRN",
-        "filename":"MPIViewer.jpg",
-        "mimetype":"image/jpeg",
-        "checksumMd5":"b0a47c807c425ed87db12fd2b7ce0980",
-        "webResolutionUrlUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/c8/15/46/19-78d2-4deb-9fb5-5f39b4cc305e/0/web/a7255cc7550a3d846fecdd2351924c66.jpg",
-        "thumbnailUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/c8/15/46/19-78d2-4deb-9fb5-5f39b4cc305e/0/thumbnail/a7255cc7550a3d846fecdd2351924c66.jpg",
-        "fileUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/c8/15/46/19-78d2-4deb-9fb5-5f39b4cc305e/0/original/a7255cc7550a3d846fecdd2351924c66.jpg",
-        "metadata":[  
-
-        ],
-        "fileSize":9942
-    },
-    {  
-        "id":"nXDtFHlhMw8Wfjbi",
-        "createdBy":{  
-            "fullname":"B",
-            "userId":"ru1IbM3wElWTHCil"
-        },
-        "modifiedBy":{  
-            "fullname":"B",
-            "userId":"ru1IbM3wElWTHCil"
-        },
-        "createdDate":"2015-05-13T11:27:42 +0200",
-        "modifiedDate":"2015-05-13T11:27:42 +0200",
-        "versionDate":"",
-        "status":"PENDING",
-        "version":0,
-        "discardComment":"",
-        "visibility":"PRIVATE",
-        "collectionId":"Pa51e5odnh4hdRN",
-        "filename":"SonarQubeDeadlySinns.PNG",
-        "mimetype":"image/png",
-        "checksumMd5":"65c62087a582b38c2ac2e806ea998bda",
-        "webResolutionUrlUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/7e/68/b6/7c-924d-4502-aaaa-7e06d7dfbdc5/0/web/9eea2803fcb94eb7d7f483fda9634d28.jpg",
-        "thumbnailUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/7e/68/b6/7c-924d-4502-aaaa-7e06d7dfbdc5/0/thumbnail/9eea2803fcb94eb7d7f483fda9634d28.jpg",
-        "fileUrl":"https://dev-faces.mpdl.mpg.de/file/Pa51e5odnh4hdRN/7e/68/b6/7c-924d-4502-aaaa-7e06d7dfbdc5/0/original/9eea2803fcb94eb7d7f483fda9634d28.PNG",
-        "metadata":[  
-
-        ],
-        "fileSize":134368
+        "accuracy": 33,
+        "deviceID": "1",
+        "tags": [
+          "test"
+        ]
+      }
     }
-    ]
+  ]
+    }
