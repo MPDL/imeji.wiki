@@ -1,23 +1,14 @@
-# Login
+# Authentication
 ##Path
-/login
-
+/
 ##Format
 Response are in **JSON** format.
 
 #V1
-##POST /
-- Login a user for the API
+##POST /login
+- Login a user to the instance
 - [Method description](https://github.com/imeji-community/imeji/wiki/Login:-Post)
 
-# Logout
-##Path
-/logout
-
-##Format
-Response are in **JSON** format.
-
-#V1
-##POST /
-- Lgout a user from the API: The API Key is invalidated
+##POST /logout
+- Logout a user from the instance: The API Key is invalidated
 - [Method description](https://github.com/imeji-community/imeji/wiki/Logout:-Post)
