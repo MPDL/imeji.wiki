@@ -6,7 +6,7 @@
 Successful login
 
 #####401 Unauthorized
-Unsucessful login: Check login/password or API Key
+Unsucessful login
 
 ####Example request
 `curl --user email:password --request POST <baseURL>/rest/login`
