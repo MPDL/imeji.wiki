@@ -4,8 +4,7 @@
 
 #v1
 ##Formats
-
-###Default format (simple)
+Below an example of an item representation in JSON format
 
      {  
     "id":"MzNF1E5iJogKnG99",
