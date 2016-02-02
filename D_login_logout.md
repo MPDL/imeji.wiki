@@ -1,7 +1,7 @@
 # Authentication
 The authentication via the REST API is simple: posting the user credentials responds with newly generated API Key which is valid as long as the user is not explicitly logged-out. The newly generated API Key is invalidated by calling the logout method.
 
-Alternatively, authentication can be made by posting a username and a password in the Authorization field of your request header (see [Basic access authentication](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side))
+Alternatively, authentication can be made by posting a username and a password in the Authorization field of your request header (see [Basic access authentication (Client side)](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side))
 
 ##Path
 /
