@@ -11,6 +11,10 @@ Unsucessful login: Check login/password or API Key
 ####Example request
 `curl --user email:password --request POST <baseURL>/rest/login`
 
+or with API Key:
+
+`curl --header "Authorization: Bearer key" --request POST http://localhost:8080/imeji/rest/login`
+
 #####Example response body
      {
         "email":"email@example.org",
