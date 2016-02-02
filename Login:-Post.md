@@ -13,7 +13,7 @@ Unsucessful login: Check login/password or API Key
 
 or with API Key:
 
-`curl --header "Authorization: Bearer key" --request POST http://localhost:8080/imeji/rest/login`
+`curl --header "Authorization: Bearer key" --request POST <baseURL>/rest/login`
 
 #####Example response body
      {
