@@ -1,8 +1,10 @@
 # Authentication
+The authentication via the REST API is simple: posting the user credentials responds with newly generated API Key which is valid as long as the user is not explicitly logged-out. The newly generated API Key is invalidated by calling the logout method.
+
 ##Path
 /
 ##Format
-Response are in **JSON** format.
+Responses are in **JSON** format.
 
 #V1
 ##POST /login
