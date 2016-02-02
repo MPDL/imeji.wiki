@@ -3,6 +3,8 @@
 
 ###Parameters 
 * **q** - Search query for Items (see [Search Query Syntax](http://imeji.org/development/technical-specification/search/))
+* **offset** - display next <offset> items in the search result
+* **size** - size of the list (20 is default)
 
 
 ####Example request
@@ -10,9 +12,9 @@
 
     `curl http://<base-url-rest-api>/items`
 
-*Items with "test" in their metadata 
+*Items with "test" in their metadata  which retrieve list of maximum 20 results starting from the 21 result 
 
-    `curl http://<base-url-rest-api>/items?q=test`
+    `curl http://<base-url-rest-api>/items?q=test&offset=20&size=20`
 
 ####Response
 JSON Formatted list of items
@@ -27,7 +29,7 @@ JSON Formatted list of items
   "query": "test",
   "totalNumberOfResults": 47,
   "numberOfResults": 20,
-  "offset": 0,
+  "offset": 21,
   "size": 20,
   "results": [
     {
