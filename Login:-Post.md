@@ -1,6 +1,7 @@
 ##POST /login
 * Login a user to the API
 
+Note: [Logout Note](https://github.com/imeji-community/imeji/wiki/Logout:-Post)
 ####Response status codes
 #####200 OK
 Successful login
