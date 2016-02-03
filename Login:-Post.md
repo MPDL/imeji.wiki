@@ -1,4 +1,4 @@
-##POST /
+##POST /login
 * Login a user to the API
 
 ####Response status codes
