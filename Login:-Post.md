@@ -1,13 +1,13 @@
 ##POST /login
-* Login a user to the API
+* Retrieve existing API Key for a user 
 
 Note: [Logout Note](https://github.com/imeji-community/imeji/wiki/Logout:-Post)
 ####Response status codes
 #####200 OK
-Successful login
+Successfully authenticated user and API Key retrieval
 
 #####401 Unauthorized
-Unsucessful login
+Not authorized to perform this request (none or wrong credentials were provided)
 
 ####Example request
 `curl --user email:password --request POST <baseURL>/rest/login`
