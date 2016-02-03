@@ -10,7 +10,7 @@ Create, retrieve, update, delete imeji albums (optionally, possible revision of 
 ## [Storage](https://github.com/imeji-community/imeji/wiki/E_Storage)
 Retrieve imeji instance storage properties
 ## [Authentication] (https://github.com/imeji-community/imeji/wiki/E_Authentication)
-Login or logout against your imeji instance
+get new/invalidate an API Key to authenticate against your imeji REST/API
 
 #V1 REST API Basepath
 
