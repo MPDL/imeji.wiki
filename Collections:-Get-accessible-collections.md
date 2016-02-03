@@ -15,7 +15,7 @@
 
 ####Response
 
-   {  
+    {  
     "query":"test",
     "totalNumberOfResults":3,
     "numberOfResults":3,
