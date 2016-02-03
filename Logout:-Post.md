@@ -4,7 +4,7 @@
 ###Note
 Calling logout method invalidates the APIKey of the user. If other clients have been using the same APIKey during authentication, they will have to login the user again in order to get the APIKey which is valid at the moment (imeji will generate a new API Key if already valid API Key does not exist).
 
-
+See also [Login](https://github.com/imeji-community/imeji/wiki/Login)
 ####Response status codes
 #####200 OK
 Successful logout 
