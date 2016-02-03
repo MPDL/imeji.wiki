@@ -3,6 +3,10 @@ The authentication via the REST API is simple: posting the user credentials resp
 
 Alternatively, authentication can be made by posting a username and a password in the Authorization field of your request header (see [Basic access authentication (Client side)](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side))
 
+An API Key is delivered in the response in both cases upon successful authentication.
+
+Note: Logout Note
+
 ##Path
 /
 ##Format
