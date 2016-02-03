@@ -1,9 +1,9 @@
-##POST /
+##POST /logout
 * Logout a user from the API: API Key is invalidated
 
 ####Response status codes
 #####200 OK
-Successful lgout
+Successful logout 
 
 #####401 Unauthorized
 Unsucessful logout
