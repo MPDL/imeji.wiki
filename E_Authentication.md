@@ -7,7 +7,7 @@ Note: [Logout Note](https://github.com/imeji-community/imeji/wiki/Logout:-Post#n
 ##APIKey authentication 
 Authenticate each request by providing the API Key in the Authorization field of your request header e.g. 
 
-       "Authorization: Bearer mytoken123"
+       "Authorization: Bearer APIKey"
 
 ##Basic access authentication
 Alternatively, you may authenticate each request by providing a username and a password in the Authorization field of your request header (see [Basic access authentication (Client side)](https://en.wikipedia.org/wiki/Basic_access_authentication#Client_side)) e.g.
