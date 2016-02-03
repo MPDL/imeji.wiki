@@ -17,7 +17,8 @@ Wrong credentials provided to retrieve the template item for this profile (depen
 ####Example request
 `curl http://<base-url>/profiles/FKMxUpYdV9N2J4XG/template`
 
-#####Example response body (for a metadata profile with 3 metadata fields: Title (text type), License(license type), Comment (text type).
+#####Example response body 
+(for a metadata profile with 3 metadata fields: Title (text type), License(license type), Comment (text type))
 
 
     {
