@@ -18,6 +18,11 @@ Response are in **JSON** format.
 * Retrieves all items within the collection with this collection _:id_ 
 * [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-Items)
 
+##GET /collections/:id/items/template
+* Retrieves a template JSON of an item within the collection _:id_ , based on the collection's metadata profile
+* [Method description](https://github.com/imeji-community/imeji/wiki/Collections:-Get-collection-template-item)
+
+
 
 ##POST /collections
 * Creates a new collection
