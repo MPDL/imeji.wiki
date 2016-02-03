@@ -1,8 +1,9 @@
 ##POST /logout
-* Logout a user from the API: API Key is invalidated
+* Invalidate the API Key of a user for authentication via the REST API
 
-###Note (current implementation)
+###Note
 Calling logout method invalidates the APIKey of the user. If other clients have been using the same APIKey during authentication, they will have to login the user again in order to get the APIKey which is valid at the moment (imeji will generate a new API Key if already valid API Key does not exist).
+
 
 ####Response status codes
 #####200 OK
