@@ -5,7 +5,7 @@ Alternatively, authentication can be made by posting a username and a password i
 
 An API Key is delivered in the response in both cases upon successful authentication.
 
-Note: Logout Note
+Note: [https://github.com/imeji-community/imeji/wiki/Logout:-Post#note](Logout Note )
 
 ##Path
 /
