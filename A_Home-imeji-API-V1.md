@@ -1,10 +1,10 @@
 #REST Resources 
 ## [Collections](https://github.com/imeji-community/imeji/wiki/B_Collections)
-Create, retrieve, update, delete, release imeji collections.
+Create, retrieve, update, delete, release imeji collections or retrieve an item template for the collection.
 ## [Items](https://github.com/imeji-community/imeji/wiki/C_Items)
 Create, retrieve, update, delete, release imeji items.
 ## [Profiles](https://github.com/imeji-community/imeji/wiki/D_MetadataProfiles)
-Create, retrieve, update, delete, release descriptive metadata profiles.
+Create, retrieve, update, delete, release descriptive metadata profiles or retrieve an item template for a profile.
 ## [Albums](https://github.com/imeji-community/imeji/wiki/D_Albums)
 Create, retrieve, update, delete imeji albums (optionally, possible revision of album concept)
 ## [Storage](https://github.com/imeji-community/imeji/wiki/E_Storage)
