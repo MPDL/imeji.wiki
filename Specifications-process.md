@@ -3,7 +3,7 @@ This page describes all aspect related to the specification of new features for 
 # Team
 The imeji specifications are done by MPDL service manager:
 * Inga: https://outbox.mpdl.mpg.de
-* Natasa: http:imeji.org
+* Natasa: http://imeji.org
 * Kristina: http://edmond.mpdl.mpg.de/imeji/
 * Lu: http://mpdlcam.mpdl.mpg.de/
 * Markus: https://gluons.mpdl.mpg.de
