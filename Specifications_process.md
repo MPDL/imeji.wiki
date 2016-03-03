@@ -34,9 +34,15 @@ The imeji specifications are done by MPDL service manager:
 # Process
 1. A new Feature is added by a service manager to the backlog _New_ column 
 2. The feature is presented to the whole team during the next _Weekly_
-3. Feature is ordered in the _Todo_ column
-4. If the _Specs_ column contain less than 2 features, the first ranked feature in _Todo _ is moved to _Specs_
+3. The feature is ordered in the _Todo_ column
+4. If the _Specs_ column contains less than 2 features, the first ranked feature in _Todo_ is moved to _Specs_
 5. One or many service manager get responsible for this feature and:
  1. Create a new Github issue for this feature with the tag _New Feature_
- 2. 
+ 2. Ask all related person for input (developers, users, etc.)
+ 3. Prepare a first version of the specifications 
+ 4. Present the first version during the _Weekly_
+ 5. If necessary, rework the specs for the next _Weekly_
+ 6. Enter the finalized specifications into the related Github issue description
+6. If the issue is specified and there are less than 5 issues in _Ready_, the issue is moved to _Ready_
+7. By release planning, the service manager team decides if the feature is added to the next release 
 
