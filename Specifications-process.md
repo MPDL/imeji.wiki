@@ -22,14 +22,14 @@ The imeji specifications are done by MPDL service manager:
 * Only features with complete specifcation are eligible for a release
 
 # Features management 
-* Features are managed in a Kanban Backlog in room 204
+* Features are managed in a Kanban **Backlog in room 204**
 * Only member of the service manager team can add features to the backlog
 * The backlog contains the following columns:
  1. _New_: Features still not explained to the service manager team
  2. _Todo_: All features not already specified, odered by value and priority
- 3. _Specs_: Features being specified (Max 2 Features at once)
- 4. _Ready_: Features with enough specification (according the the development team) (Max 5 features at once)
-* Features specification are documented in Github issues: https://github.com/MPDL-Innovations/spot/issues
+ 3. _Specs_: Features being specified (**Max 2 Features** at once)
+ 4. _Ready_: Features with enough specification (according the the development team) (**Max 5 features** at once)
+* Features specifications are documented in Github issues: https://github.com/MPDL-Innovations/spot/issues
 
 # Process
 1. A new Feature is added by a service manager to the backlog _New_ column 
