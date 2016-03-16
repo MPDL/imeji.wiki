@@ -44,5 +44,6 @@ The imeji specifications are done by MPDL service manager:
  5. If necessary, rework the specs for the next _Weekly_
  6. Enter the finalized specifications into the related Github issue description
 6. If the issue is specified and there are less than 5 issues in _Ready_, the issue is moved to _Ready_
-7. By release planning, the service manager team decides if the feature is added to the next release 
+7. QA team is informed about new issues in _Ready_ by MPDL imeji developers
+8. By release planning, the service manager team decides if the feature is added to the next release 
 
