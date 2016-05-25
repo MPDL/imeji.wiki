@@ -17,7 +17,7 @@ The imeji specifications are done by MPDL service manager:
 
 # Release
 * A release is defined as 4 weeks development period (2 weeks development, 2 weeks testing).
-** At least one feature must be achieved during this period
+ * At least one feature must be achieved during this period
 * Features are chosen from the _Ready_ column (see feature management) according to priorities
 * At the beginning of the release, the highest prioritized feature in _Ready_ is chosen and put in _Dev_
 * Priorities of features in _Ready_ can be changed anytime
