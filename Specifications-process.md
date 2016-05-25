@@ -20,6 +20,7 @@ The imeji specifications are done by MPDL service manager:
  * At least one feature must be achieved during this period
 * Features are chosen from the _Ready_ column (see feature management) according to priorities
 * At the beginning of the release, the highest prioritized feature in _Ready_ is chosen and put in _Dev_
+* If a feature is not ready for testing after 2 weeks, the features will by complete by next release
 * Priorities of features in _Ready_ can be changed anytime
 
 # Features management 
