@@ -35,5 +35,5 @@ The imeji specifications are done by MPDL service manager:
  6. _Test_: Features which are currently in testing
  7. _Done_: Feature which have been successfully tested and accepted by the service managers
 * Features specifications are documented in Github issues: https://github.com/MPDL-Innovations/spot/issues 
- *Specifications can be done via text or picture 
+* Specifications can be done via text or picture 
 
