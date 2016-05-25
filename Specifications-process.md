@@ -28,7 +28,7 @@ The imeji specifications are done by MPDL service manager:
 * Only members of the service manager team can add features to the backlog
 * The backlog contains the following columns:
  1. _New_: Features still not introduced to the service manager team
- 2. _Todo_: All features not already specified, ordered by importance/value and urgency. The "position" of a _Todo_ feature determines its priority for the development and can be changed by the service manager team anytime
+ 2. _Todo_: All features not already specified, ordered by importance/value and urgency. The position of a _Todo_ feature determines its priority for the development and can be changed by the service manager team anytime
  3. _Specs_: Features being specified (**Max 2 Features** at once)
  4. _Ready_: Features with enough specification (agreed by service managers and devevlopers). Features are ordered from 1 to 5 by priority (**Max 5 features** at once)
  5. _Dev_: Features which are currently in development. (**Max 1 feature** at once)
