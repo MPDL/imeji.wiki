@@ -30,9 +30,9 @@
 ### Selected Items
 ### All Items of one collection
 # Statements
-# Create
-# Edit
-# Delete
+## Create
+## Edit
+## Delete
 # Make default
 
 
