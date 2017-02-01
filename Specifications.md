@@ -1,6 +1,8 @@
 * Specifications of the imeji Software.
 * Intended for: Developers, Tester
 
+
+
 # Collections
 ## Definition
 ## Features
