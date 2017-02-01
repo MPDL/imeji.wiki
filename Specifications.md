@@ -43,10 +43,28 @@
 ## Discard
 ## Get a DOI
 ## Share
-# Items (Files)
+# Items (Files) 
 ## Upload
+1. Go to `Collections`
+2. Click on one Collection of the list
+3. **If the User has `Edit` role for this collection**: 
+  - Click on `Upload`, select files, click on `Open`
+  - Drag and Drop pictures to the Item list
+4. Files are uplpoaded if:
+  - No other file has the same checksum
+  - No other file has the same filename
 ## Edit 
 ### Single Item
+1. Go the details view of an Item
+2. Click on `Edit`
+3. Enter metadata
+ - _if default statement defined_: Enter a value for one of the default statement
+ - _if item has already one metadata_: Edit the existing value
+ - Enter the name of a statement in the input `ADD METADATA`
+   - _If the statement exists_: Click on `Add`, enter the metadata value
+   - _If the doesn't exists_: Select the type, click on `Add`, enter the metadata value
+4. Save
+
 ### Selected Item
 ### All Items of one collection
 ## Download
