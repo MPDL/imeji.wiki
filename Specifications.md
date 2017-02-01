@@ -83,6 +83,7 @@
 
 ## Edit
 _Only for System administrators_
+
 1. Go to: Admin / Statements /
 2. Click on ´Edit´ for one Statement of the list
 3. Edit name **(The type can not be changed)**
@@ -90,15 +91,19 @@ _Only for System administrators_
  - If the Statement is not used for any item -> SUCCESS
  - If the Satement is used by at least one item: Statement is changed for all these items -> SUCCESS
 5. Result: Statement name is changed and (optionaly) all items using this statements have been updated with the new statement
+
 ## Delete
 _Only for System administrators_
+
 1. Go to: Admin / Statements /
 2. Click on ´Delete´ for one statement of the list
 3. Confirmation box:
  - If the statement is not used any item: _Do you really delete this statement?_ -> Delete -> SUCCESS
  - If the statement is used by at least one item: _Sorry: This Statement can not be deleted. There are at least one item using this statement!_ -> ERROR
+
 ## Make default
 _Only for System administrators_
+
 1. Go to: Admin / Statements /
 2. Click on `Default` for one of the statement of the list
 3. The Statement is listed in the input `Default statements`
