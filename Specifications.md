@@ -146,7 +146,7 @@
 3. Select a new license or enter an own license
 4. Click on `Save`
 5. _If the item is released_: the new license is appended. The old license get a timestamp
-6. _ If the item is private_: The new license is saved
+6. _If the item is private_: The new license is saved
 
 ### Selected Items
 1. Select item(s)
