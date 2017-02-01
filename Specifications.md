@@ -50,9 +50,10 @@
 3. **If the User has `Edit` role for this collection**: 
   - Click on `Upload`, select files, click on `Open`
   - Drag and Drop pictures to the Item list
-4. Files are uplpoaded if:
+4. Files are uploaded if:
   - No other file has the same checksum
   - No other file has the same filename
+
 ## Edit 
 ### Single Item
 1. Go the details view of an Item
@@ -63,9 +64,23 @@
  - Enter the name of a statement in the input `ADD METADATA`
    - _If the statement exists_: Click on `Add`, enter the metadata value
    - _If the doesn't exists_: Select the type, click on `Add`, enter the metadata value
-4. Save
+4. Click on `Save`
 
 ### Selected Item
+1. Go to one of the browse item page (Browse / Collection / Search)
+2. Select item(s)
+3. Click on `Edit`
+4. The editor is initialized with:
+ - One row for one file
+ - One column for:
+   - the statement already used by at least one of the selected items
+   - The statement defined as default
+5. _Add one new value_ Click on `+` and enter the value
+6. _Edit one value_: Enter the new value in the input
+7. _Add one value for the whole column_: Click on and button `Edit all items` (magic wand), Enter value, Click on `Add to all`
+8. _Clear all values for one column_: Click on `Clear` (cross)
+9. _Remove one column_: Click on `Remove` (trash)
+10. Click on `Save`
 ### All Items of one collection
 ## Download
 ### Single Item
