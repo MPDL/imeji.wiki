@@ -65,6 +65,15 @@
 ### All Items of one collection
 # Statements
 ## Create
+### For System administrators
+1. Go to: Admin / Statements / Create Statement
+2. Enter a statement name and choose a Type
+3. Save
+     a. If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
+     b. If another Statement exists -> ERROR -> User is asked to change the name
+### For users
+1. Go to [edit single item | edit selected items | all items of collection]
+
 ## Edit
 ## Delete
 ## Make default
