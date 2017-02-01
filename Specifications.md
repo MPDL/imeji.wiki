@@ -71,7 +71,8 @@
 3. Save
  - If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
  - If another Statement exists -> ERROR -> User is asked to change the name
-### For users
+
+### For users (apply for System administrators too)
 1. Go to [edit single item | edit selected items | all items of collection]
 2. Enter the statement name in the input `ADD METADATA`
 3. (If the Statement doens't exists): Select the type
@@ -81,8 +82,26 @@
 7. Result: Statement is created. Adminitrator can view it under:  Admin / Statements
 
 ## Edit
+_Only for System administrators_
+1. Go to: Admin / Statements /
+2. Click on ´Edit´ for one Statement of the list
+3. Edit name **(The type can not be changed)**
+4. Save
+ - If the Statement is not used for any item -> SUCCESS
+ - If the Satement is used by at least one item: Statement is changed for all these items -> SUCCESS
+5. Result: Statement name is changed and (optionaly) all items using this statements have been updated with the new statement
 ## Delete
+_Only for System administrators_
+1. Go to: Admin / Statements /
+2. Click on ´Delete´ for one statement of the list
+3. Confirmation box:
+ - If the statement is not used any item: _Do you really delete this statement?_ -> Delete -> SUCCESS
+ - If the statement is used by at least one item: _Sorry: This Statement can not be deleted. There are at least one item using this statement!_ -> ERROR
 ## Make default
+_Only for System administrators_
+1. Go to: Admin / Statements /
+2. Click on `Default` for one of the statement of the list
+3. The Statement is listed in the input `Default statements`
 # Users
 ## Register
 ## Create
