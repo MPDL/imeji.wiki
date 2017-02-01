@@ -47,7 +47,7 @@
 ## Upload
 1. Go to `Collections`
 2. Click on one Collection of the list
-3. **If the User has `Edit` role for this collection**: 
+3. _If the User has `Edit` role for this collection_: 
   - Click on `Upload`, select files, click on `Open`
   - Drag and Drop pictures to the Item list
 4. Files are uploaded if:
@@ -81,7 +81,17 @@
 8. _Clear all values for one column_: Click on `Clear` (cross)
 9. _Remove one column_: Click on `Remove` (trash)
 10. Click on `Save`
+
 ### All Items of one collection
+1. _If no item is selected_ Got over `More` and click on `Edit metadata of all items of the collection`
+2. Enter the statement name in the input `SELECT METADATA`
+3. _If the statement exists_: Enter the metadata value
+4. _If the statement doesn't exists_ Choose the type and enter the metadata value
+5. Choose one save action:
+  - `Overwrite existing values`: All values on the items of the collection for this statement are overwritten with the new value
+ - `Append new value`: The value is appended to all items
+ - `Add only if not already defined`: Only items with no value for this statement get the new value
+ 
 ## Download
 ### Single Item
 ### Selected Items
