@@ -137,7 +137,7 @@
 3. Select a new license or enter an own license
 4. Click on `Save`
 5. _If the item is released_: the new license is appended. The old license get a timestamp
-6. _ If the item is private: The new license is saved
+6. _ If the item is private_: The new license is saved
 
 ### Selected Items
 1. Select item(s)
@@ -145,7 +145,7 @@
 3. Select a new license or enter an own license
 4. Click on `Save`
 4. _If the items are released_: the new license is appended. The old license get a timestamp
-5. _If the item are private: The new license is saved
+5. _If the item are private_: The new license is saved
 
 ### All Items of one collection
 1. Go to one collection
@@ -153,7 +153,7 @@
 3. Select a new license or enter an own license
 4. Click on `Save`
 4. _If the collection is released_: the new license is appended. The old license get a timestamp
-5. _If the collection is private: The new license is saved
+5. _If the collection is private_: The new license is saved
 
 # Statements
 ## Create
