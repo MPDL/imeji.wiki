@@ -83,7 +83,7 @@
 10. Click on `Save`
 
 ### All Items of one collection
-1. _If no item is selected_ Got over `More` and click on `Edit metadata of all items of the collection`
+1. _If no item is selected_ Go over `More` and click on `Edit metadata of all items of the collection`
 2. Enter the statement name in the input `SELECT METADATA`
 3. _If the statement exists_: Enter the metadata value
 4. _If the statement doesn't exists_ Choose the type and enter the metadata value
@@ -98,10 +98,38 @@
 ### All Items of one collection
 ## Copy
 ### Single Item
+1. Go to the detail view of an item
+2. Click on `Copy`
+3. _if clipboard is not empty_: Clear the clipboard
+4. Item is added to the clipboard
+5. Go the collection where you want to copy the item
+6. Click on `Paste`
+
 ### Selected Items
+1. Select item(s)
+2. Click on `Copy`
+3. _if clipboard is not empty_: Clear the clipboard
+4. Item(s) is/are added to the clipboard
+5. Go the collection where you want to copy the item(s)
+6. Click on `Paste`
+
 ## Move
 ### Single Item
+1. Go to the detail view of an item
+2. Click on `Copy`
+3. _if clipboard is not empty_: The clipboard is cleared
+4. Item is added to the clipboard
+5. Go the collection where you want to copy the item
+6. Click on `Move`
+
 ### Selected Items
+1. Select item(s)
+2. Click on `Copy`
+3. _if clipboard is not empty_: The clipboard is cleared
+4. Item(s) is/are added to the clipboard
+5. Go the collection where you want to copy the item(s)
+6. Click on `Move`
+
 ## Edit License
 ### Single Item
 ### Selected Items
