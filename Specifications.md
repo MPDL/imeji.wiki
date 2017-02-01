@@ -22,7 +22,17 @@
   * [Edit](#edit-2)
   * [Delete](#delete-1)
   * [Make default](#make-default)
-
+- [Users](#users)
+  * [Register](#register)
+  * [Create](#create)
+  * [Edit](#edit)
+  * [Delete](#delete)
+- [UserGroups](#usergroups)
+  * [Create](#create-1)
+  * [Edit](#edit-1)
+  * [Delete](#delete-1)
+  * [Add Users](#add-users)
+  * [Remove users](#remove-users)
 # Collections
 ## Create
 ## Edit
@@ -56,5 +66,16 @@
 ## Edit
 ## Delete
 ## Make default
+# Users
+## Register
+## Create
+## Edit
+## Delete
+# UserGroups
+## Create
+## Edit
+## Delete
+## Add Users
+## Remove users
 
 
