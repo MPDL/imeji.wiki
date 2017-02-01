@@ -75,7 +75,7 @@
  - One column for:
    - the statement already used by at least one of the selected items
    - The statement defined as default
-5. _Add one new value_ Click on `+` and enter the value
+5. _Add one new value_: Click on `+` and enter the value
 6. _Edit one value_: Enter the new value in the input
 7. _Add one value for the whole column_: Click on and button `Edit all items` (magic wand), Enter value, Click on `Add to all`
 8. _Clear all values for one column_: Click on `Clear` (cross)
@@ -83,10 +83,10 @@
 10. Click on `Save`
 
 ### All Items of one collection
-1. _If no item is selected_ Go over `More` and click on `Edit metadata of all items of the collection`
+1. _If no item is selected_: Go over `More` and click on `Edit metadata of all items`
 2. Enter the statement name in the input `SELECT METADATA`
 3. _If the statement exists_: Enter the metadata value
-4. _If the statement doesn't exists_ Choose the type and enter the metadata value
+4. _If the statement doesn't exists_: Choose the type and enter the metadata value
 5. Choose one save action:
   - `Overwrite existing values`: All values on the items of the collection for this statement are overwritten with the new value
  - `Append new value`: The value is appended to all items
@@ -132,8 +132,29 @@
 
 ## Edit License
 ### Single Item
+1. Go to the detail view of an item
+2. Click on `Edit`
+3. Select a new license or enter an own license
+4. Click on `Save`
+5. _If the item is released_: the new license is appended. The old license get a timestamp
+6. _ If the item is private: The new license is saved
+
 ### Selected Items
+1. Select item(s)
+2. Click on `Edit License`
+3. Select a new license or enter an own license
+4. Click on `Save`
+4. _If the items are released_: the new license is appended. The old license get a timestamp
+5. _If the item are private: The new license is saved
+
 ### All Items of one collection
+1. Go to one collection
+2. Click on `Edit License of all items`
+3. Select a new license or enter an own license
+4. Click on `Save`
+4. _If the collection is released_: the new license is appended. The old license get a timestamp
+5. _If the collection is private: The new license is saved
+
 # Statements
 ## Create
 ### For System administrators
