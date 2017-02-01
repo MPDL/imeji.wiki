@@ -94,8 +94,17 @@
  
 ## Download
 ### Single Item
+1. Go to the detail view of an item
+2. Click on `Download`
+
 ### Selected Items
+1. Select item(s)
+2. Click on `Download`
+
 ### All Items of one collection
+1. Go to one collection
+2. Go over `More`, Click on `Download collection files`
+
 ## Copy
 ### Single Item
 1. Go to the detail view of an item
