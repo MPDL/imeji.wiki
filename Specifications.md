@@ -69,10 +69,16 @@
 1. Go to: Admin / Statements / Create Statement
 2. Enter a statement name and choose a Type
 3. Save
-     a. If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
-     b. If another Statement exists -> ERROR -> User is asked to change the name
+ - If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
+ - If another Statement exists -> ERROR -> User is asked to change the name
 ### For users
 1. Go to [edit single item | edit selected items | all items of collection]
+2. Enter the statement name in the input `ADD METADATA`
+3. (If the Statement doens't exists): Select the type
+4. Click on `Add`
+5. Enter at least one value with this statement
+6. Save the Item(s)
+7. Result: Statement is created. Adminitrator can view it under:  Admin / Statements
 
 ## Edit
 ## Delete
