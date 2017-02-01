@@ -178,6 +178,7 @@ _Only for System administrators_
 1. Go to: Admin / Statements /
 2. Click on `Default` for one of the statement of the list
 3. The Statement is listed in the input `Default statements`
+
 # Users
 ## Register
 ## Create
