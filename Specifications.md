@@ -241,9 +241,29 @@ _Only for System administrators_
 7. Click on `Save`
 
 ## Delete
+1. Log in with system administrator role
+2. Go to `Admin`
+3. In menu `Users` click on `Browse`
+4. Click on `Delete` for the user to be deleted
+5. A confirmation message is displayed: Click on `Delete`
+
 # UserGroups
 ## Create
+1. Log in with system administrator role
+2. Go to `Admin`
+3. In menu `Usergroups` click on `Create`
+4. Fill in Form
+5. Click on `Save`
+
 ## Edit
+1. Log in with system administrator role
+2. Go to `Admin`
+3. In menu `Usergroups` click on `Browse`
+4. Click on `View details` for the usergroup to be edited
+5. Click on `Edit`
+6. Fill in form
+7. Click on `Save`
+
 ## Delete
 ## Add Users
 ## Remove users
