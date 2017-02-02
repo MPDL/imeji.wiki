@@ -218,9 +218,11 @@ _Only for System administrators_
  - _Optional_: Given Name
  - Organisation
 3. _Depending on instance configuration_: Agree to the Term of Uses
-4. Open you Email client
-5. Click on the validation link
-6. Enter en password sent in the previous Email -> SUCCESS
+5. Click on `Register now`
+6. Open you Email client
+7. Click on the validation link
+8. Enter en password sent in the previous Email
+9. Click on `Log in` -> Done.
 
 ## Create
 ## Edit
