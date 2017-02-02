@@ -211,6 +211,17 @@ _Only for System administrators_
 
 # Users
 ## Register
+1. Click on `Register`
+2. Enter:
+ - Email
+ - Family Name
+ - _Optional_: Given Name
+ - Organisation
+3. _Depending on instance configuration_: Agree to the Term of Uses
+4. Open you Email client
+5. Click on the validation link
+6. Enter en password sent in the previous Email -> SUCCESS
+
 ## Create
 ## Edit
 ## Delete
