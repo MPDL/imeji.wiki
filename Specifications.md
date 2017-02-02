@@ -225,7 +225,21 @@ _Only for System administrators_
 9. Click on `Log in` -> Done.
 
 ## Create
+1. Log in with system administrator role
+2. Go to `Admin`
+3. In menu `Users` click on `Create`
+4. Fill in Form
+5. Click on `Save`
+
 ## Edit
+1. Log in with system administrator role
+2. Go to `Admin`
+3. In menu `Users` click on `Browse`
+4. Click on `View details` for the user to be edited
+5. Click on `Edit`
+6. Fill in form
+7. Click on `Save`
+
 ## Delete
 # UserGroups
 ## Create
