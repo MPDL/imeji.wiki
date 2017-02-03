@@ -6,3 +6,4 @@ Intended for: Developers, UX Tester
 3. The MPDL wants to share data with defined user groups of the Max Planck Society
 4. A librarian wants to download the statistics provided by the MPDL
 5. A researcher of the MPS want to share data with colleagues in other institutions
+6. A sysadmin wants to copy a collection and makes the copy read only.
