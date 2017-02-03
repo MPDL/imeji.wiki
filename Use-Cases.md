@@ -3,7 +3,7 @@ Intended for: Developers, UX Tester
 
 1. A researcher wants to publish his research data with a DOI
 2. A researcher wants to archive his research data with metadata
-3. The MPDL wants to share data with defined user groups of the Max Planck Society
+3. The MPDL wants to share files with defined user groups of the Max Planck Society by bulk loading them automatically
 4. A librarian wants to download the statistics provided by the MPDL
 5. A researcher of the MPS want to share data with colleagues in other institutions
 6. A sysadmin wants to copy a collection and makes the copy read only.
