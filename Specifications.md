@@ -74,8 +74,8 @@
 4. The editor is initialized with:
  - One row for one file
  - One column for:
-   - the statement already used by at least one of the selected items
-   - The statement defined as default
+    - the statement already used by at least one of the selected items
+    - The statement defined as default
 5. _Add one new value_: Click on `+` and enter the value
 6. _Edit one value_: Enter the new value in the input
 7. _Add one value for the whole column_: Click on and button `Edit all items` (magic wand), Enter value, Click on `Add to all`
