@@ -13,6 +13,8 @@
 - [Items (Files)](#items--files-)
   * [Upload](#upload)
   * [Edit](#edit-1)
+  * [Delete](#delete-1)
+  * [Discard](#discard-1)
   * [Download](#download)
   * [Copy](#copy)
   * [Move](#move)
