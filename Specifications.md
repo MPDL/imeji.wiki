@@ -53,7 +53,7 @@
 4. Files are uploaded if:
   - No other file has the same checksum
   - No other file has the same filename
-QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
+ QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
 
 ## Edit 
 ### Single Item
