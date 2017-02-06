@@ -53,7 +53,7 @@
 4. Files are uploaded if:
   - No other file has the same checksum
   - No other file has the same filename
- QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
+5. QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
 
 ## Edit 
 ### Single Item
@@ -96,8 +96,7 @@
 ## Download
 ### Single Item
 1. Go to the detail view of an item
-2. Click on `Download` (the original file will be downloaded)
-QUESTION Kristina: Should it also be possible to download the metadata of one single item?
+2. Click on `Download` (the original file will be downloaded)<br>QUESTION Kristina: Should it also be possible to download the metadata of one single item?
 
 ### Selected Items
 1. Select item(s)
@@ -115,7 +114,7 @@ QUESTION Kristina: Should it also be possible to download the metadata of one si
 4. Item is added to the clipboard
 5. Go the collection where you want to copy the item
 6. Click on `Paste`
-QUESTION Kristina: What is the clipboard?
+7. QUESTION Kristina: What is the clipboard?
 
 ### Selected Items
 1. Select item(s)
