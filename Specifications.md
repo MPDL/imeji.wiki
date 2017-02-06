@@ -53,15 +53,16 @@
 4. Files are uploaded if:
   - No other file has the same checksum
   - No other file has the same filename
+QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
 
 ## Edit 
 ### Single Item
-1. Go the details view of an Item
+1. Go to the detail view of an Item
 2. Click on `Edit`
 3. Enter metadata
- - _if default statement defined_: Enter a value for one of the default statement
- - _if item has already one metadata_: Edit the existing value
- - Enter the name of a statement in the input `ADD METADATA`
+ - _if default statements are defined in the imeji instance_: All default statements will be displayed and the user can enter values for the default statements
+ - _if item has already metadata values_: the existing values can be edited
+ - _for new statements_: Enter the name of a statement in the input `ADD METADATA` (a list of all available statements will be displayed)
    - _If the statement exists_: Click on `Add`, enter the metadata value
    - _If the doesn't exists_: Select the type, click on `Add`, enter the metadata value
 4. Click on `Save`
@@ -95,15 +96,16 @@
 ## Download
 ### Single Item
 1. Go to the detail view of an item
-2. Click on `Download`
+2. Click on `Download` (the original file will be downloaded)
+QUESTION Kristina: Should it also be possible to download the metadata of one single item?
 
 ### Selected Items
 1. Select item(s)
-2. Click on `Download`
+2. Click on `Download`(the original files will be downloaded) or `download metadata`
 
 ### All Items of one collection
 1. Go to one collection
-2. Go over `More`, Click on `Download collection files`
+2. Go over `More`, Click on `Download collection files` (the original file will be downloaded) or `download metadata`
 
 ## Copy
 ### Single Item
@@ -113,6 +115,7 @@
 4. Item is added to the clipboard
 5. Go the collection where you want to copy the item
 6. Click on `Paste`
+QUESTION Kristina: What is the clipboard?
 
 ### Selected Items
 1. Select item(s)
@@ -125,7 +128,7 @@
 ## Move
 ### Single Item
 1. Go to the detail view of an item
-2. Click on `Copy`
+2. Click on `Copy` (QUESTION Kristina: Would it make more sense if the user chooses `Cut` instead of `Copy` and then `Paste` at the end?)
 3. _if clipboard is not empty_: The clipboard is cleared
 4. Item is added to the clipboard
 5. Go the collection where you want to copy the item
@@ -133,7 +136,7 @@
 
 ### Selected Items
 1. Select item(s)
-2. Click on `Copy`
+2. Click on `Copy`(QUESTION Kristina: Would it make more sense if the user chooses `Cut` instead of `Copy` and then `Paste` at the end?)
 3. _if clipboard is not empty_: The clipboard is cleared
 4. Item(s) is/are added to the clipboard
 5. Go the collection where you want to copy the item(s)
@@ -143,23 +146,23 @@
 ### Single Item
 1. Go to the detail view of an item
 2. Click on `Edit`
-3. Select a new license or enter an own license
+3. Select a new license from the list of available licences or enter an own license
 4. Click on `Save`
-5. _If the item is released_: the new license is appended. The old license get a timestamp
+5. _If the item is released_: the new license is appended. The old license gets a timestamp
 6. _If the item is private_: The new license is saved
 
 ### Selected Items
 1. Select item(s)
 2. Click on `Edit License`
-3. Select a new license or enter an own license
+3. Select a new license from the list of available licences or enter an own license
 4. Click on `Save`
-4. _If the items are released_: the new license is appended. The old license get a timestamp
+4. _If the items are released_: the new license is appended. The old license gets a timestamp
 5. _If the item are private_: The new license is saved
 
 ### All Items of one collection
 1. Go to one collection
 2. Click on `Edit License of all items`
-3. Select a new license or enter an own license
+3. Select a new license from the list of available licences or enter an own license
 4. Click on `Save`
 4. _If the collection is released_: the new license is appended. The old license get a timestamp
 5. _If the collection is private_: The new license is saved
