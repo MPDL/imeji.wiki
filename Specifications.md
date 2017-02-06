@@ -91,7 +91,21 @@
   - `Overwrite existing values`: All values on the items of the collection for this statement are overwritten with the new value
  - `Append new value`: The value is appended to all items
  - `Add only if not already defined`: Only items with no value for this statement get the new value
- 
+
+## Delete
+### Single Item
+
+### Selected Items
+
+### All Items of one collection
+
+## Discard
+### Single Item
+
+### Selected Items
+
+### All Items of one collection
+
 ## Download
 ### Single Item
 1. Go to the detail view of an item
