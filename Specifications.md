@@ -12,6 +12,7 @@
   * [Share](#share)
 - [Items (Files)](#items--files-)
   * [Upload](#upload)
+  * [Select](#select)
   * [Edit](#edit-1)
   * [Delete](#delete-1)
   * [Discard](#discard-1)
@@ -57,6 +58,9 @@
   - No other file has the same filename
 5. QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
 
+## Select
+1. NEW: Select items should also be possible for not logged in users.
+
 ## Edit 
 ### Single Item
 1. Go to the detail view of an Item
@@ -76,17 +80,18 @@
 4. The editor is initialized with:
  - One row for one file
  - One column for:
-    - the statement already used by at least one of the selected items
-    - The statement defined as default
-5. _Add one new value_: Click on `+` and enter the value
-6. _Edit one value_: Enter the new value in the input
-7. _Add one value for the whole column_: Click on `Edit all items` (magic wand), Enter value, Click on `Add to all`
+    - the statement(s) already used by at least one of the selected items
+    - the statement(s) defined as default
+5. _Add a new value for a single item_: Click on `+` and enter the value
+6. _Edit one value for a single item_: Enter the new value in the input
+7. _Add one value for the whole column_: Click on `Edit all items` (magic wand), enter value, click on `Add to all` (the value will be added to all items; if one or several items already have a value for the selected metadata this will not be deleted, the new one will just be added)
 8. _Clear all values for one column_: Click on `Remove` (trash)
-9. Click on `Save`
+9. Click on `Save` (without saving, nothing will be changed)
+10. REMARK: The used editor is only suitable for a small amount of items. When too many items are selected, the following use case (All Items of one collection) should be executed.
 
 ### All Items of one collection
 1. _If no item is selected_: Go over `More` and click on `Edit metadata of all items`
-2. Enter the statement name in the input `SELECT METADATA`
+2. Enter the statement name in the input `SELECT METADATA` (a list of all available metadate statements will be displayed)
 3. _If the statement exists_: Enter the metadata value
 4. _If the statement doesn't exists_: Choose the type and enter the metadata value
 5. Choose one save action:
@@ -96,31 +101,29 @@
 
 ## Delete
 ### Single Item
-
 ### Selected Items
-
 ### All Items of one collection
 
 ## Discard
 ### Single Item
-
 ### Selected Items
-
 ### All Items of one collection
 
 ## Download
+NEW: It should not be possible to download all files on the browsing page (as this can create server problems)
+
 ### Single Item
 1. Go to the detail view of an item
-2. Click on `Download` (the original file will be downloaded)<br>QUESTION Kristina: Should it also be possible to download the metadata of one single item?
+2. Click on `Download` (the original file will be downloaded)
+3. QUESTION Kristina: Should it also be possible to download the metadata of one single item?
 
 ### Selected Items
 1. Select item(s)
-2. Click on `Download`(the original files will be downloaded) or `download metadata`
+2. Click on `Download`(the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 
 ### All Items of one collection
 1. Go to one collection
-2. Go over `More`, Click on `Download collection files` (the original file will be downloaded) or `download metadata`
-
+2. Go over `More`, Click on `Download collection files` (the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 ## Copy
 ### Single Item
 1. Go to the detail view of an item
