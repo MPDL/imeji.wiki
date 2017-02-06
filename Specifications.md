@@ -145,7 +145,7 @@
 ### Single Item
 1. Go to the detail view of an item
 2. Click on `Edit`
-3. Select a new license from the list of available licences or enter an own license
+3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
 5. _If the item is released_: the new license is appended. The old license gets a timestamp
 6. _If the item is private_: The new license is saved
@@ -153,7 +153,7 @@
 ### Selected Items
 1. Select item(s)
 2. Click on `Edit License`
-3. Select a new license from the list of available licences or enter an own license
+3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
 4. _If the items are released_: the new license is appended. The old license gets a timestamp
 5. _If the item are private_: The new license is saved
@@ -161,7 +161,7 @@
 ### All Items of one collection
 1. Go to one collection
 2. Click on `Edit License of all items`
-3. Select a new license from the list of available licences or enter an own license
+3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
 4. _If the collection is released_: the new license is appended. The old license get a timestamp
 5. _If the collection is private_: The new license is saved
@@ -169,7 +169,7 @@
 # Statements
 ## Create
 ### For System administrators
-1. Go to: Admin / Statements / Create Statement
+1. Go to: Admin / Statements (a list of all statements is displayed) / Create Statement
 2. Enter a statement name and choose a Type
 3. Save
  - If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
@@ -177,12 +177,13 @@
 
 ### For users (apply for System administrators too)
 1. Go to [edit single item | edit selected items | all items of collection]
-2. Enter the statement name in the input `ADD METADATA`
-3. (If the Statement doens't exists): Select the type
+2. Enter the statement name in the input `ADD METADATA` (a list of all available statements is displayed)
+3. (If the Statement doesn't exists): Select the type
 4. Click on `Add`
 5. Enter at least one value with this statement
 6. Save the Item(s)
-7. Result: Statement is created. Adminitrator can view it under:  Admin / Statements
+7. Result: Statement is created. Administrator can view it under:  Admin / Statements. If no value is assigned to the statement, the statement will not be saved.
+8. (If the Statement already exists): the user can assign a value for the statement, see [Edit](#edit-1)
 
 ## Edit
 _Only for System administrators_
@@ -192,8 +193,8 @@ _Only for System administrators_
 3. Edit name **(The type can not be changed)**
 4. Save
  - If the Statement is not used for any item -> SUCCESS
- - If the Satement is used by at least one item: Statement is changed for all these items -> SUCCESS
-5. Result: Statement name is changed and (optionaly) all items using this statements have been updated with the new statement
+ - If the Statement is used by at least one item: Statement is changed for all these items -> SUCCESS
+5. Result: Statement name is changed and all items using this statements have been updated with the new statement
 
 ## Delete
 _Only for System administrators_
@@ -201,8 +202,8 @@ _Only for System administrators_
 1. Go to: Admin / Statements /
 2. Click on ´Delete´ for one statement of the list
 3. Confirmation box:
- - If the statement is not used any item: _Do you really delete this statement?_ -> Delete -> SUCCESS
- - If the statement is used by at least one item: _Sorry: This Statement can not be deleted. There are at least one item using this statement!_ -> ERROR
+ - If the statement is not used for any item: _Do you really delete this statement?_ -> Delete -> SUCCESS
+ - If the statement is used by at least one item: _Sorry: This Statement can not be deleted. There is at least one item using this statement!_ -> ERROR
 
 ## Make default
 _Only for System administrators_
@@ -223,7 +224,7 @@ _Only for System administrators_
 5. Click on `Register now`
 6. Open you Email client
 7. Click on the validation link
-8. Enter en password sent in the previous Email
+8. Enter the password sent in the previous Email
 9. Click on `Log in` -> Done.
 
 ## Create
@@ -248,6 +249,7 @@ _Only for System administrators_
 3. In menu `Users` click on `Browse`
 4. Click on `Delete` for the user to be deleted
 5. A confirmation message is displayed: Click on `Delete`
+6. The user is deleted, but not his content. QUESTION Kristina: What will happen to not released content of the user?
 
 # UserGroups
 ## Create
