@@ -8,8 +8,9 @@
   * [Delete Collection](#delete)
   * [Publish Collection](#publish)
   * [Discard Collection](#discard)
-  * [Get a DOI](#get-a-doi)
+  * [Get DOI for a Collection](#get-a-doi)
   * [Share Collection](#share)
+  * [Edit Collection Rights] (#collection-rights)
 - [Items (Files)](#items--files-)
   * [Upload](#upload)
   * [Select](#select)
@@ -46,18 +47,21 @@
 3. (Optional) Change the author of the collection (per default it will always be the user which account is used for the creation of the collection) or add further authors to the collection
 3. (Optional) Enter a description, upload a logo, enter additional information
 4. Click on `save`
+5. The system displays a success message
 
 ## Edit Collection
 1. Select one collection
 2. Go to `edit collection information`
 3. Change the collection metadata, add new metadata or delete existing metadata as described in [Create Collection](#create)
 4. Click on `save`
+5. The system displays a success message
 
 ## Delete Collection
 Precondition: The collection is in the state private. <br>
  1. Select one collection
  2. Go to `delete collection`
  3. Confirm the deletion of the selected collection
+ 5. The system displays a success message
 
 ## Publish Collection
 Precondition: The collection is in the state private. <br>
@@ -65,11 +69,39 @@ Precondition: The collection is in the state private. <br>
  2. Go to `publish collection`
  3. If the collection does contain items without an assigned licence, the system will inform the user that these items (the exact number will be displayed)  will be published under the default licence (the name will be displayed) of the system. 
  4. Confirm the publishing of the selected collection
+ 5. The system displays a success message
 
 ## Discard Collection
-## Get a DOI
-## Share Collection
+Precondition: The collection is in the state published. <br>
+ 1. Select one collection
+ 2. Go to `discard collection`
+ 3. Enter a reason for the discard
+ 4. Confirm the discard of the collection <br> 
+ 5. The system displays a success message
 
+Postcondition: The collection metadata is still displayed together with the discard comment. The items of the collection are deleted.
+
+## Get DOI for a Collection
+Precondition: The collection is in the state published. <br>
+ 1. Select one collection
+ 2. Go to `add DOI to collection`
+ 3. Choose weather you want to add an DOI manually or if you want to get a new DOI from the MPDL DOI service
+ 4. _If you choose manually_: Enter your DOI and click on `save`
+ 5. _If you choose the MPDL DOI service_: The terms of use for the DOI service are displayed. To create a DOI under the displayed terms of use click on `add DOI to Collection`
+ 6. The system displays a success message 
+
+## Share Collection
+1. Select one collection
+2. Go to `share collection`
+3. Choose between `share with a user` and `share with a user group` 
+4. _If you share with a user_: enter the eMail address of the user(s) you want to share your collection with
+5. _If you share with a user group_: select the user group(s) you want to share your collection with
+6. Select, which rights these users / user groups should get
+7. Decide, if the user(s) should get an eMail notification about the sharing
+8. Click on `share`
+9. The system displays a success message
+
+## Edit Collection Rights
 
 # Items (Files) 
 
