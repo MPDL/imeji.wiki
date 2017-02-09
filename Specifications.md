@@ -12,31 +12,31 @@
   * [Share Collection](#share-collection)
   * [Edit Collection Rights] (#edit-collection-rights)
 - [Items (Files)](#items--files-)
-  * [Upload](#upload)
-  * [Select](#select)
-  * [Edit](#edit-1)
-  * [Delete](#delete-1)
-  * [Discard](#discard-1)
-  * [Download](#download)
-  * [Copy](#copy)
-  * [Move](#move)
-  * [Edit License](#edit-license)
+  * [Upload Item](#upload-item)
+  * [Select Item](#select-item)
+  * [Edit Item](#edit-item)
+  * [Delete Item](#delete-item)
+  * [Discard Item](#discard-item)
+  * [Download Item](#download-item)
+  * [Copy Item](#copy-item)
+  * [Move Item](#move-item)
+  * [Edit Item License](#edit-item-license)
 - [Statements](#statements)
-  * [Create](#create-1)
-  * [Edit](#edit-2)
-  * [Delete](#delete-1)
-  * [Make default](#make-default)
+  * [Create Statement](#create-statement)
+  * [Edit Statement](#edit-statement)
+  * [Delete Statement](#delete-statement)
+  * [Make Statement default](#make-statement-default)
 - [Users](#users)
-  * [Register](#register)
-  * [Create](#create)
-  * [Edit](#edit)
-  * [Delete](#delete)
-- [UserGroups](#usergroups)
-  * [Create](#create-1)
-  * [Edit](#edit-1)
-  * [Delete](#delete-1)
-  * [Add Users](#add-users)
-  * [Remove users](#remove-users)
+  * [Register User](#register-user)
+  * [Create User](#create-user)
+  * [Edit User](#edit-user)
+  * [Delete User](#delete-user)
+- [User Groups](#usergroups)
+  * [Create User Group](#create-usergroup)
+  * [Edit User Group](#edit-usergroup)
+  * [Delete User Group](#delete-usergroup)
+  * [Add Users to User Group](#add-users-to-usergroup)
+  * [Remove users from User Group](#remove-users-from-usergroup)
 
 
 # Collections
@@ -112,7 +112,7 @@ Precondition: The collection is in the state published. <br>
 
 # Items (Files) 
 
-## Upload
+## Upload Item
 1. Go to `Collections`
 2. Click on one Collection of the list
 3. _If the User has `Edit` role for this collection_: 
@@ -123,10 +123,10 @@ Precondition: The collection is in the state published. <br>
   - No other file has the same filename
 5. QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
 
-## Select
+## Select Item
 1. NEW: Select items should also be possible for not logged in users.
 
-## Edit 
+## Edit Item
 ### Single Item
 1. Go to the detail view of an Item
 2. Click on `Edit`
@@ -164,17 +164,17 @@ Precondition: The collection is in the state published. <br>
  - `Append new value`: The value is appended to all items
  - `Add only if not already defined`: Only items with no value for this statement get the new value
 
-## Delete
+## Delete Item
 ### Single Item
 ### Selected Items
 ### All Items of one collection
 
-## Discard
+## Discard Item
 ### Single Item
 ### Selected Items
 ### All Items of one collection
 
-## Download
+## Download Item
 NEW: It should not be possible to download all files on the browsing page (as this can create server problems)
 
 ### Single Item
@@ -189,7 +189,9 @@ NEW: It should not be possible to download all files on the browsing page (as th
 ### All Items of one collection
 1. Go to one collection
 2. Go over `More`, Click on `Download collection files` (the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
-## Copy
+
+
+## Copy Item
 ### Single Item
 1. Go to the detail view of an item
 2. Click on `Copy`
@@ -207,7 +209,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 5. Go the collection where you want to copy the item(s)
 6. Click on `Paste`
 
-## Move
+## Move Item
 ### Single Item
 1. Go to the detail view of an item
 2. Click on `Copy` (QUESTION Kristina: Would it make more sense if the user chooses `Cut` instead of `Copy` and then `Paste` at the end?)
@@ -224,7 +226,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 5. Go the collection where you want to copy the item(s)
 6. Click on `Move`
 
-## Edit License
+## Edit Item License
 ### Single Item
 1. Go to the detail view of an item
 2. Click on `Edit`
@@ -250,7 +252,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 5. _If the collection is private_: The new license is saved
 
 # Statements
-## Create
+## Create Statement
 ### For System administrators
 1. Go to: Admin / Statements (a list of all statements is displayed) / Create Statement
 2. Enter a statement name and choose a Type
@@ -268,7 +270,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 7. Result: Statement is created. Administrator can view it under:  Admin / Statements. If no value is assigned to the statement, the statement will not be saved.
 8. (If the Statement already exists): the user can assign a value for the statement, see [Edit](#edit-1)
 
-## Edit
+## Edit Statement
 _Only for System administrators_
 
 1. Go to: Admin / Statements /
@@ -279,7 +281,7 @@ _Only for System administrators_
  - If the Statement is used by at least one item: Statement is changed for all these items -> SUCCESS
 5. Result: Statement name is changed and all items using this statements have been updated with the new statement
 
-## Delete
+## Delete Statement
 _Only for System administrators_
 
 1. Go to: Admin / Statements /
@@ -288,7 +290,7 @@ _Only for System administrators_
  - If the statement is not used for any item: _Do you really delete this statement?_ -> Delete -> SUCCESS
  - If the statement is used by at least one item: _Sorry: This Statement can not be deleted. There is at least one item using this statement!_ -> ERROR
 
-## Make default
+## Make Statement default
 _Only for System administrators_
 
 1. Go to: Admin / Statements /
@@ -296,7 +298,7 @@ _Only for System administrators_
 3. The Statement is listed in the input `Default statements`
 
 # Users
-## Register
+## Register User
 1. Click on `Register`
 2. Enter:
  - Email
@@ -310,14 +312,14 @@ _Only for System administrators_
 8. Enter the password sent in the previous Email
 9. Click on `Log in` -> Done.
 
-## Create
+## Create User
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Users` click on `Create`
 4. Fill in Form
 5. Click on `Save`
 
-## Edit
+## Edit User
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Users` click on `Browse`
@@ -326,7 +328,7 @@ _Only for System administrators_
 6. Fill in form
 7. Click on `Save`
 
-## Delete
+## Delete User
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Users` click on `Browse`
@@ -334,15 +336,15 @@ _Only for System administrators_
 5. A confirmation message is displayed: Click on `Delete`
 6. The user is deleted, but not his content. QUESTION Kristina: What will happen to not released content of the user?
 
-# UserGroups
-## Create
+# User Groups
+## Create User Group
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Usergroups` click on `Create`
 4. Fill in Form
 5. Click on `Save`
 
-## Edit
+## Edit User Group
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Usergroups` click on `Browse`
@@ -351,14 +353,14 @@ _Only for System administrators_
 6. Fill in form
 7. Click on `Save`
 
-## Delete
+## Delete User Group
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Usergroups` click on `Browse`
 4. Click on `Delete` for the usergroup to be deleted
 5. A confirmation message is displayed: Click on `Delete`
 
-## Add Users
+## Add Users to User Group
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Usergroups` click on `Browse`
@@ -366,7 +368,7 @@ _Only for System administrators_
 5. Click on `Add user`
 6. Click on the user to be added to the group
 
-## Remove users
+## Remove Users from User Group
 1. Log in with system administrator role
 2. Go to `Admin`
 3. In menu `Usergroups` click on `Browse`
