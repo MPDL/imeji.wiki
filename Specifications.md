@@ -31,12 +31,12 @@
   * [Create User](#create-user)
   * [Edit User](#edit-user)
   * [Delete User](#delete-user)
-- [User Groups](#usergroups)
-  * [Create User Group](#create-usergroup)
-  * [Edit User Group](#edit-usergroup)
-  * [Delete User Group](#delete-usergroup)
-  * [Add Users to User Group](#add-users-to-usergroup)
-  * [Remove users from User Group](#remove-users-from-usergroup)
+- [User Groups](#user-groups)
+  * [Create User Group](#create-user-group)
+  * [Edit User Group](#edit-user-group)
+  * [Delete User Group](#delete-user-group)
+  * [Add Users to User Group](#add-users-to-user-group)
+  * [Remove users from User Group](#remove-users-from-user-group)
 
 
 # Collections
