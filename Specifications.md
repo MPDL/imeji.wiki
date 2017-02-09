@@ -3,13 +3,13 @@
 
 # Table of Contents
 - [Collections](#collections)
-  * [Create](#create)
-  * [Edit](#edit)
-  * [Delete](#delete)
-  * [Publish](#publish)
-  * [Discard](#discard)
+  * [Create Collection](#create)
+  * [Edit Collection](#edit)
+  * [Delete Collection](#delete)
+  * [Publish Collection](#publish)
+  * [Discard Collection](#discard)
   * [Get a DOI](#get-a-doi)
-  * [Share](#share)
+  * [Share Collection](#share)
 - [Items (Files)](#items--files-)
   * [Upload](#upload)
   * [Select](#select)
@@ -39,14 +39,40 @@
 
 
 # Collections
-## Create
-## Edit
-## Delete
-## Publish
-## Discard
+
+## Create Collection
+1. Go to `create collection`
+2. Enter a title for the collection. 
+3. (Optional) Change the author of the collection (per default it will always be the user which account is used for the creation of the collection) or add further authors to the collection
+3. (Optional) Enter a description, upload a logo, enter additional information
+4. Click on `save`
+
+## Edit Collection
+1. Select one collection
+2. Go to `edit collection information`
+3. Change the collection metadata, add new metadata or delete existing metadata as described in [Create Collection](#create)
+4. Click on `save`
+
+## Delete Collection
+Precondition: The collection is in the state private. <br>
+ 1. Select one collection
+ 2. Go to `delete collection`
+ 3. Confirm the deletion of the selected collection
+
+## Publish Collection
+Precondition: The collection is in the state private. <br>
+ 1. Select one collection
+ 2. Go to `publish collection`
+ 3. If the collection does contain items without an assigned licence, the system will inform the user that these items (the exact number will be displayed)  will be published under the default licence (the name will be displayed) of the system. 
+ 4. Confirm the publishing of the selected collection
+
+## Discard Collection
 ## Get a DOI
-## Share
+## Share Collection
+
+
 # Items (Files) 
+
 ## Upload
 1. Go to `Collections`
 2. Click on one Collection of the list
