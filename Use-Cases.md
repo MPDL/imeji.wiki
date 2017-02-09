@@ -7,4 +7,4 @@ Intended for: Developers, UX Tester
 4. The MPDL wants to share files with defined user groups of the Max Planck Society by uploading them in an automated manner
 5. A librarian wants to download the files provided by the MPDL
 6. A researcher of the MPS want to share data with colleagues in other institutions
-7. A sysadmin wants to archive a collection. (caesar)
+7. CAESAR: A sysadmin wants to archive a collection.
