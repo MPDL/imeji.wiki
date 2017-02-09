@@ -3,14 +3,14 @@
 
 # Table of Contents
 - [Collections](#collections)
-  * [Create Collection](#create)
-  * [Edit Collection](#edit)
-  * [Delete Collection](#delete)
-  * [Publish Collection](#publish)
-  * [Discard Collection](#discard)
-  * [Get DOI for a Collection](#get-a-doi)
-  * [Share Collection](#share)
-  * [Edit Collection Rights] (#collection-rights)
+  * [Create Collection](#create-collection)
+  * [Edit Collection](#edit-collection)
+  * [Delete Collection](#delete-collection)
+  * [Publish Collection](#publish-collection)
+  * [Discard Collection](#discard-collection)
+  * [Get DOI for Collection](#get-doi-for-collection)
+  * [Share Collection](#share-collection)
+  * [Edit Collection Rights] (#edit-collection-rights)
 - [Items (Files)](#items--files-)
   * [Upload](#upload)
   * [Select](#select)
@@ -81,7 +81,7 @@ Precondition: The collection is in the state published. <br>
 
 Postcondition: The collection metadata is still displayed together with the discard comment. The items of the collection are deleted.
 
-## Get DOI for a Collection
+## Get DOI for Collection
 Precondition: The collection is in the state published. <br>
  1. Select one collection
  2. Go to `add DOI to collection`
@@ -102,6 +102,13 @@ Precondition: The collection is in the state published. <br>
 9. The system displays a success message
 
 ## Edit Collection Rights
+1. Select one collection
+2. Go to `share collection`
+3. The system displays a list with all rights for the collection
+4. The rights can be edited or deleted
+5. Decide, if the user(s) should get an eMail notification about the changes
+6. Click on `save`
+7. The system displays a success message
 
 # Items (Files) 
 
