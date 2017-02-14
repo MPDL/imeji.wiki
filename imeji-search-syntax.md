@@ -77,21 +77,21 @@ Search for all objects created in 2000, which is equivalent to
 # Geolocation search
 To search for a geolocation (defined by a latitude and a longitude), use the following syntax:
 
-> attribute=GEO:latitude,longitude
+> attribute=GEO(latitude,longitude)
 
 for example: 
 
-> md.position=GEO:48.148247,11.577071
+> md.position=GEO(48.148247,11.577071)
 
 which will find the item with the metadata `position`, defined by a`latitude `equals to 48.148247 and a `longitude` equals to 11.577071
 
 To search for a distance,  use the following syntax:
 
-> attribute=GEO:latitude,longitude,distance
+> attribute=DIST(latitude,longitude,distance)
 
 where the distance is a number with a unit (km, m, etc.). For example: 
 
-> md.position=GEO:48.148247,11.577071,1km
+> md.position=DIST(48.148247,11.577071,1km)
 
 which will find the item with the metadata `position`, with a`latitude `and a `longitude` distant by less than 1 kilometer from the geolocation 48.148247,11.577071
 
