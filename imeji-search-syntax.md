@@ -1,5 +1,16 @@
 This page describes the syntax for the imeji search
 
+- [Search for one attribute](#search-for-one-attribute)
+- [Combine search attributes](#combine-search-attributes)
+- [Inverse query](#inverse-query)
+- [Text search](#text-search)
+- [Number search](#number-search)
+- [Date search](#date-search)
+- [Geolocation search](#geolocation-search)
+- [Metadata search](#metadata-search)
+- [Technical metadata search](#technical-metadata-search)
+- [List of search attributes](#list-of-search-attributes)
+
 # Search for one attribute
 To search for one attribute (see list of available attributes), for instance `filename`:
 > filename=image.jpg
