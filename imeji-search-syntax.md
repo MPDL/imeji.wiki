@@ -15,6 +15,15 @@ or
 
 > (filename=image.jpg AND author=Max Mustermann) OR (filename=image.png AND author=Max Mustermann)
 
+# Inverse query
+To inverse a query, use the keyword `NOT` as following:
+
+> NOT filename=image.jpg
+
+or with a group:
+
+> (filename=image.jpg AND author=Max Mustermann) OR NOT (filename=image.png AND author=Max Mustermann)
+
 # Text search
 By searching for any `Text`attribute (see list of available attributes), you can
 * Search for a list of words
