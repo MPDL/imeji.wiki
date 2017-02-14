@@ -78,7 +78,7 @@ Search for all objects created in 2000, which is equivalent to
 TBD.
 
 # Metadata search
-Same rules as for any other attributes applies for metadata search. As metadata ca be freely defined in imeji,  attributes are created dynamically as following:
+Same rules as for any other attributes applies for metadata search. As metadata can be freely defined in imeji,  attributes are created dynamically as following:
 
 > md.metadata_name
 
@@ -105,7 +105,11 @@ For instance:
  * `URL`: md.project_page.url
 
 # Technical metadata search
-TBD.
+Same rules as for any other attributes applies for technical metadata search. As technical metadata are automatically extracted, attributes are created dynamically as following:
+
+> technical[attribute]
+
+For example, for the technical metadata `Thumbnail Compression`, attribute is: `technical[Thumbnail Compression]`.
 
 # List of search attributes
  
