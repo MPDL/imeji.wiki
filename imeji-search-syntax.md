@@ -5,11 +5,15 @@ To search for one attribute (see list of available attributes), for instance `fi
 > filename=image.jpg
 
 # Combine search attributes
-You can combine 2 or more search attributes with the relation `OR` or `AND`:
+You can combine 2 or more search attributes with the relation `OR` or `AND` and group the attributes between `()`:
 > filename=image.jpg OR filename=example.png
 
 or
 > filename=image.jpg AND author=Max Mustermann
+
+or
+
+> (filename=image.jpg AND author=Max Mustermann) or (filename=image.png AND author=Max Mustermann)
 
 # Text search
 By searching for any `Text`attribute (see list of available attributes), you can
