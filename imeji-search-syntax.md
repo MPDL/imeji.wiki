@@ -55,11 +55,11 @@ imeji supports the 2 standard wildcards: `?` matches any character, and `*` matc
 
 > description=Lor*m
 
-`Lorem` or `Lorettem` will be found
+`Lorm` or `Lorem` or `Lorettem` will be found
 
 > description=Lor?m
 
-`Lorem` will be found but not `Lorettem`
+`Lorem` will be found but not `Lorettem` and not `Lorm`
 
 # Number search
 By searching for any `Number` attribute (see list of available attributes), you can:
