@@ -13,7 +13,7 @@ or
 
 or
 
-> (filename=image.jpg AND author=Max Mustermann) or (filename=image.png AND author=Max Mustermann)
+> (filename=image.jpg AND author=Max Mustermann) OR (filename=image.png AND author=Max Mustermann)
 
 # Text search
 By searching for any `Text`attribute (see list of available attributes), you can
