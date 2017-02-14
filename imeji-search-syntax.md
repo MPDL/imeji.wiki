@@ -105,7 +105,7 @@ For instance:
  * `URL`: md.project_page.url
 
 # Technical metadata search
-Same rules as for any other attributes applies for technical metadata search. As technical metadata are automatically extracted, attributes are created dynamically as following:
+Same rules as for any other attributes applies for technical metadata search. All technical metadata have the type `Text`. As technical metadata are automatically extracted, attributes are created dynamically as following:
 
 > technical[attribute]
 
