@@ -36,8 +36,32 @@ imeji supports the 2 standard wildcards: `?` matches any character, and `*` matc
 
 `Lorem` will be found but not `Lorettem`
 
-# Number or date search
-To search for an attribute or
+# Number search
+By searching for any Number attribute (see list of available attributes), you can:
+* Search for the exact value
+
+> filesize=1024
+
+* Search for any value greater than 
+
+> filesize>1024
+
+* Search for any value lesser than 
+
+> filesize<1024
+
+* Search for any value greater or equals to
+
+> filesize>=1024
+
+* Search for any value lesser or equals to
+
+> filesize<=1024
+
+# Date search
+Same rules as for attributes with type `Number` applies for attributes with type `Date`. The Date format:
+
+> 
 
 # Item metadata search
 To search for the metadata of an 
