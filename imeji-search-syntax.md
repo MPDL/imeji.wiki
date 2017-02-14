@@ -63,7 +63,7 @@ Same rules as for attributes with type `Number` applies for attributes with type
 
 * The Date format:
 
-> 
+> yyyy-MM-dd
 
 * Simple date format
 You don't have to use the complete date format to make searches. You can simple use a part of the date, for instance:
