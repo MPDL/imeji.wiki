@@ -86,7 +86,7 @@ For instance:
 * for the metadata with the name `title`, the atttribute is `md.title`
 * for the metadata with the name `Experience Number`, the attribute is `md.experience_number`
 
-Metadata are composed of multiple attributes. To search for these specific attributes, you can choose this syntax:
+Some metadata type are composed of multiple attributes (`Link`, `Person`, `Geolocation`). To search for these specific attributes, you can choose this syntax:
 
 > md.metadata_name.attribute
 
