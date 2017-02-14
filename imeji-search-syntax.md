@@ -74,9 +74,38 @@ Search for all objects created in 2000, which is equivalent to
 
 > created>= 2000-01-01 and created<= 2000-12-31
 
-# Item metadata search
-To search for the metadata of an 
+# Geolocation search
+TBD.
 
+# Metadata search
+Same rules as for any other attributes applies for metadata search. As metadata ca be freely defined in imeji,  attributes are created dynamically as following:
+
+> md.metadata_name
+
+For instance:
+* for the metadata with the name `title`, the atttribute is `md.title`
+* for the metadata with the name `Experience Number`, the attribute is `md.experience_number`
+
+Metadata are composed of multiple attributes. To search for these specific attributes, you can choose this syntax:
+
+> md.metadata_name.attribute
+
+For instance:
+* For the metadata `Place` of type `Geolocation`
+ * `name`: md.place.name
+ * `longitude`: md.place.longitude
+ * `latitutde`: md.place.latitude
+* For the metadata `Author` of type `Person`
+ * `Family name`: md.author.familyname
+ * `Givenname`: md.author.givenname
+ * `Identifier`: md.author.identifier
+ * `Organization`: md.author.organization
+* For the metadata `Project page` of type `Link`
+ * `name`: md.project_page.name
+ * `URL`: md.project_page.url
+
+# Technical metadata search
+TBD.
 
 # List of search attributes
  
