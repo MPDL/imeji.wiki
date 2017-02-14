@@ -87,11 +87,11 @@ which will find the item with the metadata `position`, defined by a`latitude `eq
 
 To search for a distance,  use the following syntax:
 
-> attribute=DIST(latitude,longitude,distance)
+> attribute=GEO(latitude,longitude,distance)
 
 where the distance is a number with a unit (km, m, etc.). For example: 
 
-> md.position=DIST(48.148247,11.577071,1km)
+> md.position=GEO(48.148247,11.577071,1km)
 
 which will find the item with the metadata `position`, with a`latitude `and a `longitude` distant by less than 1 kilometer from the geolocation 48.148247,11.577071
 
