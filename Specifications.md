@@ -81,14 +81,21 @@ Precondition: The collection is in the state published. <br>
 
 Postcondition: The collection metadata is still displayed together with the discard comment. The items of the collection are deleted.
 
+QUESTION Inga: Are the items deleted or discarded? What happens if a user opens an item link?
+
 ## Get DOI for Collection
 Precondition: The collection is in the state published. <br>
+
+QUESTION Inga: ... and hasn't been assigned with an DOI before?
+
  1. Select one collection
  2. Go to `add DOI to collection`
  3. Choose weather you want to add an DOI manually or if you want to get a new DOI from the MPDL DOI service
  4. _If you choose manually_: Enter your DOI and click on `save`
  5. _If you choose the MPDL DOI service_: The terms of use for the DOI service are displayed. To create a DOI under the displayed terms of use click on `add DOI to Collection`
  6. The system displays a success message 
+
+QUESTION Inga: Do we really need the "manual" option? If not a second precondition would be true "DOI service need to be configured for instance". I also guess that the collection DOI can't be changed afterwards
 
 ## Share Collection
 1. Select one collection
@@ -100,6 +107,8 @@ Precondition: The collection is in the state published. <br>
 7. Decide, if the user(s) should get an eMail notification about the sharing
 8. Click on `share`
 9. The system displays a success message
+
+QUESTION Inga: Invite users?
 
 ## Edit Collection Rights
 1. Select one collection
@@ -121,7 +130,10 @@ Precondition: The collection is in the state published. <br>
 4. Files are uploaded if:
   - No other file has the same checksum
   - No other file has the same filename
-5. QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
+
+QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
+
+QUESTION Inga: Overwriting existing files (with an existing file name) is no longer possible? (also not via API?)
 
 ## Select Item
 1. NEW: Select items should also be possible for not logged in users.
@@ -160,9 +172,10 @@ Precondition: The collection is in the state published. <br>
 3. _If the statement exists_: Enter the metadata value
 4. _If the statement doesn't exists_: Choose the type and enter the metadata value
 5. Choose one save action:
-  - `Overwrite existing values`: All values on the items of the collection for this statement are overwritten with the new value
+ - `Overwrite existing values`: All values on the items of the collection for this statement are overwritten with the new value
  - `Append new value`: The value is appended to all items
  - `Add only if not already defined`: Only items with no value for this statement get the new value
+
 
 ## Delete Item
 ### Single Item
@@ -184,7 +197,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 
 ### Selected Items
 1. Select item(s)
-2. Click on `Download`(the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
+2. Click on `Download` (the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 
 ### All Items of one collection
 1. Go to one collection
@@ -199,7 +212,10 @@ NEW: It should not be possible to download all files on the browsing page (as th
 4. Item is added to the clipboard
 5. Go the collection where you want to copy the item
 6. Click on `Paste`
-7. QUESTION Kristina: What is the clipboard?
+
+QUESTION Kristina: What is the clipboard?
+
+QUESTION Inga: Does this mean that copy item will be introduced with new version? Note: This feature isn't required by Outbox.
 
 ### Selected Items
 1. Select item(s)
@@ -217,6 +233,8 @@ NEW: It should not be possible to download all files on the browsing page (as th
 4. Item is added to the clipboard
 5. Go the collection where you want to copy the item
 6. Click on `Move`
+
+QUESTION Inga: I would rather see this as one action - without "going" to the target collection, see #611
 
 ### Selected Items
 1. Select item(s)
@@ -248,8 +266,9 @@ NEW: It should not be possible to download all files on the browsing page (as th
 2. Click on `Edit License of all items`
 3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
-4. _If the collection is released_: the new license is appended. The old license get a timestamp
+4. _If the collection is released_: the new license is appended. The old license gets a timestamp
 5. _If the collection is private_: The new license is saved
+
 
 # Statements
 ## Create Statement
@@ -259,6 +278,8 @@ NEW: It should not be possible to download all files on the browsing page (as th
 3. Save
  - If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
  - If another Statement exists -> ERROR -> User is asked to change the name
+
+QUESTION inga: Should we add an external reference (optional), e.g. http://purl.org/dc/terms/subject ?
 
 ### For users (apply for System administrators too)
 1. Go to [edit single item | edit selected items | all items of collection]
