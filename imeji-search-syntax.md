@@ -12,7 +12,7 @@ or
 > filename=image.jpg AND author=Max Mustermann
 
 # Text search
-By searching for any text attribute (see list of available attributes), you can
+By searching for any `Text`attribute (see list of available attributes), you can
 * Search for a list of words
 
 > description=Lorem ipsum dolor sit amet
@@ -37,7 +37,7 @@ imeji supports the 2 standard wildcards: `?` matches any character, and `*` matc
 `Lorem` will be found but not `Lorettem`
 
 # Number search
-By searching for any Number attribute (see list of available attributes), you can:
+By searching for any `Number` attribute (see list of available attributes), you can:
 * Search for the exact value
 
 > filesize=1024
@@ -59,9 +59,20 @@ By searching for any Number attribute (see list of available attributes), you ca
 > filesize<=1024
 
 # Date search
-Same rules as for attributes with type `Number` applies for attributes with type `Date`. The Date format:
+Same rules as for attributes with type `Number` applies for attributes with type `Date`. 
+
+* The Date format:
 
 > 
+
+* Simple date format
+You don't have to use the complete date format to make searches. You can simple use a part of the date, for instance:
+
+> created=2000
+
+Search for all objects created in 2000, which is equivalent to 
+
+> created>= 2000-01-01 and created<= 2000-12-31
 
 # Item metadata search
 To search for the metadata of an 
