@@ -36,20 +36,21 @@ or with a group:
 > (filename=image.jpg AND author=Max Mustermann) OR NOT (filename=image.png AND author=Max Mustermann)
 
 # Text search
-By searching for any `Text`attribute (see list of available attributes), you can
-* Search for a list of words
+By searching for any `Text`attribute (see list of available attributes), you can:
+
+Search for a list of words
 
 > description=Lorem ipsum dolor sit amet
 
 Any collection with at least one of these words in its description will be found
 
-* Search for an exact phrase:
+Search for an exact phrase:
 
 > description="Lorem ipsum dolor sit amet"
 
 Any collection with the exact complete phrase (i.e. all the words in the same order) in its description will be found
 
-* Search for a part of a word (wildcards)
+Search for a part of a word (wildcards)
 imeji supports the 2 standard wildcards: `?` matches any character, and `*` matches zero or more characters. For instance:
 
 > description=Lor*m
@@ -62,34 +63,34 @@ imeji supports the 2 standard wildcards: `?` matches any character, and `*` matc
 
 # Number search
 By searching for any `Number` attribute (see list of available attributes), you can:
-* Search for the exact value
+
+Search for the exact value
 
 > filesize=1024
 
-* Search for any value greater than 
+Search for any value greater than 
 
 > filesize>1024
 
-* Search for any value lesser than 
+Search for any value lesser than 
 
 > filesize<1024
 
-* Search for any value greater or equals to
+Search for any value greater or equals to
 
 > filesize>=1024
 
-* Search for any value lesser or equals to
+Search for any value lesser or equals to
 
 > filesize<=1024
 
 # Date search
 Same rules as for attributes with type `Number` applies for attributes with type `Date`. 
 
-* The Date format:
+The Date format:
 
 > yyyy-MM-dd
 
-* Simple date format
 You don't have to use the complete date format to make searches. You can simple use a part of the date, for instance:
 
 > created=2000
