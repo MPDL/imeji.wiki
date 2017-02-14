@@ -25,7 +25,19 @@ Any collection with one this word in its description will be found
 
 Any collection with the exact complete phrase (i.e. all the words in the same order) in its description will be found
 
+* Search for a part of a word (wildcards)
+imeji supports the 2 standard wildcards: `?` matches any character, and `*` matches zero or more characters. For instance:
+
+> description=Lor*m
+
+`Lorem` or `Lorettem` will be found
+
+> description=Lor?m
+
+`Lorem` will be found but not `Lorettem`
+
 # Number or date search
+To search for an attribute or
 
 # Item metadata search
 To search for the metadata of an 
