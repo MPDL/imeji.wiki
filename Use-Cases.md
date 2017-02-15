@@ -2,7 +2,7 @@ This page describes the main use cases of the imeji imeji software
 Intended for: Developers, UX Tester
 
 1. EDMOND: A researcher wants to publish his research data with a DOI. This includes the enhancement of the data with relevant metadata.
-2. EDMOND: A researcher wants to share his research data with an editorial board of a publishing journal for peer review bevore he publishes the data.
+2. EDMOND: A researcher wants to share his research data with an editorial board of a publishing journal for peer review before he publishes the data.
 3. A researcher wants to archive his research data with metadata
 4. OUTBOX: The MPDL wants to share files with defined user groups of the Max Planck Society by uploading them in an automated manner.
 5. OUTBOX: A librarian wants to download the files provided by the MPDL.
