@@ -11,4 +11,4 @@ Intended for: Developers, UX Tester
 8. GLUONS: A researcher wants to collect research data together with other researchers.
 9. GLUONS: A researcher wants to edit data together with other researchers.
 10. GLUONS: A researcher wants to send his data to another system (e.g. for archiving/publishing).
-11. Labcam: A researcher wants to attach a Voicenote als MD to his data
+11. Labcam: A researcher wants to attach a Voicenote as MD to his data
