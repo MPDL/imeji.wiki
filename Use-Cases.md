@@ -6,9 +6,8 @@ Intended for: Developers, UX Tester
 3. A researcher wants to archive his research data with metadata
 4. OUTBOX: The MPDL wants to share files with defined user groups of the Max Planck Society by uploading them in an automated manner.
 5. OUTBOX: A librarian wants to select and download the files provided by the MPDL.
-6. A researcher of the MPS wants to share data with colleagues in other institutions
-7. CAESAR: A data librarian wants to archive a collection.
-8. GLUONS: A researcher wants to collect research data together with other researchers.
-9. GLUONS: A researcher wants to edit data together with other researchers.
-10. GLUONS: A researcher wants to send his data to another system (e.g. for archiving/publishing).
-11. Labcam: A researcher wants to attach a Voicenote as MD to his data
+6. CAESAR: A data librarian wants to archive a collection.
+7. GLUONS: A researcher wants to collect research data together with other researchers.
+8. GLUONS: A researcher wants to edit data together with other researchers.
+9. GLUONS: A researcher wants to send his data to another system (e.g. for archiving/publishing).
+10. Labcam: A researcher wants to attach a Voicenote as MD to his data
