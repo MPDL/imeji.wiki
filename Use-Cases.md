@@ -4,8 +4,8 @@ Intended for: Developers, UX Tester
 1. EDMOND: A researcher wants to publish his research data with a DOI. This includes the enhancement of the data with relevant metadata.
 2. EDMOND: A researcher wants to share his research data with an editorial board of a publishing journal for peer review bevore he publishes the data.
 3. A researcher wants to archive his research data with metadata
-4. The MPDL wants to share files with defined user groups of the Max Planck Society by uploading them in an automated manner
-5. A librarian wants to download the files provided by the MPDL
+4. OUTBOX: The MPDL wants to share files with defined user groups of the Max Planck Society by uploading them in an automated manner.
+5. OUTBOX: A librarian wants to download the files provided by the MPDL.
 6. A researcher of the MPS want to share data with colleagues in other institutions
 7. CAESAR: A sysadmin wants to archive a collection.
 8. GLUONS: A researcher wants to collect research data together with other researchers.
