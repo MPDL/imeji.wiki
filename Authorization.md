@@ -1,5 +1,12 @@
 This pages describes the authorization of the imeji software.
 
+- [User](#user)
+- [User group](#user-group)
+- [Roles](#roles)
+  * [READ](#read)
+  * [EDIT](#edit)
+  * [ADMIN](#admin)
+
 # User
 There 3 types of users:
 * `Restricted user`: can login
