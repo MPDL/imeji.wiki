@@ -2,12 +2,12 @@ This pages describes the authorization of the imeji software.
 
 # User
 There 3 types of users:
-* Restricted user: can login
-* Default user: can login and create a collection
-* Sysadmin user: can login, create new collections, view all data of all users and administrate imeji.
+* `Restricted user`: can login
+* `Default user`: can login and create collection
+* `Sysadmin user`: can login, create collection and administrate imeji.
 
 # User group
-Users can be added to one or more user groups. Group members will inherit the roles of the user group.
+Users can be added to one or more user groups. Group members inherit the roles of the user group.
 
 # Roles
 A role defines what actions are granted to a user of a user group. Roles are granted for one collection vi the sharing feature (nb: the creator of a collection get automaticaly ADMIN role)
