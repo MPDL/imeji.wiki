@@ -204,45 +204,24 @@ NEW: It should not be possible to download all files on the browsing page (as th
 2. Go over `More`, Click on `Download collection files` (the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 
 
-## Copy Item
-### Single Item
-1. Go to the detail view of an item
-2. Click on `Copy`
-3. _if clipboard is not empty_: Clear the clipboard
-4. Item is added to the clipboard
-5. Go the collection where you want to copy the item
-6. Click on `Paste`
-
-QUESTION Kristina: What is the clipboard?
-
-QUESTION Inga: Does this mean that copy item will be introduced with new version? Note: This feature isn't required by Outbox.
-
-### Selected Items
-1. Select item(s)
-2. Click on `Copy`
-3. _if clipboard is not empty_: Clear the clipboard
-4. Item(s) is/are added to the clipboard
-5. Go the collection where you want to copy the item(s)
-6. Click on `Paste`
-
 ## Move Item
 ### Single Item
-1. Go to the detail view of an item
-2. Click on `Copy` (QUESTION Kristina: Would it make more sense if the user chooses `Cut` instead of `Copy` and then `Paste` at the end?)
-3. _if clipboard is not empty_: The clipboard is cleared
-4. Item is added to the clipboard
-5. Go the collection where you want to copy the item
-6. Click on `Move`
+1. Go to the detail view of an Item
+2.  Click on `Move`
+3.  list of all collections for which the user has appropriate rights is displayed (user can filter list entering search term
+4. user selects the target collection
+5. items are moved to selected collection
+6. user returns to previous screen and is notified that the operation has been executed (green message)
 
 QUESTION Inga: I would rather see this as one action - without "going" to the target collection, see #611
 
 ### Selected Items
 1. Select item(s)
-2. Click on `Copy`(QUESTION Kristina: Would it make more sense if the user chooses `Cut` instead of `Copy` and then `Paste` at the end?)
-3. _if clipboard is not empty_: The clipboard is cleared
-4. Item(s) is/are added to the clipboard
-5. Go the collection where you want to copy the item(s)
-6. Click on `Move`
+2.  Click on `Move`
+3.  list of all collections for which the user has appropriate rights is displayed (user can filter list entering search term
+4. user selects the target collection
+5. items are moved to selected collection
+6. user returns to previous screen and is notified that the operation has been executed (green message)
 
 ## Edit Item License
 ### Single Item
