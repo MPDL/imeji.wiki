@@ -124,7 +124,8 @@ Remark: Upload is not any more part of the meta menu.
   - No other file has the same filename
 
 ## Select Item
-1. NEW: Select items should also be possible for not logged in users.
+NEW: Select items should also be possible for not logged in users. <br>
+QUESTION Kristina: Should batch operations (edit, delete items) only be possible within one collection? Because currently when reading the specification it looks like that this operations are also possible for items from different collections.
 
 ## Edit Item
 ### Single Item
@@ -136,7 +137,8 @@ Remark: Upload is not any more part of the meta menu.
  - _for new statements_: Enter the name of a statement in the input `ADD METADATA` (a list of all available statements will be displayed)
    - _If the statement exists_: Click on `Add`, enter the metadata value
    - _If the statement doesn't exists_: Select the type, click on `Add`, enter the metadata value
-4. Click on `Save`
+4. (Optionally) Upload a new version of the file (the old version will be overwritten)
+5. Click on `Save`
 
 ### Selected Item
 1. Go to one of the browse item page (Browse / Collection / Search)
@@ -164,17 +166,44 @@ Remark: Upload is not any more part of the meta menu.
  - `Append new value`: The value is appended to all items
  - `Add only if not already defined`: Only items with no value for this statement get the new value
 
-## Change file of an item
-
 ## Delete Item
+
 ### Single Item
+Precondition: The item is part of a private collection.
+ 1. Go to the detail view of an item
+ 2. Click on `Delete`
+ 3. Confirm the deletion of the item
+ 4. Click on `Confirm`
+ 5. The item will be deleted and the system displays a success message.
+
 ### Selected Items
+Precondition: The items are part of a private collection.
+ 1. Go to one of the browse item page (Browse / Collection / Search)
+ 2. Select item(s)
+ 3. Click on `Delete`
+ 4. Confirm the deletion of the items
+ 5. Click on `Confirm`
+ 6. The items will be deleted and the system displays a success message. <br>
+
 ### All Items of one collection
+Precondition: The collection is private.
+ 1. Select one  collection
+ 3. Click on `Delete all items of the collection`
+ 4. Confirm the deletion of the items
+ 5. Click on `Confirm`
+ 6. The items will be deleted and the system displays a success message. <br>
 
 ## Discard Item
-### Single Item
-### Selected Items
-### All Items of one collection
+Remark: 
+ - When discarding an item, the item itself will be deleted from the system but its metadata will be kept as it is so that users who know the direct URL of the item still can find the metadata of the item. The discard comment is always displayed together with the metadata.
+ - Discard item is only possible for single items, not for selected or  all items of a collection.
+
+Precondition: The item is part of a published collection.
+ 1. Go to the detail view of an item
+ 2. Click on `Discard`
+ 3. Enter a discard comment and confirm the discard of the item
+ 4. Click on `Confirm`
+ 5. The item will be discarded and the system displays a success message.
 
 ## Download Item
 NEW: It should not be possible to download all files on the browsing page (as this can create server problems)
@@ -331,8 +360,7 @@ _Only for System administrators_
  - Got to user profile
 3. Click on `Delete` 
 4. A confirmation message is displayed: Click on `Confirm`
-5. The user is deleted, but not his content. 
- QUESTION Kristina: What will happen to not released content of the user?
+5. The user is deleted, together with all his private content (= content that is not published nor shared). All other content will be kept.
 
 # User Groups
 ## Create User Group
