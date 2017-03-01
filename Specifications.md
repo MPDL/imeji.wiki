@@ -239,12 +239,12 @@ NEW: It should not be possible to download all files on the browsing page (as th
 1. Go to: Admin / Statements (a list of all statements is displayed) / Create Statement
 2. Enter a statement name and choose a Type (following types are available: text, number, person, date, geolocation, link)
 3. (Optionally) Enter further information / restraints for the selected statement type
- - text: add vocabulary, add predefined values
- - number: add predefined values
- - person: add vocabulary
- - date: add predefined values
- - geolocation: add vocabulary?
- - link: - ?
+ - text: add predefined values
+ - number: -
+ - person: add vocabulary: CONE
+ - date: 
+ - geolocation: add vocabulary: google
+ - link: - 
 4. (Optionally) Enter a namespace (external reference) for the statement together with its URL
 5. Save
  - If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
