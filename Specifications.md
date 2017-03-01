@@ -79,23 +79,15 @@ Precondition: The collection is in the state published. <br>
  4. Confirm the discard of the collection <br> 
  5. The system displays a success message
 
-Postcondition: The collection metadata is still displayed together with the discard comment. The items of the collection are deleted.
-
-QUESTION Inga: Are the items deleted or discarded? What happens if a user opens an item link?
+Postcondition: The collection metadata is still displayed together with the discard comment. The items of the collection are discarded (see [Discard Item](#discard-item))
 
 ## Get DOI for Collection
-Precondition: The collection is in the state published. <br>
-
-QUESTION Inga: ... and hasn't been assigned with an DOI before?
+Precondition: The collection is in the state published and hasn't been assigned with an DOI before. <br>
 
  1. Select one collection
  2. Go to `add DOI to collection`
- 3. Choose weather you want to add an DOI manually or if you want to get a new DOI from the MPDL DOI service
- 4. _If you choose manually_: Enter your DOI and click on `save`
- 5. _If you choose the MPDL DOI service_: The terms of use for the DOI service are displayed. To create a DOI under the displayed terms of use click on `add DOI to Collection`
- 6. The system displays a success message 
-
-QUESTION Inga: Do we really need the "manual" option? If not a second precondition would be true "DOI service need to be configured for instance". I also guess that the collection DOI can't be changed afterwards
+ 3. The terms of use for the DOI service are displayed. To create a DOI under the displayed terms of use click on `add DOI to Collection`
+ 4. The system displays a success message 
 
 ## Share Collection
 1. Select one collection
@@ -106,9 +98,8 @@ QUESTION Inga: Do we really need the "manual" option? If not a second preconditi
 6. Select, which rights these users / user groups should get
 7. Decide, if the user(s) should get an eMail notification about the sharing
 8. Click on `share`
-9. The system displays a success message
-
-QUESTION Inga: Invite users?
+9. _If you share with a user_: The system checks whether this user has an imeji account or not. If not, you have to decide if you want to invite this user or not. 
+9. The system displays a success message. In case of an invitation, the system sends an invitation message.
 
 ## Edit Collection Rights
 1. Select one collection
@@ -122,18 +113,15 @@ QUESTION Inga: Invite users?
 # Items (Files) 
 
 ## Upload Item
-1. Go to `Collections`
-2. Click on one Collection of the list
-3. _If the User has `Edit` role for this collection_: 
+Remark: Upload is not any more part of the meta menu.
+ 1. Go to `Collections`
+ 2. Click on one Collection of the list
+ 3. _If the User has `Edit` role for this collection_: 
   - Click on `Upload`, select files, click on `Open`
   - Drag and Drop pictures to the Item list
-4. Files are uploaded if:
+ 4. Files are uploaded if:
   - No other file has the same checksum
   - No other file has the same filename
-
-QUESTION Kristina: Does that mean that "upload" is not any more part of the meta menu like it is now?
-
-QUESTION Inga: Overwriting existing files (with an existing file name) is no longer possible? (also not via API?)
 
 ## Select Item
 1. NEW: Select items should also be possible for not logged in users.
@@ -147,7 +135,7 @@ QUESTION Inga: Overwriting existing files (with an existing file name) is no lon
  - _if item has already metadata values_: the existing values can be edited
  - _for new statements_: Enter the name of a statement in the input `ADD METADATA` (a list of all available statements will be displayed)
    - _If the statement exists_: Click on `Add`, enter the metadata value
-   - _If the doesn't exists_: Select the type, click on `Add`, enter the metadata value
+   - _If the statement doesn't exists_: Select the type, click on `Add`, enter the metadata value
 4. Click on `Save`
 
 ### Selected Item
@@ -176,6 +164,7 @@ QUESTION Inga: Overwriting existing files (with an existing file name) is no lon
  - `Append new value`: The value is appended to all items
  - `Add only if not already defined`: Only items with no value for this statement get the new value
 
+## Change file of an item
 
 ## Delete Item
 ### Single Item
@@ -192,8 +181,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 
 ### Single Item
 1. Go to the detail view of an item
-2. Click on `Download` (the original file will be downloaded)
-3. QUESTION Kristina: Should it also be possible to download the metadata of one single item?
+2. Click on `Download` (the original file will be downloaded)  or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 
 ### Selected Items
 1. Select item(s)
@@ -203,25 +191,22 @@ NEW: It should not be possible to download all files on the browsing page (as th
 1. Go to one collection
 2. Go over `More`, Click on `Download collection files` (the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 
-
 ## Move Item
 ### Single Item
 1. Go to the detail view of an Item
 2.  Click on `Move`
-3.  list of all collections for which the user has appropriate rights is displayed (user can filter list entering search term
-4. user selects the target collection
-5. items are moved to selected collection
-6. user returns to previous screen and is notified that the operation has been executed (green message)
-
-QUESTION Inga: I would rather see this as one action - without "going" to the target collection, see #611
+3.  A list of all collections for which the user has appropriate rights is displayed (user can filter list by entering a search term)
+4. Select target collection
+5. Item is moved to the selected collection
+6. User returns to previous screen and is notified that the operation has been successfully executed (green message)
 
 ### Selected Items
 1. Select item(s)
 2.  Click on `Move`
-3.  list of all collections for which the user has appropriate rights is displayed (user can filter list entering search term
-4. user selects the target collection
-5. items are moved to selected collection
-6. user returns to previous screen and is notified that the operation has been executed (green message)
+3.  A list of all collections for which the user has appropriate rights is displayed (user can filter list by entering a search term)
+4. Select target collection
+5. Items are moved to the selected collection
+6. User returns to previous screen and is notified that the operation has been successfully executed (green message)
 
 ## Edit Item License
 ### Single Item
@@ -248,17 +233,22 @@ QUESTION Inga: I would rather see this as one action - without "going" to the ta
 4. _If the collection is released_: the new license is appended. The old license gets a timestamp
 5. _If the collection is private_: The new license is saved
 
-
 # Statements
 ## Create Statement
 ### For System administrators
 1. Go to: Admin / Statements (a list of all statements is displayed) / Create Statement
-2. Enter a statement name and choose a Type
-3. Save
+2. Enter a statement name and choose a Type (following types are available: text, number, person, date, geolocation, link)
+3. (Optionally) Enter further information / restraints for the selected statement type
+ - text: add vocabulary, add predefined values
+ - number: add predefined values
+ - person: add vocabulary
+ - date: add predefined values
+ - geolocation: add vocabulary?
+ - link: - ?
+4. (Optionally) Enter a namespace (external reference) for the statement together with its URL
+5. Save
  - If no other statement with the same name exists (case insensitive, space replaced by _): SUCCESS -> redirected to view all Statements
  - If another Statement exists -> ERROR -> User is asked to change the name
-
-QUESTION inga: Should we add an external reference (optional), e.g. http://purl.org/dc/terms/subject ?
 
 ### For users (apply for System administrators too)
 1. Go to [edit single item | edit selected items | all items of collection]
@@ -276,10 +266,11 @@ _Only for System administrators_
 1. Go to: Admin / Statements /
 2. Click on ´Edit´ for one Statement of the list
 3. Edit name **(The type can not be changed)**
-4. Save
+4. (Optionally) Enter a namespace for the statement together with its URL
+5. Save
  - If the Statement is not used for any item -> SUCCESS
  - If the Statement is used by at least one item: Statement is changed for all these items -> SUCCESS
-5. Result: Statement name is changed and all items using this statements have been updated with the new statement
+6. Result: Statement name is changed and all items using this statements have been updated with the new statement
 
 ## Delete Statement
 _Only for System administrators_
@@ -313,28 +304,35 @@ _Only for System administrators_
 9. Click on `Log in` -> Done.
 
 ## Create User
-1. Log in with system administrator role
-2. Go to `Admin`
-3. In menu `Users` click on `Create`
-4. Fill in Form
-5. Click on `Save`
+_Only for System administrators_
+
+1. Go to `Admin`
+2. In menu `Users` click on `Create`
+3. Fill in Form
+4. Click on `Save`
 
 ## Edit User
-1. Log in with system administrator role
-2. Go to `Admin`
-3. In menu `Users` click on `Browse`
-4. Click on `View details` for the user to be edited
-5. Click on `Edit`
-6. Fill in form
-7. Click on `Save`
+1. _For system administrators_ (can edit all users): 
+ - Go to `Admin`
+ - In menu `Users` click on `Browse`
+ - Click on `View details` for the user to be edited
+2. _For normal users_ (can edit only his own profile):
+ - Got to user profile
+3. Click on `Edit`
+4. Fill in the form (only the system administrator can change the user grants and the disk space quota)
+5. Click on `Save`
 
 ## Delete User
-1. Log in with system administrator role
-2. Go to `Admin`
-3. In menu `Users` click on `Browse`
-4. Click on `Delete` for the user to be deleted
-5. A confirmation message is displayed: Click on `Delete`
-6. The user is deleted, but not his content. QUESTION Kristina: What will happen to not released content of the user?
+1. _For system administrators_ (can delete all users): 
+ - Go to `Admin`
+ - In menu `Users` click on `Browse`
+ - Click on `View details` for the user to be deleted
+2. _For normal users_ (can edit delete his own profile):
+ - Got to user profile
+3. Click on `Delete` 
+4. A confirmation message is displayed: Click on `Confirm`
+5. The user is deleted, but not his content. 
+ QUESTION Kristina: What will happen to not released content of the user?
 
 # User Groups
 ## Create User Group
