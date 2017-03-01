@@ -11,6 +11,7 @@
   * [Get DOI for Collection](#get-doi-for-collection)
   * [Share Collection](#share-collection)
   * [Edit Collection Rights] (#edit-collection-rights)
+  * [Show collection history] (#show-collection-history)
 - [Items (Files)](#items--files-)
   * [Upload Item](#upload-item)
   * [Select Item](#select-item)
@@ -109,6 +110,12 @@ Precondition: The collection is in the state published and hasn't been assigned 
 5. Decide, if the user(s) should get an eMail notification about the changes
 6. Click on `save`
 7. The system displays a success message
+
+## Show collection history
+Precondition: The collection is in the state released.
+ 1. Select one collection
+ 2. Go to `View collection history`
+ 3. The system displays all changes within the items of the collection after the release (which items have been discarded and which items have been added together with a timestamp of the action) sorted by date starting with the newest changes on top
 
 # Items (Files) 
 
