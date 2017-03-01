@@ -19,7 +19,6 @@
   * [Delete Item](#delete-item)
   * [Discard Item](#discard-item)
   * [Download Item](#download-item)
-  * [Copy Item](#copy-item)
   * [Move Item](#move-item)
   * [Edit Item License](#edit-item-license)
 - [Statements](#statements)
