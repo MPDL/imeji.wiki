@@ -227,6 +227,11 @@ NEW: It should not be possible to download all files on the browsing page (as th
 2. Go over `More`, Click on `Download collection files` (the original files will be downloaded) or on `more`/`download metadata` (the metadata in the API format will be downloaded)
 
 ## Move Item
+
+QUESTION Inga: We probably agreed on the following?
+
+Precondition: The collection of the item is in the state private. <br>
+
 ### Single Item
 1. Go to the detail view of an Item
 2.  Click on `Move`
@@ -241,7 +246,7 @@ NEW: It should not be possible to download all files on the browsing page (as th
 3.  A list of all collections for which the user has appropriate rights is displayed (user can filter list by entering a search term)
 4. Select target collection
 5. Items are moved to the selected collection
-6. User returns to previous screen and is notified that the operation has been successfully executed (green message)
+6. User returns to previous screen and is notified that the operation has been successfully executed (green message) or that the operation wasn't possible for selected items (private)
 
 ## Edit Item License
 ### Single Item
