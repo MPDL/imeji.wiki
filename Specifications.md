@@ -67,7 +67,8 @@ Precondition: The collection is in the state private. <br>
 Precondition: The collection is in the state private. <br>
  1. Select one collection
  2. Go to `publish collection`
- 3. If the collection does contain items without an assigned licence, the system will inform the user that these items (the exact number will be displayed)  will be published under the default licence (the name will be displayed) of the system. 
+ 3. If the collection does contain items without an assigned license, the system will inform the user that these items (the exact number will be displayed)  will be published under the default licens",
+    "e (the name will be displayed) of the system. 
  4. Confirm the publishing of the selected collection
  5. The system displays a success message
 
@@ -255,7 +256,7 @@ Precondition: The collection of the item is in the state private. <br>
 ### Single Item
 1. Go to the detail view of an item
 2. Click on `Edit`
-3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
+3. Select a new license from the list of available licenses or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
 5. _If the item is released_: the new license is appended. The old license gets a timestamp
 6. _If the item is private_: The new license is saved
@@ -263,7 +264,7 @@ Precondition: The collection of the item is in the state private. <br>
 ### Selected Items
 1. Select item(s)
 2. Click on `Edit License`
-3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
+3. Select a new license from the list of available licenses or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
 4. _If the items are released_: the new license is appended. The old license gets a timestamp
 5. _If the item are private_: The new license is saved
@@ -271,7 +272,7 @@ Precondition: The collection of the item is in the state private. <br>
 ### All Items of one collection
 1. Go to one collection
 2. Click on `Edit License of all items`
-3. Select a new license from the list of available licences or enter an own license (which consists of a name and an URL)
+3. Select a new license from the list of available licenses or enter an own license (which consists of a name and an URL)
 4. Click on `Save`
 4. _If the collection is released_: the new license is appended. The old license gets a timestamp
 5. _If the collection is private_: The new license is saved
