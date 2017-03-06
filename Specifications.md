@@ -243,12 +243,13 @@ Precondition: The collection of the item is in the state private. <br>
 6. User returns to previous screen and is notified that the operation has been successfully executed (green message)
 
 ### Selected Items
-1. Select item(s)
-2.  Click on `Move`
-3.  A list of all collections for which the user has appropriate rights is displayed (user can filter list by entering a search term)
-4. Select target collection
-5. Items are moved to the selected collection
-6. User returns to previous screen and is notified that the operation has been successfully executed (green message) or that the operation wasn't possible for selected items (private)
+1. Go to one collection
+2. Select item(s)
+3.  Click on `Move`
+4.  A list of all collections for which the user has appropriate rights is displayed (user can filter list by entering a search term)
+5. Select target collection
+6. Items are moved to the selected collection
+7. User returns to previous screen and is notified that the operation has been successfully executed (green message) or that the operation wasn't possible for selected items (private)
 
 ## Edit Item License
 ### Single Item
