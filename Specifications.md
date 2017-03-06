@@ -89,6 +89,8 @@ Precondition: The collection is in the state published and hasn't been assigned 
  3. The terms of use for the DOI service are displayed. To create a DOI under the displayed terms of use click on `add DOI to Collection`
  4. The system displays a success message 
 
+Note: It might helpful if the system administrator still would be able to manually assign a DOI
+
 ## Share Collection
 1. Select one collection
 2. Go to `share collection`
