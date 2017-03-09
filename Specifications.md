@@ -50,11 +50,12 @@
 5. The system displays a success message
 
 ## Edit Collection
-1. Select one collection
-2. Go to `edit collection information`
-3. Change the collection metadata, add new metadata or delete existing metadata as described in [Create Collection](#create)
-4. Click on `save`
-5. The system displays a success message
+Precondition: The collection is in the state private or published. <br>
+ 1. Select one collection
+ 2. Go to `edit collection information`
+ 3. Change the collection metadata, add new metadata or delete existing metadata as described in [Create Collection](#create)
+ 4. Click on `save`
+ 5. The system displays a success message
 
 ## Delete Collection
 Precondition: The collection is in the state private. <br>
