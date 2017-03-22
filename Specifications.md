@@ -280,6 +280,7 @@ Precondition: The collection of the item is in the state private. <br>
 
 # Statements
 ## Create Statement
+QUESTION Lu: new Type: Sound (audio, file)
 ### For System administrators
 1. Go to: Admin / Statements (a list of all statements is displayed) / Create Statement
 2. Enter a statement name and choose a Type (following types are available: text, number, person, date, geolocation, link)
