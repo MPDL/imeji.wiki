@@ -134,8 +134,7 @@ Remark: Upload is not any more part of the meta menu.
   - No other file has the same filename
 
 ## Select Item
-NEW: Select items should also be possible for not logged in users. <br>
-QUESTION Kristina: Should batch operations (edit, delete items) only be possible within one collection? Because currently when reading the specification it looks like that this operations are also possible for items from different collections.
+NEW: Select items should also be possible for not logged in users.
 
 ## Edit Item
 ### Single Item
