@@ -99,16 +99,16 @@ Note: It might helpful if the system administrator still would be able to manual
 3. Choose between `share with a user` and `share with a user group` 
 4. _If you share with a user_: enter the eMail address of the user(s) you want to share your collection with
 5. _If you share with a user group_: select the user group(s) you want to share your collection with
-6. Select, which rights these users / user groups should get
+6. Select, which rights these users / user groups should get (see [[Authorization]])
 7. Decide, if the user(s) should get an eMail notification about the sharing
 8. Click on `share`
 9. _If you share with a user_: The system checks whether this user has an imeji account or not. If not, you have to decide if you want to invite this user or not. 
-9. The system displays a success message. In case of an invitation, the system sends an invitation message.
+10. The system displays a success message. In case of an invitation, the system sends an invitation message.
 
 ## Edit Collection Rights
 1. Select one collection
 2. Go to `share collection`
-3. The system displays a list with all rights for the collection
+3. The system displays a list with all rights for the collection (see [[Authorization]])
 4. The rights can be edited or deleted
 5. Decide, if the user(s) should get an eMail notification about the changes
 6. Click on `save`
