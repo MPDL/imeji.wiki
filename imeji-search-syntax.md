@@ -158,21 +158,20 @@ For example, for the technical metadata `Thumbnail Compression`, attribute is: `
 
 | Index  | Description | Possible values | supported operators | supported objects |
 | --- | --- | --- | --- | --- |
+| id | The id of the object | Any valid id | `=` | `item` `collection` | 
 | created  | The date of creation of the object | Any date following the date format | `=` `>` `<` | `item` `collection` | 
 | status  | The status of the object  | `pending` `released` `discarded` | `=` | `item` `collection`|
-|
 | modified | The date of the last modification of the object | Any date following the date format | `=` `>` `<` | `item` `collection` 
-| 
-| filename| the name of the file  | Any text | `=` | `item`|
-|
-| checksum| the checksum of the file  | The MD5 checksum | `=` | `item`|
-|
-| creator| The person who created the object  | the email of the person  | `=` | `item` `collection`|
-|
 | collaborator| The persons to whom an object is shared with  | the email of the person  | `=` | `item` `collection`|
-|
-| filetype| the type of the file  | Any type as defined in the advanced search | `=` | `item`|
-|
-| title | the name of the object | Any text | `=` | `collection`|
-|
-| title | the description of the object | Any text | `=` | `collection`|
+| creator | The person who created the object  | the email of the person  | `=` | `item` `collection`|
+| collectionid | the id of the collection of the item  | Any valid id | `=` | `item`|
+| filename | the name of the file  | Any text | `=` | `item`|
+| checksum | the checksum of the file  | The MD5 checksum | `=` | `item`|
+| license | the license of the item | `the license name` `*` `no_license` | `=` | `item`|
+| license| the checksum of the file  | The MD5 checksum | `=` | `item`|
+| filetype | the type of the file  | Any type as defined in the advanced search | `=` | `item`|
+| title | the name of the collection| Any text | `=` | `collection`|
+| description| the description of the collection | Any text | `=` | `collection`|
+| author | the author of the collection | any text | `=` | `collection` |
+
+
