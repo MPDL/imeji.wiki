@@ -155,4 +155,8 @@ Same rules as for any other attributes applies for technical metadata search. Al
 For example, for the technical metadata `Thumbnail Compression`, attribute is: `technical[Thumbnail Compression]`.
 
 # List of search attributes
- 
+
+| Index  | Description | Possible values | supported operators | supported objects |
+| --- | --- | --- | --- | --- |
+| created  | The date of creation of the object | Any date following the date formart | `=` `>` `<` | `item` `collection` | 
+| status  | The status of the object  | `pending` `released` `discarded` | `=` | `item` `collection`|
