@@ -168,10 +168,10 @@ For example, for the technical metadata `Thumbnail Compression`, attribute is: `
 | filename | the name of the file  | Any text | `=` | `item`|
 | checksum | the checksum of the file  | The MD5 checksum | `=` | `item`|
 | license | the license of the item | `the license name` `*` `no_license` | `=` | `item`|
-| license| the checksum of the file  | The MD5 checksum | `=` | `item`|
 | filetype | the type of the file  | Any type as defined in the advanced search | `=` | `item`|
+| fulltext | the text content of the file  | Any text | `=` | `item`|
 | title | the name of the collection| Any text | `=` | `collection`|
 | description| the description of the collection | Any text | `=` | `collection`|
 | author | the author of the collection | any text | `=` | `collection` |
-
+| itemid | the id of the item of a collection | any valid id| `=` | `collection` |
 
