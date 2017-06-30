@@ -133,19 +133,23 @@ Some metadata type are composed of multiple attributes (`Link`, `Person`, `Geolo
 
 > md.metadata_name.attribute
 
-For instance:
-* For the metadata `Place` of type `Geolocation`
- * `name`: md.place.name
- * `longitude`: md.place.longitude
- * `latitutde`: md.place.latitude
-* For the metadata `Author` of type `Person`
- * `Family name`: md.author.familyname
- * `Givenname`: md.author.givenname
- * `Identifier`: md.author.identifier
- * `Organization`: md.author.organization
-* For the metadata `Project page` of type `Link`
- * `name`: md.project_page.name
- * `URL`: md.project_page.url
+## List of the attributes for the metadata
+
+| Index  | Description | Possible values | supported operators | supported metadata type|
+| --- | --- | --- | --- | --- |
+| text | The text value of the metadata | Any text | `=` | `text` `date` `person` `number` `link` `geolocation`|  
+| number| The number value of the metadata | Double | `=` `<` `>`| `number`|  
+| date | The date value of the metadata | See [Date search](#date-search) | `=` `<` `>`| `date`|  
+| placename| The name of a place | Any text | `=` | `geolocation`| 
+| coordinates | The coordinates of a place | See [Geolocation search](#geolocation-search) | `=` | `geolocation`| 
+| title | The title of a link | Any text | `=` | `link`| 
+| url| The url of a link | Any valid url | `=` | `link`| 
+| familyname | the family name of a person  | Any text | `=` | `person`| 
+| givename| the given name of a person  | Any text | `=` | `person`| 
+| completename | the complete name of a person (familyName, givenName)  | Any text | `=` | `person`| 
+| identifier | the identifier of a person  | Any text | `=` | `person`| 
+| organisation| the organisation of a person  | Any text | `=` | `person`| 
+
 
 # Technical metadata search
 Same rules as for any other attributes applies for technical metadata search. All technical metadata have the type `Text`. As technical metadata are automatically extracted, attributes are created dynamically as following:
@@ -159,11 +163,11 @@ For example, for the technical metadata `Thumbnail Compression`, attribute is: `
 | Index  | Description | Possible values | supported operators | supported objects |
 | --- | --- | --- | --- | --- |
 | id | The id of the object | Any valid id | `=` | `item` `collection` | 
-| created  | The date of creation of the object | Any date following the date format | `=` `>` `<` | `item` `collection` | 
-| status  | The status of the object  | `pending` `released` `discarded` | `=` | `item` `collection`|
-| modified | The date of the last modification of the object | Any date following the date format | `=` `>` `<` | `item` `collection` 
+| created  | The date of creation of the object | See [Date search](#date-search) | `=` `>` `<` | `item` `collection` | 
+| modified | The date of the last modification of the object | See [Date search](#date-search) | `=` `>` `<` | `item` `collection` 
 | collaborator| The persons to whom an object is shared with  | the email of the person  | `=` | `item` `collection`|
 | creator | The person who created the object  | the email of the person  | `=` | `item` `collection`|
+| status  | The status of the object  | `pending` `released` `discarded` | `=` | `item` `collection`|
 | collectionid | the id of the collection of the item  | Any valid id | `=` | `item`|
 | filename | the name of the file  | Any text | `=` | `item`|
 | checksum | the checksum of the file  | The MD5 checksum | `=` | `item`|
