@@ -177,5 +177,4 @@ For example, for the technical metadata `Thumbnail Compression`, attribute is: `
 | title | the name of the collection| Any text | `=` | `collection`|
 | description| the description of the collection | Any text | `=` | `collection`|
 | author | the author of the collection | any text | `=` | `collection` |
-| itemid | the id of the item of a collection | any valid id| `=` | `collection` |
 
