@@ -145,7 +145,7 @@ Some metadata type are composed of multiple attributes (`Link`, `Person`, `Geolo
 | title | The title of a link | Any text | `=` | `link`| 
 | url| The url of a link | Any valid url | `=` | `link`| 
 | familyname | the family name of a person  | Any text | `=` | `person`| 
-| givename| the given name of a person  | Any text | `=` | `person`| 
+| givenname| the given name of a person  | Any text | `=` | `person`| 
 | completename | the complete name of a person (familyName, givenName)  | Any text | `=` | `person`| 
 | identifier | the identifier of a person  | Any text | `=` | `person`| 
 | organisation| the organisation of a person  | Any text | `=` | `person`| 
