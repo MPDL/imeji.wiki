@@ -5,7 +5,7 @@ The imeji specifications are done by MPDL service manager:
 * Inga: https://outbox.mpdl.mpg.de/
 * Jalal: Caesar
 * Kristina: http://edmond.mpdl.mpg.de/
-* Lu: http://mpdlcam.mpdl.mpg.de/
+* Lu: http://labcam.mpdl.mpg.de/
 * Tomas: https://gluons.mpdl.mpg.de/
 
 ... together with MPDL imeji developers! 
