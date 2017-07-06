@@ -34,7 +34,7 @@ The imeji specifications are done by MPDL service manager:
  5. _Dev_: Features which are currently in development. (**Max 1 feature** at once)
  6. _Test_: Features which are currently in testing
  7. _Done_: Features which have been successfully tested and accepted by the service managers
-* Features specifications are documented in [Github issues](../issues?q=is%3Aissue+is%3Aopen+label%3A"New Feature") 
+* Features specifications are documented in [Github issues](../issues?q=is%3Aissue+is%3Aopen+label%3A%22New+Feature%22) 
 * Specifications can be done via text or picture 
 
 # Enhancement management 
