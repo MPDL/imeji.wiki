@@ -39,6 +39,7 @@ The imeji specifications are done by MPDL service manager:
 
 # Enhancement management 
 * Enhancements are system improvements which require only few efforts and can be implemented along the way
-* They are reported by the service managers as [Github issues](../issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
+* They are reported by the service managers or other involved parties as [Github issues](../issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 * Enhancements which are required soon should be tagged as "important"
 * Prioritization and assignment to a specific release are done by the development team
+* Ahead of implementation, the development team provides a list of planned enhancements to the project managers (e.g. per email) to give them a chance to "veto" individual enhancements or the complete selection.
