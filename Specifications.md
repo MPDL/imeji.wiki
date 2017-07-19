@@ -94,6 +94,14 @@ Precondition: The collection is in the state published and hasn't been assigned 
 Note: It might helpful if the system administrator still would be able to manually assign a DOI
 
 ## Share Collection
+
+### Sharing Rights
+Following sharing rights are supported by imeji:
+* Read = permission to view and download items (incl. files & metadata) and to view the collection information
+* Edit = extends "Read" by the permission to create, delete, discard items and to edit collection information, items and item licenses
+* Admin = extends "Edit" by the permission to share, release, delete and discard collection
+
+### Add Sharing Rights
 1. Select one collection
 2. Go to `share collection`
 3. Choose between `share with a user` and `share with a user group` 
@@ -105,7 +113,7 @@ Note: It might helpful if the system administrator still would be able to manual
 9. _If you share with a user_: The system checks whether this user has an imeji account or not. If not, you have to decide if you want to invite this user or not. 
 10. The system displays a success message. In case of an invitation, the system sends an invitation message.
 
-## Edit Collection Rights
+### Edit Sharing Rights
 1. Select one collection
 2. Go to `share collection`
 3. The system displays a list with all rights for the collection (see [[Authorization]])
