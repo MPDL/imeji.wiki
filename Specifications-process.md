@@ -38,8 +38,10 @@ The imeji specifications are done by MPDL service manager:
 * Specifications can be done via text or picture 
 
 # Enhancement management 
-* Enhancements are system improvements which require only few efforts and can be implemented along the way
+* Enhancements are system improvements which require only few efforts and can be implemented along the way:
+ * Technical limit: 0.5 day of implementation
 * They are reported by the service managers or other involved parties as [Github issues](../issues?q=is%3Aissue+is%3Aopen+label%3Aenhancement)
 * Enhancements which are required soon should be tagged as "important"
 * Prioritization and assignment to a specific release are done by the development team
+* About one week before the release planning, the development team sends an e-mail to the service managers to check the pending enhacements. Question/remarks can be then discuss on next imeji meeting
 * Ahead of implementation, the development team provides a list of planned enhancements to the project managers (e.g. per email) to give them a chance to "veto" individual enhancements or the complete selection.
