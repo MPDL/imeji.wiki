@@ -2,6 +2,13 @@
 
 _Supported Debian version: 8 (Jessie)_
 
+** Install Elasticsearch **
+
+    wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+    apt-get update
+    apt-get install elasticsearch=2.3.2
+
+
 **Add MPDL repository**
 
     wget -qO - http://repository.mpdl.mpg.de/MPDL.gpg.key | apt-key add -
