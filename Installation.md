@@ -2,7 +2,7 @@
 
 _Supported Debian version: 8 (Jessie)_
 
-** Install Elasticsearch **
+**Install Elasticsearch**
 
     wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
     apt-get update
