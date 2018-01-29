@@ -1,4 +1,4 @@
-* List of all features currently available in imeji
+**List of all features currently available in imeji**
 
 # Table of Contents
 - [Collections](#collections)
