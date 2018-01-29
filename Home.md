@@ -1,6 +1,6 @@
 Welcome to the imeji wiki!
 
-- [What is imeji?](#What-is-imeji)
+- [What is imeji?](#what-is-imeji)
 - [Main Features](#main-features)
 - [Install imeji](#install-imeji)
 - [Get support](#get-support)
