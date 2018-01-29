@@ -1,5 +1,4 @@
-* Specifications of the imeji Software.
-* Intended for: Developers, Tester
+* List of all features currently available in imeji
 
 # Table of Contents
 - [Collections](#collections)
