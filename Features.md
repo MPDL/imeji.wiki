@@ -1,6 +1,5 @@
-**List of all features currently available in imeji**
 
-# Table of Contents
+# List of all features currently available in imeji
 - [Collections](#collections)
   * [Create Collection](#create-collection)
   * [Edit Collection](#edit-collection)
