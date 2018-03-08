@@ -13,11 +13,11 @@
      * [Edit Sharing Rights](#edit-collection-rights)
   * [Show collection history](#show-collection-history)
 - [Subcollections](#subcollections)
-  * [Create Subcollections](#create-subcollections)
-  * [Change None of Subcollections](#change-name-of-subcollections)
-  * [Delete Subcollections](#delete-subcollections)
-  * [Move Subcollections](#move-subcollections)
-- [Items (Files)](#items--files-)
+  * [Create Subcollection](#create-subcollection)
+  * [Change None of Subcollection](#change-name-of-subcollection)
+  * [Delete Subcollection](#delete-subcollection)
+  * [Move Subcollection](#move-subcollection)
+- [Items (Files)](#items-files-)
   * [Upload Item](#upload-item)
   * [Select Item](#select-item)
   * [Edit Item](#edit-item)
@@ -133,7 +133,7 @@ Precondition: The collection is in the state released.
  2. Go to `View collection history`
  3. The system displays all changes within the items of the collection after the release (which items have been discarded and which items have been added together with a timestamp of the action) sorted by date starting with the newest changes on top
 
-# Subcollection
+# Subcollections
 
 ## Create Subcollection
 
