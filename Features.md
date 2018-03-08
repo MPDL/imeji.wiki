@@ -14,7 +14,7 @@
   * [Show collection history](#show-collection-history)
 - [Subcollections](#subcollections)
   * [Create Subcollection](#create-subcollection)
-  * [Change None of Subcollection](#change-name-of-subcollection)
+  * [Change Name of Subcollection](#change-name-of-subcollection)
   * [Delete Subcollection](#delete-subcollection)
   * [Move Subcollection](#move-subcollection)
 - [Items (Files)](#items-files-)
@@ -136,13 +136,30 @@ Precondition: The collection is in the state released.
 # Subcollections
 
 ## Create Subcollection
+Precondition: User must have at least Edit grant for the collection 
+ 1. Go to a collection
+ 2. Click on `+ Subcollection`
+ 3. Enter name and save
 
 ## Change Name of Subcollection
+Precondition: User must have at least Edit grant for the parent collection
+ 1. Go to a subcollection
+ 2. In menu `Collection` click on `Edit name`
+ 3. Enter name and save
 
 ## Delete Subcollection
+Precondition: User must have at least Edit grant for the parent collection
+ 1. Go to a subcollection
+ 2. In menu `Collection` click on `Delete`
+ 3. Confirm
 
 ## Move Subcollection
-
+Precondition: User must have at least Edit grant for the parent collection and the parent collection must have pending state
+ 1. Go to a subcollection
+ 2. In menu `Collection` click on `Move`
+ 3. Select the destination by clicking either:
+  - on the name of the collection/subcollection
+  - Or on the `+` button besides the name of a collection/subcollection to create a new subcollection, enter the name and Save 
 # Items (Files) 
 
 ## Upload Item
@@ -302,7 +319,7 @@ Precondition: The collection of the item is in the state private. <br>
 
 # Statements
 ## Create Statement
-QUESTION Lu: new Type: Sound (audio, file)
+
 ### For System administrators
 1. Go to: Admin / Statements (a list of all statements is displayed) / Create Statement
 2. Enter a statement name and choose a Type (following types are available: text, number, person, date, geolocation, link)
