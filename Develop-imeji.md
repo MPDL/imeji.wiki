@@ -1,7 +1,9 @@
 # Configure imeji with Eclipse
 
-## git clone https://github.com/MPDL/imeji.git
-##Import in eclipse as a maven project
+## clone imeji 
+git clone https://github.com/MPDL/imeji.git
+
+## Import in eclipse as a maven project
 
 ##Install Tomcat8.5.x: 
 - download it, 
