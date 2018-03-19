@@ -5,7 +5,7 @@ git clone https://github.com/MPDL/imeji.git
 
 ## Import in eclipse as a maven project
 
-##Install Tomcat8.5.x: 
+## Install Tomcat8.5.x: 
 - download it, 
 - add new server in eclipse (tomcat 9 as 8.5 can not be found) and set lauch config:
   -server -Xms4086m -Xmx4086m -Djava.awt.headless=true -XX:+UseConcMarkSweepGC -XX:+CMSParallelRemarkEnabled -XX:+HeapDumpOnOutOfMemoryError -XX:HeapDumpPath=C:\Users\saquet\Documents\java_dump
