@@ -17,12 +17,13 @@ git clone https://github.com/MPDL/imeji.git
 - Enter a name for the cluster in elasticsearch.yml
 - install plugin analysis-icu:
 - /usr/share/elasticsearch/bin/plugin install analysis-icu
-
+  
 ## Download and install Imagemagick
+Note: `convert` must be installed
 
 ## Add imeji.properties in tomcat_home/conf 
 - Donwload from here https://github.com/MPDL/imeji/blob/dev/src/main/resources/imeji.properties
 - edit elastic.cluster.name with the name of the cluster
-- enter imagemagick path (where convert is)
+- enter imagemagick path (where `convert`is)
 
 ## start tomcat in eclipse
