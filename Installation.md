@@ -46,6 +46,17 @@ __Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. I
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
   * **imeji.instance.url** Set to the URL on which imeji will run
 
+* Add a file _vocabulary.properties_ to the Tomcat's conf directory. It can be empty or contain links to interfaces of external vocabulary APIs, e.g.:
+```
+google_geo_api=https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=
+cone_CreativeCommons_licenses=http://api.creativecommons.org/rest/1.5/simple/chooser?locale=
+cone_authors=http://pubman.mpdl.mpg.de/cone/persons/query?format=json&n=10&m=full&q=
+cone_journals=http://pubman.mpdl.mpg.de/cone/journals/query?format=json&n=10&m=full&q=
+cone_Languages_(iso639-3)=http://pubman.mpdl.mpg.de/cone/iso639-3/query?format=json&n=10&m=full&q=
+cone_IANA_Mimetypes=http://pubman.mpdl.mpg.de/cone/mimetypes/query?format=json&n=10&m=full&q=
+cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m=full&q=
+
+```
 ## Running imeji
 * Startup Elasticsearch
 * Startup Tomcat
