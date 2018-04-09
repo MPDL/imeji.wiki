@@ -26,9 +26,9 @@ __Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. I
 # Manual Installation / Installation on other platforms
 
 ## Requirements
-* Java 8
-* Apache Tomcat 8
-* Elasticsearch 2.3.2 with activated [ICU Analysis plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/analysis-icu.html)
+* Installed Java 8
+* Installed Apache Tomcat 8
+* Installed Elasticsearch 2.3.2 with activated [ICU Analysis plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/analysis-icu.html)
 * Current release of [imeji.war 4.2.4](http://rd.mpdl.mpg.de/nexus/service/local/repositories/releases/content/org/imeji/imeji/4.2.4/imeji-4.2.4.war)
 * Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/imeji-4.2.4/src/main/resources/imeji.properties)
 
