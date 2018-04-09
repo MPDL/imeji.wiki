@@ -40,11 +40,10 @@ __Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. I
   * **elastic.cluster.name** must be set to the same value as your **cluster.name** property in elasticsearch.yml configuration
   * **elastic.cluster.home** Set to a writeable directory where imeji will store its search index
   * **elastic.analyser** Set to _ducet_sort_ when ICU plugin is installed
-  * **elastic.cluster.local** Set to _false_ if you use a seperate elasticsearch cluster installation (strongly recommended!) set to _true_ if an internal elasticsearch should be used
-  * **elastic.cluster.data** Set to _false_ if you use a seperate elasticsearch cluster installation (strongly recommended!) set to _true_ if an internal elasticsearch should be used
+  * **elastic.cluster.local** Set to _false_ if you use a seperate elasticsearch cluster installation (strongly recommended!), set to _true_ if an internal elasticsearch should be used (not recommended for productive use)
+  * **elastic.cluster.data** Set to _false_ if you use a seperate elasticsearch cluster installation (strongly recommended!), set to _true_ if an internal elasticsearch should be used (not recommended for productive use)
   * **imeji.tdb.path** Set to a writeable directory where imeji can store its database
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
-  * 
   * **imeji.instance.url** Set to the URL on which imeji will run
 
 ## Running imeji
