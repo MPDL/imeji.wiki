@@ -46,7 +46,7 @@ __Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. I
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
   * **imeji.instance.url** Set to the URL on which imeji will run
 
-* Add a file _vocabulary.properties_ to the Tomcat's conf directory. It can be empty or contain links to interfaces of external vocabulary APIs, e.g.:
+* Add a file _vocabulary.properties_ to the Tomcat's conf directory. It can be empty or contain links to interfaces of external vocabulary APIs, e.g. MPDL's CoNE service:
 ```
 google_geo_api=https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=
 cone_CreativeCommons_licenses=http://api.creativecommons.org/rest/1.5/simple/chooser?locale=
