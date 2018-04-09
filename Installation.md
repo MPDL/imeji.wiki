@@ -23,6 +23,47 @@ _Supported Debian version: 8 (Jessie)_
 
 __Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. If not, you will get "No valid Java version found: Please install Oracle JRE 1.8". Just follow the instructions and rerun `apt-get install imeji`
 
-# Installation on other platforms
-upcoming...
+# Manual Installation / Installation on other platforms
+
+## Requirements
+* Java 8
+* Apache Tomcat 8
+* Elasticsearch 2.3.2 with activated [ICU Analysis plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/analysis-icu.html)
+* Current release of [imeji.war 4.2.4](http://rd.mpdl.mpg.de/nexus/service/local/repositories/releases/content/org/imeji/imeji/4.2.4/imeji-4.2.4.war)
+* Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/imeji-4.2.4/src/main/resources/imeji.properties)
+
+
+## Configuration
+* Rename imeji-x.x.x.war to imeji.war and put it into Tomcat's webapp directory
+* Put imeji.properties into Tomcat's conf directory
+* Edit imeji.properties:
+  * **elastic.cluster.name** must be set to the same value as your **cluster.name** property in elasticsearch.yml configuration
+  * **elastic.cluster.home** Set to a writeable directory where imeji will store its search index
+  * **elastic.analyser** Set to _ducet_sort_ when ICU plugin is installed
+  * **imeji.tdb.path** Set to a writeable directory where imeji can store its database
+  * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
+  * **elastic.cluster.local** Set to _false_ if elasticsearch installation and tomcat run in different JVMs (Java Virtual Machines), else set to _true_
+  * **imeji.instance.url** Set to the URL on which imeji will run
+
+## Running imeji
+* Startup Elasticsearch
+* Startup Tomcat
+* During the first startup, an admin user will be automatically created. The credentials can be found in the imeji.log file in Tomcat's log directory
+```
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    
+    CREATING NEW SYSADMIN
+    Use this user to recover your system
+    
+    EMAIL: ***********@imeji.org
+    PASSWORD: *****
+    
+    Created admin user successfully!
+    
+    PLEASE CHANGE USER AND PASSWORD IMMEDIATELY
+    
+    !!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+```
+  * Access imeji in browser, e.g. via http://localhost:8080/imeji for a local installation
+
 
