@@ -1,42 +1,17 @@
-# Installation for Debian Server
-
-_Supported Debian version: 8 (Jessie)_
-
-**Install Elasticsearch**
-
-    wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
-    echo "deb http://packages.elastic.co/elasticsearch/2.x/debian stable main" >> /etc/apt/sources.list.d/elastic-2.x.list
-
-    apt-get update
-    apt-get install elasticsearch=2.3.2
-
-
-**Add MPDL repository**
-
-    wget -qO - http://repository.mpdl.mpg.de/MPDL.gpg.key | apt-key add -
-    echo "deb http://repository.mpdl.mpg.de/ Jessie main" >> /etc/apt/sources.list.d/mpdl-repo.list
-
-**Install imeji**
-
-    apt-get update
-    apt-get install imeji
-
-__Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. If not, you will get "No valid Java version found: Please install Oracle JRE 1.8". Just follow the instructions and rerun `apt-get install imeji`
-
 # Manual Installation / Installation on other platforms
 
 ## Requirements
-* Installed Java 8
-* Installed Apache Tomcat 8
-* Installed Elasticsearch 2.3.2 with activated [ICU Analysis plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/analysis-icu.html)
+* Installed [Java SE 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
+* Installed [Apache Tomcat 8](https://tomcat.apache.org/download-80.cgi)
+* Installed [Elasticsearch 2.3.2](https://www.elastic.co/de/downloads/past-releases/elasticsearch-2-3-2) with activated [ICU Analysis plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/analysis-icu.html)
 * Current release of [imeji.war 4.2.4](http://rd.mpdl.mpg.de/nexus/service/local/repositories/releases/content/org/imeji/imeji/4.2.4/imeji-4.2.4.war)
 * Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/imeji-4.2.4/src/main/resources/imeji.properties)
 
 
 ## Configuration
-* Rename imeji-x.x.x.war to imeji.war and put it into Tomcat's webapp directory
-* Put imeji.properties into Tomcat's conf directory
-* Edit imeji.properties:
+* Rename `imeji-x.x.x.war` to `imeji.war` and put it into Tomcat's `webapp` directory
+* Put `imeji.properties` into Tomcat's `conf` directory
+* Edit `imeji.properties`:
   * **imeji.instance.url** Set to the URL on which imeji will run
   * **elastic.cluster.name** must be set to the same value as your **cluster.name** property in elasticsearch.yml configuration
   * **elastic.cluster.local** Set to _false_ if you use a seperate elasticsearch cluster installation (strongly recommended!), set to _true_ if an internal elasticsearch should be used (not recommended for productive use)
@@ -47,7 +22,7 @@ __Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. I
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
 
 
-* Add a file _vocabulary.properties_ to the Tomcat's conf directory. It can be empty or contain links to interfaces of external vocabulary APIs, e.g. MPDL's CoNE service:
+* Add a file `vocabulary.properties` to the Tomcat's conf directory. It can be empty or contain links to interfaces of external vocabulary APIs, e.g. MPDL's CoNE service:
 ```
 google_geo_api=https://maps.googleapis.com/maps/api/geocode/json?sensor=false&address=
 cone_CreativeCommons_licenses=http://api.creativecommons.org/rest/1.5/simple/chooser?locale=
@@ -80,3 +55,28 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
   * Access imeji in browser, e.g. via http://localhost:8080/imeji for a local installation
 
 
+
+# Installation for Debian Server
+
+_Supported Debian version: 8 (Jessie)_
+
+**Install Elasticsearch**
+
+    wget -qO - https://artifacts.elastic.co/GPG-KEY-elasticsearch | sudo apt-key add -
+    echo "deb http://packages.elastic.co/elasticsearch/2.x/debian stable main" >> /etc/apt/sources.list.d/elastic-2.x.list
+
+    apt-get update
+    apt-get install elasticsearch=2.3.2
+
+
+**Add MPDL repository**
+
+    wget -qO - http://repository.mpdl.mpg.de/MPDL.gpg.key | apt-key add -
+    echo "deb http://repository.mpdl.mpg.de/ Jessie main" >> /etc/apt/sources.list.d/mpdl-repo.list
+
+**Install imeji**
+
+    apt-get update
+    apt-get install imeji
+
+__Note:__ imeji will check if Java 1.8 from Oracle is installed on the server. If not, you will get "No valid Java version found: Please install Oracle JRE 1.8". Just follow the instructions and rerun `apt-get install imeji`
