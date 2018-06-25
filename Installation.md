@@ -4,8 +4,9 @@
 * Installed [Java SE 8](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
 * Installed [Apache Tomcat 8](https://tomcat.apache.org/download-80.cgi)
 * Installed [Elasticsearch 2.3.2](https://www.elastic.co/de/downloads/past-releases/elasticsearch-2-3-2) with activated [ICU Analysis plugin](https://www.elastic.co/guide/en/elasticsearch/plugins/current/analysis-icu.html)
-* Current release of [imeji.war 4.2.5](http://rd.mpdl.mpg.de/nexus/service/local/repositories/releases/content/org/imeji/imeji/4.2.5/imeji-4.2.5.war)
-* Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/imeji-4.2.5/src/main/resources/imeji.properties)
+* Current release of [imeji.war](http://rd.mpdl.mpg.de/nexus/service/local/artifact/maven/content?r=releases&g=org.imeji&a=imeji&p=war&v=RELEASE). 
+(Older releases can be found in the [archive](http://rd.mpdl.mpg.de/nexus/#nexus-search;quick~imeji).)
+* Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/master/src/main/resources/imeji.properties)
 
 
 ## Configuration
