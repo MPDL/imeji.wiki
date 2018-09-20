@@ -1,0 +1,7 @@
+# Release checklists
+
+This page contains the release-checklists for imeji. <br>
+Each checklist consists of all things that are necessary and crucial for the delivery of the actual release version.
+
+## imeji 4.3
+* Delivery of the css files (#954)
