@@ -5,3 +5,4 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 ## imeji 4.3
 * Delivery of the css files (#954)
+* Do a re-index after system start (#960, #963)
