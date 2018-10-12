@@ -5,4 +5,9 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 ## imeji 4.3
 * Delivery of the css files (#954)
-* Do a re-index after system start (#960, #963)
+* Do a re-index after system start. (#960, #963)
+  Admin > Tools > Search > RE-INDEX 
+* Recalculate web images and thumbnails. (#833) 
+  Admin > Tools > Recalculate web image and thumbnail 
+* Activate the "configure email content" option. (#1048)
+  Admin > Tools > Set email content editable / reset edited content > "EMAIL CONTENT"
