@@ -11,3 +11,7 @@ Each checklist consists of all things that are necessary and crucial for the del
   Admin > Tools > Recalculate web image and thumbnail 
 * Activate the "configure email content" option. (#1048)
   Admin > Tools > Set email content editable / reset edited content > "EMAIL CONTENT"
+
+
+## imeji 4.4
+* Changes in search - to be tested
