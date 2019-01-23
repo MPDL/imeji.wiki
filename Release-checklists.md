@@ -14,6 +14,9 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 
 ## imeji 4.4
+* New Property elastic.url=http://localhost:9200
+** All other elasdtic properties can be removed
+
 * Changes in search - to be tested
 * ElasticSortFactory
 *  public static SortBuilder build(SortCriterion sort) {
