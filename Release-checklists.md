@@ -14,17 +14,7 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 
 ## imeji 4.4
+* Tomcat 9 required
+* Elasticsearch 6.5 required
 * New property in imeji.properties: elastic.url=http://localhost:9200
   * All other elastic properties can be removed
-
-* Changes in search - to be tested
-* ElasticSortFactory
-*  public static SortBuilder build(SortCriterion sort) {
-		if (sort == null) {
-			// return defaultSort;
-			return null;
-		}
-*  icludes null checks in
-*  ElasticSortFactory.build(List<SortCriterion> sortCriteria)
-*  ElasticSearch.searchElasticSearch(SearchQuery query, List<SortCriterion> sortCriteria, User user,
-			String folderUri, int from, int size, boolean addFacets)
