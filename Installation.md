@@ -52,7 +52,8 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
 
 
 ## Migrating from imeji 4.0 - 4.3
-- Replace war file with new one
+- Install/update new Java and elasticsearch versions
+- Replace imeji.war file with new one
 - Add new property 'elastic.url' to imeji.properties
 - Reindex required: After successful startup, login as admin, go to Admin -> Tools -> Reindex
 
