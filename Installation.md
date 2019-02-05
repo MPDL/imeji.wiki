@@ -50,6 +50,12 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
 ```
   * Access imeji in browser, e.g. via http://localhost:8080/imeji for a local installation
 
+
+## Migrating from imeji 4.0 - 4.3
+- Replace war file with new one
+- Add new property 'elastic.url' to imeji.properties
+- Reindex required: After successful startup, login as admin, go to Admin -> Tools -> Reindex
+
 # Manual Installation for older releases
 Can be found in the [Installation Archive](../Installation-Archive)
 
