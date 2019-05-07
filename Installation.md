@@ -18,7 +18,7 @@
   * **imeji.tdb.path** Set to a writeable directory where imeji can store its database (Apache Jena)
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
   * **imeji.imagemagick.installpath** If ImageMagick 6 is installed (recommended), set to the directory where the ImageMagick bianries (convert etc.) are installed
- * **imeji.imagemagick.enable** If ImageMagick 6 is installed (recommended), set to true
+  * **imeji.imagemagick.enable** If ImageMagick 6 is installed (recommended), set to true
 
 
 
