@@ -6,6 +6,7 @@
 * Current release of [imeji.war](http://rd.mpdl.mpg.de/nexus/service/local/artifact/maven/content?r=releases&g=org.imeji&a=imeji&p=war&v=RELEASE). 
 (Older releases can be found in the [archive](http://rd.mpdl.mpg.de/nexus/#nexus-search;quick~imeji).)
 * Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/master/src/main/resources/imeji.properties)
+* Optional, but recommended for thumbnail generation: [ImageMagick 6](https://imagemagick.org/index.php)
 
 
 ## Configuration
@@ -16,6 +17,9 @@
   * **elastic.url** Set to the URL on which your elasticsearch REST interface runs (http://localhost:9200 for default installations)
   * **imeji.tdb.path** Set to a writeable directory where imeji can store its database (Apache Jena)
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
+  * **imeji.imagemagick.installpath** If ImageMagick 6 is installed (recommended), set to the directory where the ImageMagick bianries (convert etc.) are installed
+ * **imeji.imagemagick.enable** If ImageMagick 6 is installed (recommended), set to true
+
 
 
 * Add a file `vocabulary.properties` to the Tomcat's conf directory. It can be empty or contain links to interfaces of external vocabulary APIs, e.g. MPDL's CoNE service:
