@@ -14,7 +14,7 @@
 * Put `imeji.properties` into Tomcat's `conf` directory
 * Edit `imeji.properties`:
   * **imeji.instance.url** Set to the URL on which imeji will run
-  * **elastic.url** Set to the URL on which your elasticsearch REST interface runs (http://localhost:9200 for default installations)
+  * **elastic.url** Set to the URL on which your elasticsearch REST interface runs (e.g. http://localhost:9200 for default installations)
   * **imeji.tdb.path** Set to a writeable directory where imeji can store its database (Apache Jena)
   * **imeji.storage.path** Set to a writeable directory where imeji can store the binary files
   * **imeji.imagemagick.installpath** If ImageMagick 6 is installed (recommended), set to the directory where the ImageMagick bianries (convert etc.) are installed
