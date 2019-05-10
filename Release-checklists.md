@@ -19,3 +19,6 @@ Each checklist consists of all things that are necessary and crucial for the del
 * New property in imeji.properties: elastic.url=http://localhost:9200
   * All other elastic properties can be removed
 * Do a re-index after system start.
+
+## imeji 4.5
+* Elasticsearch 7 required
