@@ -62,7 +62,7 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
 - Reindex required: After successful startup, login as admin, go to Admin -> Tools -> Reindex
 
 # Manual Installation for older releases
-Can be found in the [Installation Archive](../Installation-Archive)
+Can be found in the [Installation Archive](https://github.com/MPDL/imeji/wiki/Installation-Archive)
 
 # Installation for Debian Server
 
