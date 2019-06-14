@@ -3,15 +3,9 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 # Release checklists
 
-## imeji 4.3
-* Delivery of the css files (#954)
-* Do a re-index after system start. (#960, #963)
-  Admin > Tools > Search > RE-INDEX 
-* Recalculate web images and thumbnails. (#833) 
-  Admin > Tools > Recalculate web image and thumbnail 
-* Activate the "configure email content" option. (#1048)
-  Admin > Tools > Set email content editable / reset edited content > "EMAIL CONTENT"
-
+## imeji 4.5
+* Elasticsearch 7 required
+* Do a re-index after system start
 
 ## imeji 4.4
 * Tomcat 9 required
@@ -20,5 +14,11 @@ Each checklist consists of all things that are necessary and crucial for the del
   * All other elastic properties can be removed
 * Do a re-index after system start.
 
-## imeji 4.5
-* Elasticsearch 7 required
+## imeji 4.3
+* Delivery of the css files (#954)
+* Do a re-index after system start. (#960, #963)
+  Admin > Tools > Search > RE-INDEX 
+* Recalculate web images and thumbnails. (#833) 
+  Admin > Tools > Recalculate web image and thumbnail 
+* Activate the "configure email content" option. (#1048)
+  Admin > Tools > Set email content editable / reset edited content > "EMAIL CONTENT"
