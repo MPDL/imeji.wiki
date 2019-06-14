@@ -55,6 +55,11 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
   * Access imeji in browser, e.g. via http://localhost:8080/imeji for a local installation
 
 
+## Migrating from imeji 4.4
+- Install/update new Elasticsearch version
+- Replace imeji.war file with new one
+- Reindex required: After successful startup, login as admin, go to Admin -> Tools -> Reindex
+
 ## Migrating from imeji 4.0 - 4.3
 - Install/update new Java, Elasticsearch and Apache Tomcat versions
 - Replace imeji.war file with new one
