@@ -34,7 +34,7 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
 
 ```
 ## Running imeji
-* Startup Elasticsearch
+* Startup Elasticsearch and wait until it is completely available (e.g. by checking http://localhost:9200)
 * Startup Tomcat
 * During the first startup, an admin user will be automatically created. The credentials can be found in the imeji.log file in Tomcat's log directory
 ```
