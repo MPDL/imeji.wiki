@@ -5,6 +5,7 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 ## imeji 4.6
 * Elasticsearch: Compeletely delete indexes (e.g. by removing data directory of elasticsearch) and reindex during startup (by setting REINDEX=true in startup.properties)
+* New css required (imeji-sass project), if no internal css is used
 
 ## imeji 4.5
 * Elasticsearch 7 required
