@@ -1,3 +1,11 @@
+## Migrating from imeji 4.5 -> 4.6
+You need to update Jena database. In order to do so: 
+* Copy file src/main/resources/migration/addTimestampToUserGroups to imeji/tdb/ (location of Jena database files)
+* Rename copied file to 'migration.txt'
+* Start server
+* Remove 'migration.txt' file after server start up.
+* See also src/main/resources/migration/README.txt
+
 # imeji 4.5 - Manual Installation
 ## Requirements
 * Installed Java 11 or newer, e.g. [Oracle OpenJDK](https://jdk.java.net/) or [AdoptOpenJDK](https://adoptopenjdk.net/)
