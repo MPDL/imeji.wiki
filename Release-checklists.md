@@ -4,7 +4,7 @@ Each checklist consists of all things that are necessary and crucial for the del
 # Release checklists
 
 ## imeji 4.7
-* Reindex is required as there's a new field in the folders mapping (info.splitted)
+* Reindex is required as there's a new field in the folders mapping (info.splitted - used for Collection metadata field of type "Keywords")
 
 ## imeji 4.6
 * Elasticsearch: Compeletely delete indexes (e.g. by removing data directory of elasticsearch) and reindex during startup (by setting REINDEX=true in startup.properties)
