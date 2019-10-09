@@ -5,6 +5,8 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 ## imeji 4.7
 * Reindex is required as there's a new field in the folders mapping (info.splitted - used for Collection metadata field of type "Keywords")
+* If an own "list of Organizations" was already defined set the "Enable suggestion for Organizations" option to "Separate list of organizations" to activate the list of organizations (#1157)
+Admin > Configuration > Automatic suggestion > Enable suggestion for Organizations > Separate list of organizations
 
 ## imeji 4.6
 * Elasticsearch: Compeletely delete indexes (e.g. by removing data directory of elasticsearch) and reindex during startup (by setting REINDEX=true in startup.properties)
