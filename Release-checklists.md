@@ -3,6 +3,10 @@ Each checklist consists of all things that are necessary and crucial for the del
 
 # Release checklists
 
+
+## imeji 4.8
+* Upgrade Elasticsearch to version 7.5.2
+
 ## imeji 4.7
 * Reindex is required as there's a new field in the folders mapping (info.splitted - used for Collection metadata field of type "Keywords")
 * If an own "list of Organizations" was already defined set the "Enable suggestion for Organizations" option to "Separate list of organizations" to activate the list of organizations (#1157)
