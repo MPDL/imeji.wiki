@@ -1,8 +1,8 @@
-# imeji 4.5 - Manual Installation
+# imeji 4.9 - Manual Installation
 ## Requirements
 * Installed Java 11 or newer, e.g. [Oracle OpenJDK](https://jdk.java.net/) or [AdoptOpenJDK](https://adoptopenjdk.net/)
 * Installed [Apache Tomcat 9](https://tomcat.apache.org/download-90.cgi)
-* Installed [Elasticsearch 7.0.1](https://www.elastic.co/downloads/past-releases/elasticsearch-7-0-1)
+* Installed [Elasticsearch 7.5.2](https://www.elastic.co/downloads/past-releases/elasticsearch-7-5-2)
 * Current release of [imeji.war](http://rd.mpdl.mpg.de/nexus/service/local/artifact/maven/content?r=releases&g=org.imeji&a=imeji&p=war&v=RELEASE). 
 (Older releases can be found in the [archive](http://rd.mpdl.mpg.de/nexus/#nexus-search;quick~imeji).)
 * Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/master/src/main/resources/imeji.properties)
