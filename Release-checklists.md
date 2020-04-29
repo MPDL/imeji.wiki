@@ -2,7 +2,8 @@ This page contains the release-checklists for imeji. <br>
 Each checklist consists of all things that are necessary and crucial for the delivery of the actual release version.
 
 # Release checklists
-
+## imeji 4.9
+* No actions required
 
 ## imeji 4.8
 * Upgrade Elasticsearch to version 7.5.2
