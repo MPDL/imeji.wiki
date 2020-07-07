@@ -97,7 +97,7 @@ You don't have to use the complete date format to make searches. You can simple 
 
 Search for all objects created in 2000, which is equivalent to 
 
-> created>= 2000-01-01 and created<= 2000-12-31
+> created> 1999-12-31 and created< 2000-12-31
 
 # Geolocation search
 The geolocation is available for attribute of type `Geolocation`. To search for a geolocation (defined by a latitude and a longitude), use the following syntax:
