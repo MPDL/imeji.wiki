@@ -3,8 +3,7 @@
 * Installed Java 11 or newer, e.g. [Oracle OpenJDK](https://jdk.java.net/) or [AdoptOpenJDK](https://adoptopenjdk.net/)
 * Installed [Apache Tomcat 9](https://tomcat.apache.org/download-90.cgi)
 * Installed [Elasticsearch 7.5.2](https://www.elastic.co/downloads/past-releases/elasticsearch-7-5-2)
-* Current release of [imeji.war](http://rd.mpdl.mpg.de/nexus/service/local/artifact/maven/content?r=releases&g=org.imeji&a=imeji&p=war&v=RELEASE). 
-(Older releases can be found in the [archive](http://rd.mpdl.mpg.de/nexus/#nexus-search;quick~imeji).)
+* Current release of [imeji.war](https://github.com/MPDL/imeji/releases/latest). 
 * Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/master/src/main/resources/imeji.properties)
 * Optional, but recommended for thumbnail generation: [ImageMagick 6](https://imagemagick.org/index.php)
 
@@ -69,7 +68,9 @@ cone_DDC_Subjects=http://pubman.mpdl.mpg.de/cone/mpipks/query?format=json&n=10&m
 # Manual Installation for older releases
 Can be found in the [Installation Archive](https://github.com/MPDL/imeji/wiki/Installation-Archive)
 
-# Installation for Debian Server
+# Installation for Debian Server (DEPRECATED!)
+
+**Deprecated ! - Installation via Package Manager is not supported any more**
 
 _Supported Debian version: 8 (Jessie)_
 
