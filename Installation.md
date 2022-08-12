@@ -9,7 +9,7 @@
 
 
 ## Configuration
-* Rename `imeji-x.x.x.war` to `imeji.war` and put it into Tomcat's `webapp` directory
+* Rename `imeji-x.x.x.war` to `imeji.war` and put it into Tomcat's `webapps` directory
 * Put `imeji.properties` into Tomcat's `conf` directory
 * Edit `imeji.properties`:
   * **imeji.instance.url** Set to the URL on which imeji will run
