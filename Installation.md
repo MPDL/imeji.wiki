@@ -2,7 +2,7 @@
 ## Requirements
 * Installed Java 17 or newer, e.g. [Temurin OpenJDK](https://adoptium.net/de/) or [Oracle OpenJDK](https://jdk.java.net/)
 * Installed [Apache Tomcat 9](https://tomcat.apache.org/download-90.cgi)
-* Installed [Elasticsearch 8.11](https://www.elastic.co/de/downloads/elasticsearch)
+* Installed [Elasticsearch 8.13](https://www.elastic.co/de/downloads/elasticsearch)
 * Current release of [imeji.war](https://github.com/MPDL/imeji/releases/latest). 
 * Current [imeji.properties file](https://raw.githubusercontent.com/MPDL/imeji/master/src/main/resources/imeji.properties)
 * Optional, but recommended for thumbnail generation: [ImageMagick 6](https://imagemagick.org/index.php)
